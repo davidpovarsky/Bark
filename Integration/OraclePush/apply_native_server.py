@@ -65,3 +65,14 @@ new,n=re.subn(r'(?:var|const)\s+apnsPrivateKey\s*=\s*`[\s\S]*?`\s*', '', old, co
 assert n==1 and "apnsPrivateKey" not in new
 cert.write_text(new)
 print("iTorah APNs overlay applied; embedded vendor provider key removed")
+
+
+# Registration tokens, notification contents and device keys must never appear
+# in request logs or generated URL traces. Keep only method/status/latency.
+router=ROOT/"router.go"
+body=router.read_text()
+old='${time}     INFO    ${ip} -> [${status}] ${method} ${latency} ${route} => ${url} ${body}\\n'
+new='${time}     INFO    [${status}] ${method} ${latency}\\n'
+assert body.count(old)==1, "unexpected upstream logging configuration"
+router.write_text(body.replace(old,new))
+print("Native HTTP request log redacted")
