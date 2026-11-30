@@ -14,7 +14,7 @@ Run under a dedicated authorized service account, with a private data directory,
 ITORAH_APNS_STAGING=1 ./itorah-push-arm64 --addr 127.0.0.1:38260 --data /path/to/private/data
 ```
 
-Check `/ping` and `/healthz` before setting up a private HTTPS reverse proxy. In staging delivery deliberately returns an error rather than pretending to send APNs. Do not publish the server to the internet without an explicit access/authentication review. The intended app default is the dedicated Oracle tailnet HTTPS endpoint at port 9460; this is a deployment target, not proof of live connectivity.
+The verified public staging URL is https://torah-social.tail0a6c7d.ts.net:10000/itorah-push/. The existing public Oracle Tailscale Funnel on port 10000 has a dedicated /itorah-push mount routed to the staging gateway on 127.0.0.1:38263; the client needs no Tailscale or VPN connection. Public DNS and TLS validation succeeded for the base path, /ping and /healthz. In staging the gateway deliberately rejects registration and push requests with HTTP 503; never expose the raw Bark backend. Keep the pre-existing GSD and other routes unchanged. Production APNs delivery and authenticated pairing remain release gates.
 
 ## Production gates
 
