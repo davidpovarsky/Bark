@@ -63,11 +63,11 @@ jobs:
           path = Path(os.environ["RUNNER_TEMP"]) / "signing" / (role + ".plist")
           p = plistlib.loads(path.read_bytes())
           team = p["TeamIdentifier"][0]
-          expected = {"APP": "com.davidpovarsky.bark", "WIDGET": "com.davidpovarsky.bark.Widget", "SERVICE": "com.davidpovarsky.bark.NotificationServiceExtension", "CONTENT": "com.davidpovarsky.bark.NotificationContent"}[role]
+          expected = {"APP": "com.itorah.shortcuts.hub", "WIDGET": "com.itorah.shortcuts.hub.Widget", "SERVICE": "com.itorah.shortcuts.hub.NotificationServiceExtension", "CONTENT": "com.itorah.shortcuts.hub.NotificationContent"}[role]
           ent = p["Entitlements"]
           assert team == "NA6HPWARQ2", (role, team)
           assert ent["application-identifier"] == team + "." + expected, (role, "bundle mismatch")
-          assert "group.com.davidpovarsky.bark" in ent.get("com.apple.security.application-groups", []), (role, "App Group missing")
+          assert "group.com.itorah.shortcuts.hub" in ent.get("com.apple.security.application-groups", []), (role, "App Group missing")
           assert not p.get("ProvisionedDevices") and not p.get("ProvisionsAllDevices"), (role, "Not App Store distribution")
           if role == "APP":
               assert ent.get("aps-environment") == "production", "Production APNs missing"
@@ -100,10 +100,10 @@ jobs:
           python3 - <<'PY'
           import os, plistlib
           mapping = {
-            "com.davidpovarsky.bark": os.environ["BARK_PROFILE_APP_NAME"],
-            "com.davidpovarsky.bark.Widget": os.environ["BARK_PROFILE_WIDGET_NAME"],
-            "com.davidpovarsky.bark.NotificationServiceExtension": os.environ["BARK_PROFILE_SERVICE_NAME"],
-            "com.davidpovarsky.bark.NotificationContent": os.environ["BARK_PROFILE_CONTENT_NAME"],
+            "com.itorah.shortcuts.hub": os.environ["BARK_PROFILE_APP_NAME"],
+            "com.itorah.shortcuts.hub.Widget": os.environ["BARK_PROFILE_WIDGET_NAME"],
+            "com.itorah.shortcuts.hub.NotificationServiceExtension": os.environ["BARK_PROFILE_SERVICE_NAME"],
+            "com.itorah.shortcuts.hub.NotificationContent": os.environ["BARK_PROFILE_CONTENT_NAME"],
           }
           opts = {"method": "app-store-connect", "signingStyle": "manual", "teamID": "NA6HPWARQ2", "provisioningProfiles": mapping, "uploadSymbols": False}
           with open(os.environ["RUNNER_TEMP"] + "/signing/ExportOptions.plist", "wb") as f:
@@ -127,8 +127,8 @@ jobs:
           import plistlib,sys
           ent=plistlib.load(open(sys.argv[1],"rb"))
           assert ent["com.apple.developer.team-identifier"] == "NA6HPWARQ2"
-          assert "group.com.davidpovarsky.bark" in ent["com.apple.security.application-groups"]
-          if ent["application-identifier"].endswith(".bark"):
+          assert "group.com.itorah.shortcuts.hub" in ent["com.apple.security.application-groups"]
+          if ent["application-identifier"].endswith(".shortcuts.hub"):
               assert ent["aps-environment"] == "production"
           PY
           done
