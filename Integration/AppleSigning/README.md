@@ -3,17 +3,17 @@
 Prepared in code; Apple provisioning and deployment are **not yet complete**.
 
 Team: `NA6HPWARQ2`
-Main Bundle ID: `com.davidpovarsky.bark`
-Widget: `com.davidpovarsky.bark.Widget`
-Notification Service: `com.davidpovarsky.bark.NotificationServiceExtension`
-Notification Content: `com.davidpovarsky.bark.NotificationContent`
-App Group: `group.com.davidpovarsky.bark`
+Main Bundle ID: `com.itorah.shortcuts.hub`
+Widget: `com.itorah.shortcuts.hub.Widget`
+Notification Service: `com.itorah.shortcuts.hub.NotificationServiceExtension`
+Notification Content: `com.itorah.shortcuts.hub.NotificationContent`
+App Group: `group.com.itorah.shortcuts.hub`
 
 ## Apple Developer actions
 
 In https://developer.apple.com/account/resources/identifiers/list, register the four explicit App IDs if absent. Enable Push Notifications for the main App ID, enable App Groups for all four, register the group and associate all four targets. Reuse an existing active Apple Distribution certificate with accessible private key. Create four App Store Connect provisioning profiles, one per target, with matching Team, Bundle IDs, App Group, and production APNs for the main app. Do not revoke existing certificates.
 
-Verify whether the local `AuthKey_BMFQPP6252.p8` is a valid APNs key for the paid team. An App Store Connect API key is not necessarily an APNs key. If required, create an APNs Auth Key with Apple Push Notifications service enabled, record its Key ID and securely retain its one-time downloadable private key. For TestFlight, create the App Store Connect app record for `com.davidpovarsky.bark`.
+Verify whether the local `AuthKey_BMFQPP6252.p8` is a valid APNs key for the paid team. An App Store Connect API key is not necessarily an APNs key. If required, create an APNs Auth Key with Apple Push Notifications service enabled, record its Key ID and securely retain its one-time downloadable private key. For TestFlight, create the App Store Connect app record for `com.itorah.shortcuts.hub`.
 
 ## GitHub Actions secrets
 
@@ -29,9 +29,9 @@ At https://github.com/davidpovarsky/Bark/settings/secrets/actions set:
 
 The manual workflow `personal-apple-signed-ipa.yml` validates the profiles, imports signing credentials into a temporary keychain, archives and verifies all signed bundles, then uploads an IPA artifact. TestFlight upload is opt-in. It does not publish to the App Store.
 
-## Cloudflare Worker
+## Oracle native push server
 
-In the `bark-worker` Cloudflare Worker, set secrets `APNS_PRIVATE_KEY` (actual APNs p8 PEM) and `APNS_KEY_ID` (matching APNs key ID). The Worker branch `fix/apns-config` sets nonsecret `APNS_TEAM_ID=NA6HPWARQ2`, `APNS_TOPIC=com.davidpovarsky.bark`, `APNS_ENVIRONMENT=production`. Deploy only after the secrets are present: the original embedded vendor APNs key was removed.
+See [Oracle push integration](../OraclePush/README.md). Public staging endpoint: https://torah-social.tail0a6c7d.ts.net:10000/itorah-push/ (no client VPN). Configure the native backend with the authorized APNs provider key and production topic after provisioning; do not reuse App Store Connect or upstream provider credentials.
 
 ## Testing
 
