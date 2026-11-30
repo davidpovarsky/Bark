@@ -6,8 +6,8 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[2]
 team = "NA6HPWARQ2"
-bundle = "com.davidpovarsky.bark"
-group = "group.com.davidpovarsky.bark"
+bundle = "com.itorah.shortcuts.hub"
+group = "group.com.itorah.shortcuts.hub"
 roles = {
     "me.fin.bark.NotificationServiceExtension": (bundle + ".NotificationServiceExtension", "SERVICE"),
     "me.fin.bark.NotificationContent": (bundle + ".NotificationContent", "CONTENT"),
