@@ -76,3 +76,16 @@ new='${time}     INFO    [${status}] ${method} ${latency}\\n'
 assert body.count(old)==1, "unexpected upstream logging configuration"
 router.write_text(body.replace(old,new))
 print("Native HTTP request log redacted")
+
+
+# The authenticated loopback gateway generates a 256-bit device capability.
+# Native bbolt must preserve this explicit key on its first registration.
+# The native HTTP listener is not publicly exposed.
+bbolt=ROOT/"database/bbolt.go"
+s=bbolt.read_text()
+old='if key == "" || bucket.Get([]byte(key)) == nil {'
+assert s.count(old)==1, "unexpected native device key allocation"
+s=s.replace(old, 'if key == "" {')
+s=s.replace('// If the deviceKey is empty or the corresponding deviceToken cannot be obtained from the database,\n\t\t// it is considered as a new device registration', '// Preserve an explicit authenticated gateway-provided key, including on first registration.')
+bbolt.write_text(s)
+print("Native bbolt preserves explicit gateway keys")
