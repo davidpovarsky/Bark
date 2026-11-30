@@ -12,12 +12,11 @@ permissions:
 
 jobs:
   signed:
-    runs-on: macos-15-intel
+    runs-on: xcode-27
     steps:
       - uses: actions/checkout@v4
-      - uses: maxim-lobanov/setup-xcode@v1
-        with:
-          xcode-version: latest-stable
+      - name: Verify Xcode 27
+        run: xcodebuild -version
       - name: Verify required credentials are configured
         env:
           CERT: ${{ secrets.APPLE_CERTIFICATE_P12_B64 }}
@@ -85,6 +84,7 @@ jobs:
           python3 Integration/Scripts/apply_overlay.py
           python3 Integration/Scripts/apply_ui_overlay.py
           python3 Integration/Scripts/apply_signed_identity.py
+          python3 Integration/Scripts/apply_pairing_overlay.py
           python3 Integration/Scripts/verify_ui_overlay.py
           python3 Integration/Scripts/verify_cleanup_overlay.py
           git diff --exit-code -- Vendor/Deflector
