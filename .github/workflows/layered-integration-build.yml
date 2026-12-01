@@ -1,7 +1,7 @@
 name: Layered Integration iOS Build
 on:
   push:
-    branches: [feature/source-layered-integration, feature/itorah-oracle-push-20261130]
+    branches: [feature/source-layered-integration, feature/itorah-oracle-push-20261130, feature/itorah-app-attest-20261201]
   workflow_dispatch:
 jobs:
   build:
@@ -16,7 +16,7 @@ jobs:
         run: python3 Integration/Scripts/apply_ui_overlay.py
       - name: Apply iTorah identity and pairing overlays
         run: |
-          if [ "$GITHUB_REF_NAME" = "feature/itorah-oracle-push-20261130" ]; then
+          if [[ "$GITHUB_REF_NAME" == feature/itorah-oracle-push-* || "$GITHUB_REF_NAME" == feature/itorah-app-attest-* ]]; then
             python3 Integration/Scripts/apply_signed_identity.py
             python3 Integration/Scripts/apply_pairing_overlay.py
           fi

@@ -51,6 +51,7 @@ for restricted in (
 ):
     ent.pop(restricted, None)
 ent["aps-environment"] = "production"
+ent["com.apple.developer.devicecheck.appattest-environment"] = "production"
 ent["com.apple.security.application-groups"] = [group]
 with main.open("wb") as f:
     plistlib.dump(ent, f, sort_keys=False)

@@ -11,3 +11,6 @@ Pods/
 ._.*
 xcuserdata
 buildServer.json
+
+.attest-venv/
+__pycache__/

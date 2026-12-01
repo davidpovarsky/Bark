@@ -1,0 +1,4 @@
+cryptography==46.0.7
+cbor2==5.9.0
+pyOpenSSL==25.3.0
+asn1crypto==1.5.1

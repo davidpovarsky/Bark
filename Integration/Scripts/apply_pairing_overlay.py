@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Materialize iTorah-only registration, pairing UI, and ordinary notification permissions."""
+"""Materialize iTorah App Attest registration, connection status, and ordinary notification permissions."""
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 def change(file, old, new):
@@ -19,50 +19,69 @@ change("Common/ServerManager.swift", "let apis = servers.map { server in\n      
 manager.write_text(manager.read_text()+"\n"+(ROOT/"Integration/App/iTorahPairingClient.swift").read_text())
 # Explicit ordinary notification permission; the iTorah profile lacks Critical Alerts.
 change("Common/Client.swift","[.alert, .sound, .badge, .criticalAlert]","[.alert, .sound, .badge]")
+# Request the ordinary permission on first launch, then obtain APNs token
+# automatically on every authorized launch/foreground transition.
+change("Bark/AppDelegate.swift",
+       "if settings.authorizationStatus == .authorized {",
+       "if [.notDetermined, .authorized, .provisional, .ephemeral].contains(settings.authorizationStatus) {")
+change("Bark/SceneDelegate.swift", "import UIKit", "import UIKit\nimport UserNotifications")
+change("Bark/SceneDelegate.swift", "    func sceneWillEnterForeground(_ scene: UIScene) {\n",'''    func sceneWillEnterForeground(_ scene: UIScene) {
+        UNUserNotificationCenter.current().getNotificationSettings { settings in
+            guard [.authorized, .provisional, .ephemeral].contains(settings.authorizationStatus) else { return }
+            DispatchQueue.main.async {
+                UIApplication.shared.registerForRemoteNotifications()
+            }
+        }
+''')
+
 home="Controller/HomeViewController.swift"
-change(home,"    private let scrollView: UIScrollView = {","    private var shownPairingCode: String?\n    private let scrollView: UIScrollView = {")
+change(home,"    private let scrollView: UIScrollView = {",'''    private let connectionStatus: UILabel = {
+        let label = UILabel()
+        label.font = .preferredFont(forTextStyle: .footnote)
+        label.textColor = .secondaryLabel
+        label.numberOfLines = 0
+        label.isHidden = true
+        return label
+    }()
+    private let scrollView: UIScrollView = {''')
+change(home,"[permissionCard, exampleCard, settingsCard, documentsCard]", "[permissionCard, connectionStatus, exampleCard, settingsCard, documentsCard]")
 change(home,"        if settings.criticalAlertSetting == .disabled {\n            return .criticalAlert\n        }\n","")
 change(home,"settings.authorizationStatus == .denied || settings.criticalAlertSetting == .disabled","settings.authorizationStatus == .denied")
 change(home,"[.alert, .sound, .badge, .criticalAlert]","[.alert, .sound, .badge]")
 change(home,"    private func bindAppLifecycle() {\n",'''    private func bindAppLifecycle() {
         NotificationCenter.default.rx.notification(ITorahPairingClient.updateNotification)
             .observe(on: MainScheduler.instance)
-            .subscribe(onNext: { [weak self] _ in
-                self?.showITorahPairingIfNeeded()
-            }).disposed(by: rx.disposeBag)
+            .subscribe(onNext: { [weak self] _ in self?.updateConnectionStatus() })
+            .disposed(by: rx.disposeBag)
+        ServerManager.shared.currentServerUpdateRelay
+            .observe(on: MainScheduler.instance)
+            .subscribe(onNext: { [weak self] _ in self?.updateConnectionStatus() })
+            .disposed(by: rx.disposeBag)
 ''')
 change(home,"    override func bindViewModel() {\n",'''    override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
-        showITorahPairingIfNeeded()
+        updateConnectionStatus()
     }
 
-    private func showITorahPairingIfNeeded(force: Bool = false) {
+    private func updateConnectionStatus() {
         let server = ServerManager.shared.currentServer
-        guard ITorahPairingClient.manages(server.address), server.key.isEmpty,
-              let code = ITorahPairingClient.pendingCode, viewIfLoaded?.window != nil,
-              presentedViewController == nil,
-              force || shownPairingCode != code else { return }
-        shownPairingCode = code
+        guard ITorahPairingClient.manages(server.address) else {
+            connectionStatus.isHidden = true
+            return
+        }
         let hebrew = Locale.preferredLanguages.first?.hasPrefix("he") == true
-        let message = hebrew
-            ? "קוד החיבור שלך: \\(code)\\nאשר את הקוד בשרת iTorah ולאחר מכן לחץ על רענון. אין צורך ב-VPN."
-            : "Your pairing code: \\(code)\\nApprove this code on your iTorah server, then tap Refresh. No VPN is required."
-        let alert = UIAlertController(title: hebrew ? "חיבור לשרת iTorah" : "Pair with iTorah", message: message, preferredStyle: .alert)
-        alert.addAction(UIAlertAction(title: hebrew ? "רענון" : "Refresh", style: .default) { [weak self] _ in
-            self?.shownPairingCode = nil
-            ServerManager.shared.syncAllServers()
-        })
-        alert.addAction(UIAlertAction(title: hebrew ? "אחר כך" : "Later", style: .cancel))
-        present(alert, animated: true)
+        connectionStatus.isHidden = false
+        connectionStatus.text = ITorahPairingClient.statusMessage ??
+            (server.key.isEmpty
+             ? (hebrew ? "החיבור לשרת מתבצע אוטומטית." : "Connecting automatically…")
+             : (hebrew ? "מחובר לשרת iTorah" : "Connected to iTorah"))
     }
 
     override func bindViewModel() {
 ''')
 change(home,"            self.testExampleRelay.accept(type)",'''            let server = ServerManager.shared.currentServer
             if ITorahPairingClient.manages(server.address), server.key.isEmpty {
-                if ITorahPairingClient.pendingCode != nil {
-                    self.showITorahPairingIfNeeded(force: true)
-                } else if Client.shared.deviceToken.value != nil {
+                if Client.shared.deviceToken.value != nil {
                     ServerManager.shared.syncAllServers()
                 } else {
                     UIApplication.shared.registerForRemoteNotifications()
@@ -95,4 +114,4 @@ for file in ("Bark/Intents/PushToCurrentIntent.swift","Bark/Intents/PushToOtherI
             destination = managedURL
         }
         let response = await AF.request(destination, method: .post, parameters: params, encoding: JSONEncoding.default)''')
-print("iTorah pairing and ordinary notification permission overlay materialized")
+print("iTorah automatic App Attest registration and ordinary notification permission overlay materialized")

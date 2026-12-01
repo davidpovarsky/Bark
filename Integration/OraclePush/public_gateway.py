@@ -13,6 +13,10 @@ DELIVERY = os.environ.get("ITORAH_DELIVERY_READY", "0") == "1"
 PUBLIC_URL = os.environ.get("ITORAH_PUBLIC_URL", "https://torah-social.tail0a6c7d.ts.net:10000/itorah-push").rstrip("/")
 PREFIX = "/itorah-push"
 TTL = 900
+AUTO_ENROLL = os.environ.get("ITORAH_AUTO_ENROLL", "0") == "1"
+ATTEST_VERSIONS = frozenset(filter(None, os.environ.get("ITORAH_ATTEST_VERSIONS", "").split(",")))
+ATTEST_LIMIT = 32
+ATTEST_TTL = 300
 MAX_BODY = 8192
 MAX_CONTROL_BODY = 65536
 MAX_RESULT_BODY = 16 * 1024 * 1024
@@ -58,6 +62,18 @@ def connect():
         token_hash TEXT PRIMARY KEY, client_id TEXT NOT NULL,
         device_key TEXT NOT NULL, scope TEXT NOT NULL,
         expires INTEGER NOT NULL, kind TEXT NOT NULL)""")
+    c.execute("""CREATE TABLE IF NOT EXISTS attest_keys(
+        installation TEXT PRIMARY KEY, key_id TEXT UNIQUE NOT NULL,
+        public_key BLOB NOT NULL, receipt BLOB NOT NULL,
+        counter INTEGER NOT NULL, token_hash TEXT UNIQUE NOT NULL,
+        version TEXT NOT NULL, created INTEGER NOT NULL,
+        state TEXT NOT NULL CHECK(state IN ('pending','active','revoked')))""")
+    c.execute("""CREATE TABLE IF NOT EXISTS attest_retired_keys(
+        key_id TEXT PRIMARY KEY, installation TEXT NOT NULL, retired INTEGER NOT NULL)""")
+    c.execute("""CREATE TABLE IF NOT EXISTS attest_challenges(
+        installation TEXT PRIMARY KEY, challenge TEXT UNIQUE NOT NULL,
+        key_id TEXT NOT NULL, token_hash TEXT NOT NULL,
+        mode TEXT NOT NULL, previous_key_id TEXT, created INTEGER NOT NULL, expires INTEGER NOT NULL)""")
     return c
 
 
@@ -98,6 +114,9 @@ def register(obj):
     t = now()
     with contextlib.closing(connect()) as c:
         c.execute("BEGIN IMMEDIATE")
+        if c.execute("SELECT 1 FROM attest_keys WHERE installation=?", (identity,)).fetchone():
+            c.execute("ROLLBACK")
+            return 403, {"code": 403, "message": "App Attest registration required"}
         c.execute("DELETE FROM devices WHERE approved=0 AND expires<=?", (t,))
         row = c.execute("SELECT code,expires,approved,push_key FROM devices WHERE installation=?", (identity,)).fetchone()
         if not row:
@@ -130,6 +149,191 @@ def register(obj):
     except (ValueError, TypeError, AttributeError):
         return 503, {"code": 503, "message": "Registration backend unavailable"}
     return 200, {"code": 200, "data": {"state": "paired", "key": key}}
+
+
+def attest_error(code, message):
+    return code, {"code": code, "message": message}
+
+
+def attest_fields(obj):
+    from app_attest import b64, need
+    secret = obj.get("installation_secret")
+    token = obj.get("devicetoken")
+    kid = obj.get("key_id")
+    need(isinstance(secret, str) and HEX.fullmatch(secret))
+    need(isinstance(token, str) and TOKEN.fullmatch(token))
+    key_id = b64(kid, 32)
+    need(len(key_id) == 32)
+    return secret, token.lower(), kid, key_id
+
+
+def attest_challenge(obj):
+    if not AUTO_ENROLL or not ATTEST_VERSIONS:
+        return attest_error(503, "Automatic registration not enabled")
+    try:
+        secret, token, kid, _ = attest_fields(obj)
+    except (ValueError, TypeError):
+        return attest_error(400, "Invalid registration")
+    identity, token_hash, t = hash_secret(secret), hash_token(token), now()
+    with contextlib.closing(connect()) as c:
+        c.execute("BEGIN IMMEDIATE")
+        c.execute("DELETE FROM attest_challenges WHERE expires<=?", (t,))
+        prior = c.execute("SELECT key_id,state FROM attest_keys WHERE installation=?", (identity,)).fetchone()
+        previous_key_id = None
+        if c.execute("SELECT 1 FROM attest_retired_keys WHERE key_id=?", (kid,)).fetchone():
+            c.execute("ROLLBACK")
+            return attest_error(403, "Installation not authorized")
+        if prior:
+            device = c.execute("SELECT approved,push_key FROM devices WHERE installation=?", (identity,)).fetchone()
+            if prior[1] == "revoked" or not device:
+                c.execute("ROLLBACK")
+                return attest_error(403, "Installation not authorized")
+            if prior[0] == kid:
+                mode = "assert"
+            else:
+                # Reinstallation invalidates the device-bound App Attest key.
+                # Recovery requires the original high-entropy installation
+                # credential plus the original device capability for an active
+                # installation, and fresh genuine TestFlight attestation.
+                recovery = obj.get("recovery_key")
+                if device[0] and (not isinstance(recovery, str) or not HEX.fullmatch(recovery)
+                                  or not hmac.compare_digest(recovery, device[1])):
+                    c.execute("ROLLBACK")
+                    return attest_error(403, "Installation not authorized")
+                if c.execute("SELECT 1 FROM attest_keys WHERE key_id=?", (kid,)).fetchone():
+                    c.execute("ROLLBACK")
+                    return attest_error(403, "Installation not authorized")
+                mode = "rotate"
+                previous_key_id = prior[0]
+        else:
+            if c.execute("SELECT 1 FROM attest_keys WHERE key_id=?", (kid,)).fetchone():
+                c.execute("ROLLBACK")
+                return attest_error(403, "Installation not authorized")
+            if c.execute("SELECT count(*) FROM attest_keys").fetchone()[0] >= ATTEST_LIMIT:
+                c.execute("ROLLBACK")
+                return attest_error(429, "Enrollment capacity reached")
+            mode = "attest"
+        previous = c.execute("SELECT created FROM attest_challenges WHERE installation=?", (identity,)).fetchone()
+        if previous and t - previous[0] < 2:
+            c.execute("ROLLBACK")
+            return attest_error(429, "Try again shortly")
+        if mode == "attest" and not previous and c.execute("SELECT count(*) FROM attest_challenges WHERE mode='attest'").fetchone()[0] >= 256:
+            c.execute("ROLLBACK")
+            return attest_error(429, "Registration capacity reached")
+        challenge = secrets.token_hex(32)
+        c.execute("INSERT OR REPLACE INTO attest_challenges VALUES(?,?,?,?,?,?,?,?)",
+                  (identity, challenge, kid, token_hash, mode, previous_key_id, t, t + ATTEST_TTL))
+        c.execute("COMMIT")
+    return 200, {"code": 200, "data": {"challenge": challenge, "mode": mode, "expires_in": ATTEST_TTL}}
+
+
+def attest_register(obj):
+    if not AUTO_ENROLL or not ATTEST_VERSIONS:
+        return attest_error(503, "Automatic registration not enabled")
+    from app_attest import b64, verify_attestation, verify_assertion
+    from cryptography.exceptions import InvalidSignature, UnsupportedAlgorithm
+    from cryptography.x509 import ExtensionNotFound
+    import subprocess
+    from OpenSSL.crypto import X509StoreContextError, Error as OpenSSLError
+    import cbor2
+    try:
+        secret, token, kid, key_id = attest_fields(obj)
+        challenge = obj.get("challenge")
+        if not isinstance(challenge, str) or not HEX.fullmatch(challenge):
+            raise ValueError()
+        proof = b64(obj.get("proof"), 40000)
+    except (ValueError, TypeError):
+        return attest_error(400, "Invalid registration")
+    identity, token_hash, t = hash_secret(secret), hash_token(token), now()
+    with contextlib.closing(connect()) as c:
+        c.execute("BEGIN IMMEDIATE")
+        row = c.execute("SELECT challenge,key_id,token_hash,mode,expires,previous_key_id FROM attest_challenges WHERE installation=?", (identity,)).fetchone()
+        if not row or row[:3] != (challenge, kid, token_hash) or row[4] <= t:
+            c.execute("ROLLBACK")
+            return attest_error(403, "Invalid or expired challenge")
+        mode, previous_key_id = row[3], row[5]
+        # Consume before expensive verification, even on invalid proof; never replay.
+        c.execute("DELETE FROM attest_challenges WHERE installation=?", (identity,))
+        prior = c.execute("SELECT key_id,public_key,counter FROM attest_keys WHERE installation=?", (identity,)).fetchone()
+        c.execute("COMMIT")
+    client_data = "\n".join(("itorah-registration-v2", mode, challenge, secret, token, kid)).encode("ascii")
+    try:
+        if (mode == "attest" and prior is None) or (mode == "rotate" and prior and prior[0] == previous_key_id):
+            public_key, receipt, version = verify_attestation(proof, key_id, client_data, ATTEST_VERSIONS)
+            counter = 0
+        elif mode == "assert" and prior and prior[0] == kid:
+            counter, version = verify_assertion(proof, prior[1], client_data, prior[2], ATTEST_VERSIONS)
+        else:
+            return attest_error(403, "Installation not authorized")
+    except (ValueError, TypeError, KeyError, IndexError, AttributeError, OverflowError, RecursionError, InvalidSignature,
+            X509StoreContextError, OpenSSLError, cbor2.CBORDecodeError, ExtensionNotFound, UnsupportedAlgorithm):
+        return attest_error(403, "Invalid App Attest evidence")
+    except (OSError, TimeoutError, subprocess.TimeoutExpired):
+        return attest_error(503, "App Attest verification unavailable")
+    with contextlib.closing(connect()) as c:
+        c.execute("BEGIN IMMEDIATE")
+        current = c.execute("SELECT key_id,counter,state FROM attest_keys WHERE installation=?", (identity,)).fetchone()
+        device = c.execute("SELECT approved,push_key FROM devices WHERE installation=?", (identity,)).fetchone()
+        conflict = c.execute("SELECT 1 FROM attest_keys WHERE (key_id=? OR token_hash=?) AND installation<>?", (kid, token_hash, identity)).fetchone()
+        retired = c.execute("SELECT 1 FROM attest_retired_keys WHERE key_id=?", (kid,)).fetchone()
+        if conflict or retired or (mode == "assert" and (not current or current[0] != kid or counter <= current[1] or current[2] == "revoked" or not device)) or (mode == "attest" and current) or (mode == "rotate" and (not current or current[0] != previous_key_id or current[2] == "revoked" or not device)):
+            c.execute("ROLLBACK")
+            return attest_error(403, "Installation not authorized")
+        if mode == "attest" and c.execute("SELECT count(*) FROM attest_keys").fetchone()[0] >= ATTEST_LIMIT:
+            c.execute("ROLLBACK")
+            return attest_error(429, "Enrollment capacity reached")
+        # Persist verified identity before asking the backend. A failed APNs
+        # mapping must be retryable using assertions, not a new attestation.
+        # Existing approved legacy installations keep their capability.
+        key = device[1] if device and device[1] else secrets.token_hex(32)
+        if mode == "attest":
+            c.execute("""INSERT INTO devices(installation,approved,push_key,last_seen)
+                VALUES(?,0,?,?) ON CONFLICT(installation) DO UPDATE SET
+                push_key=excluded.push_key,last_seen=excluded.last_seen,code=NULL,expires=NULL""",
+                      (identity, key, t))
+            c.execute("INSERT INTO attest_keys VALUES(?,?,?,?,?,?,?,?,?)",
+                      (identity, kid, public_key, receipt, counter, token_hash, version, t, "pending"))
+        elif mode == "rotate":
+            c.execute("INSERT INTO attest_retired_keys VALUES(?,?,?)", (previous_key_id, identity, t))
+            c.execute("UPDATE attest_keys SET key_id=?,public_key=?,receipt=?,counter=0,token_hash=?,version=?,state='pending' WHERE installation=?",
+                      (kid, public_key, receipt, token_hash, version, identity))
+        else:
+            c.execute("UPDATE attest_keys SET counter=?, token_hash=?,version=? WHERE installation=?",
+                      (counter, token_hash, version, identity))
+        # Keep verification, token mapping and approval serialized. Pending
+        # entries cannot use push/MCP. The proof and counter remain consumed
+        # even if the native backend is temporarily unavailable.
+        status, raw = backend("/register", {"device_key": key, "device_token": token, "device_type": "ios"})
+        try:
+            if status != 200 or json.loads(raw).get("code") != 200 or json.loads(raw).get("data", {}).get("device_key") != key:
+                raise ValueError()
+        except (ValueError, TypeError, AttributeError):
+            c.execute("COMMIT")
+            return attest_error(503, "Registration backend unavailable")
+        c.execute("UPDATE devices SET approved=1,last_seen=?,code=NULL,expires=NULL WHERE installation=?", (t, identity))
+        c.execute("UPDATE attest_keys SET state='active' WHERE installation=?", (identity,))
+        c.execute("COMMIT")
+    return 200, {"code": 200, "data": {"state": "paired", "key": key}}
+
+
+def revoke_installation(identity):
+    """Local administrator action. Retain the revoked key association so
+    that stale proofs cannot reopen the installation."""
+    if not isinstance(identity, str) or not HEX.fullmatch(identity):
+        raise SystemExit("Expected installation digest")
+    with contextlib.closing(connect()) as c:
+        c.execute("BEGIN IMMEDIATE")
+        row = c.execute("SELECT push_key FROM devices WHERE installation=? AND EXISTS(SELECT 1 FROM attest_keys WHERE installation=?)", (identity, identity)).fetchone()
+        if not row:
+            c.execute("ROLLBACK")
+            raise SystemExit("No attested installation matched")
+        c.execute("UPDATE attest_keys SET state='revoked' WHERE installation=?", (identity,))
+        c.execute("UPDATE devices SET approved=0 WHERE installation=?", (identity,))
+        c.execute("DELETE FROM attest_challenges WHERE installation=?", (identity,))
+        for table in ("oauth_tokens", "oauth_codes", "mcp_pair_codes"):
+            c.execute("DELETE FROM " + table + " WHERE device_key=?", (row[0],))
+        c.execute("COMMIT")
+    print("Installation revoked; all gateway and OAuth access disabled")
 
 
 def approve(code):
@@ -677,7 +881,7 @@ def oauth_exchange_token(params):
                 return 400, {"error": "invalid_grant"}
             c.execute("DELETE FROM oauth_codes WHERE code=?", (code,))
             client_id, saved_uri, challenge, scope, device_key, expires = row
-            if expires <= t or (redirect_uri and redirect_uri != saved_uri):
+            if expires <= t or (redirect_uri and redirect_uri != saved_uri) or not c.execute("SELECT 1 FROM devices WHERE push_key=? AND approved=1", (device_key,)).fetchone():
                 c.execute("COMMIT")
                 return 400, {"error": "invalid_grant"}
             expected = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode("ascii")).digest()).rstrip(b"=").decode("ascii")
@@ -716,6 +920,9 @@ def oauth_exchange_token(params):
                 c.execute("ROLLBACK")
                 return 400, {"error": "invalid_grant"}
             client_id, device_key, scope, _ = row
+            if not c.execute("SELECT 1 FROM devices WHERE push_key=? AND approved=1", (device_key,)).fetchone():
+                c.execute("ROLLBACK")
+                return 400, {"error": "invalid_grant"}
             access = "itok_" + secrets.token_urlsafe(32)
             c.execute(
                 "INSERT INTO oauth_tokens(token_hash,client_id,device_key,scope,expires,kind) VALUES(?,?,?,?,?,?)",
@@ -740,7 +947,7 @@ def verify_bearer(auth_header):
     t = now()
     with contextlib.closing(connect()) as c:
         row = c.execute(
-            "SELECT device_key,scope,expires FROM oauth_tokens WHERE token_hash=? AND kind='access'",
+            "SELECT o.device_key,o.scope,o.expires FROM oauth_tokens o JOIN devices d ON d.push_key=o.device_key AND d.approved=1 WHERE o.token_hash=? AND o.kind='access'",
             (hash_token(raw),),
         ).fetchone()
     if not row or row[2] <= t:
@@ -1093,7 +1300,7 @@ class Gateway(BaseHTTPRequestHandler):
             self.respond(200, render_authorize_html(ctx), content_type="text/html; charset=utf-8")
         elif p == "/mcp":
             self.respond(405, {"error": "Use authenticated JSON-RPC POST"}, extra_headers={"Allow": "POST"})
-        elif p in ("/register", "/push", "/bridge/result", "/bridge/mcp-code"):
+        elif p in ("/register", "/register/challenge", "/register/attest", "/push", "/bridge/result", "/bridge/mcp-code"):
             self.respond(405, {"code": 405, "message": "Use authenticated JSON POST"})
         else:
             self.respond(404, {"code": 404, "message": "Not found"})
@@ -1127,7 +1334,7 @@ class Gateway(BaseHTTPRequestHandler):
                 with contextlib.closing(connect()) as c:
                     c.execute("BEGIN IMMEDIATE")
                     row = c.execute(
-                        "SELECT device_key FROM mcp_pair_codes WHERE code=? AND used=0 AND expires>?",
+                        "SELECT m.device_key FROM mcp_pair_codes m JOIN devices d ON d.push_key=m.device_key AND d.approved=1 WHERE m.code=? AND m.used=0 AND m.expires>?",
                         (mcp_code, t),
                     ).fetchone()
                     if row:
@@ -1217,13 +1424,13 @@ class Gateway(BaseHTTPRequestHandler):
             self.respond(s, b)
             return
 
-        if p not in ("/register", "/push", "/bridge/result", "/bridge/mcp-code"):
+        if p not in ("/register", "/register/challenge", "/register/attest", "/push", "/bridge/result", "/bridge/mcp-code"):
             self.respond(404, {"code": 404, "message": "Not found"})
             return
         if self.headers.get("Transfer-Encoding") or self.headers.get_content_type() != "application/json":
             self.respond(415, {"code": 415, "message": "JSON required"})
             return
-        limit = MAX_RESULT_BODY if p == "/bridge/result" else MAX_BODY
+        limit = MAX_RESULT_BODY if p == "/bridge/result" else MAX_CONTROL_BODY if p == "/register/attest" else MAX_BODY
         try:
             obj = json.loads(self.read_body(limit))
             if not isinstance(obj, dict):
@@ -1234,13 +1441,17 @@ class Gateway(BaseHTTPRequestHandler):
         try:
             if p == "/register":
                 s, b = register(obj)
+            elif p == "/register/challenge":
+                s, b = attest_challenge(obj)
+            elif p == "/register/attest":
+                s, b = attest_register(obj)
             elif p == "/push":
                 s, b = push(obj)
             elif p == "/bridge/result":
                 s, b = handle_bridge_result(obj)
             else:
                 s, b = handle_mcp_code_request(obj)
-        except (OSError, sqlite3.Error):
+        except (OSError, sqlite3.Error, ImportError):
             s, b = 503, {"code": 503, "message": "Service unavailable"}
         self.respond(s, b)
 
@@ -1269,10 +1480,13 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--approve", metavar="PAIRING_CODE")
     ap.add_argument("--mcp-code", metavar="DEVICE_KEY")
+    ap.add_argument("--revoke-installation", metavar="INSTALLATION_DIGEST")
     ap.add_argument("--port", type=int, default=38263)
     args = ap.parse_args()
     if args.approve:
         approve(args.approve)
+    elif args.revoke_installation:
+        revoke_installation(args.revoke_installation)
     elif args.mcp_code:
         code = mint_mcp_code_for_key(args.mcp_code.strip())
         if not code:
