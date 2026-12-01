@@ -47,6 +47,41 @@ enum ITorahPairingClient {
         return nil
     }
 
+    private static func persistDeviceKey(_ key: String) {
+        let identity: [String: Any] = [
+            kSecClass as String: kSecClassGenericPassword,
+            kSecAttrService as String: "com.itorah.shortcuts.hub.pairing",
+            kSecAttrAccount as String: "device-key-v1"
+        ]
+        var update = identity
+        update[kSecValueData as String] = Data(key.utf8)
+        let status = SecItemUpdate(identity as CFDictionary, [kSecValueData as String: Data(key.utf8)] as CFDictionary)
+        if status == errSecItemNotFound {
+            var add = identity
+            add[kSecAttrAccessible as String] = kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
+            add[kSecValueData as String] = Data(key.utf8)
+            _ = SecItemAdd(add as CFDictionary, nil)
+        }
+    }
+
+    static func cachedDeviceKey() -> String? {
+        var query: [String: Any] = [
+            kSecClass as String: kSecClassGenericPassword,
+            kSecAttrService as String: "com.itorah.shortcuts.hub.pairing",
+            kSecAttrAccount as String: "device-key-v1",
+            kSecReturnData as String: true,
+            kSecMatchLimit as String: kSecMatchLimitOne
+        ]
+        var item: CFTypeRef?
+        guard SecItemCopyMatching(query as CFDictionary, &item) == errSecSuccess,
+              let bytes = item as? Data,
+              let value = String(data: bytes, encoding: .utf8),
+              value.range(of: "^[a-f0-9]{64}$", options: .regularExpression) != nil else {
+            return nil
+        }
+        return value
+    }
+
     static func register(_ server: Server, token: String) -> Observable<(Server, String?)> {
         return Observable.create { observer in
             guard manages(server.address), let secret = installationSecret(),
@@ -77,6 +112,7 @@ enum ITorahPairingClient {
                     if status == 200, let returned = data?["key"] as? String,
                        returned.range(of: "^[a-f0-9]{64}$", options: .regularExpression) != nil {
                         key = returned
+                        persistDeviceKey(returned)
                     } else if status == 202, let code = data?["pairing_code"] as? String,
                               code.range(of: "^[0-9]{8}$", options: .regularExpression) != nil {
                         pendingCode = code

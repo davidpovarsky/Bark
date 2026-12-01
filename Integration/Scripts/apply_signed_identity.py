@@ -19,6 +19,7 @@ pbx = pbx_path.read_text(encoding="utf-8")
 assert pbx.count("5U8LBRXG3A") >= 4, "Unexpected upstream team configuration"
 pbx = pbx.replace("5U8LBRXG3A", team)
 pbx = pbx.replace('DEVELOPMENT_TEAM = "";', f"DEVELOPMENT_TEAM = {team};")
+pbx = pbx.replace('"iPhone Distribution"', '"Apple Distribution"')
 for original, (new, role) in roles.items():
     assert pbx.count(f"PRODUCT_BUNDLE_IDENTIFIER = {original};") == 2, original
     name = os.environ.get(f"BARK_PROFILE_{role}_NAME", "").strip()
@@ -31,6 +32,14 @@ for original, (new, role) in roles.items():
     pbx = pbx.replace(f"PRODUCT_BUNDLE_IDENTIFIER = {original};", f"PRODUCT_BUNDLE_IDENTIFIER = {new};")
 assert "5U8LBRXG3A" not in pbx
 pbx_path.write_text(pbx, encoding="utf-8")
+
+app_info = root / "Bark" / "Info.plist"
+with app_info.open("rb") as f:
+    app_info_data = plistlib.load(f)
+app_info_data["CFBundleDisplayName"] = "iTorah Shortcuts Hub"
+app_info_data["iTorahShortcutsAppGroup"] = group
+with app_info.open("wb") as f:
+    plistlib.dump(app_info_data, f, sort_keys=False)
 
 main = root / "Bark" / "Bark.entitlements"
 with main.open("rb") as f:

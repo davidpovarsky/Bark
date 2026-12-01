@@ -1,0 +1,12 @@
+.build/
+.swiftpm/
+.DS_Store
+DerivedData/
+*.xcuserstate
+*.mobileprovision
+*.ipa
+
+*.xcodeproj/
+*.xcresult/
+*.xcarchive/
+__MACOSX/

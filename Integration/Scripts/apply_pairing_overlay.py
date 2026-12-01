@@ -45,8 +45,8 @@ change(home,"    override func bindViewModel() {\n",'''    override func viewDid
         shownPairingCode = code
         let hebrew = Locale.preferredLanguages.first?.hasPrefix("he") == true
         let message = hebrew
-            ? "קוד החיבור שלך: \(code)\\nאשר את הקוד בשרת iTorah ולאחר מכן לחץ על רענון. אין צורך ב-VPN."
-            : "Your pairing code: \(code)\\nApprove this code on your iTorah server, then tap Refresh. No VPN is required."
+            ? "קוד החיבור שלך: \\(code)\\nאשר את הקוד בשרת iTorah ולאחר מכן לחץ על רענון. אין צורך ב-VPN."
+            : "Your pairing code: \\(code)\\nApprove this code on your iTorah server, then tap Refresh. No VPN is required."
         let alert = UIAlertController(title: hebrew ? "חיבור לשרת iTorah" : "Pair with iTorah", message: message, preferredStyle: .alert)
         alert.addAction(UIAlertAction(title: hebrew ? "רענון" : "Refresh", style: .default) { [weak self] _ in
             self?.shownPairingCode = nil
