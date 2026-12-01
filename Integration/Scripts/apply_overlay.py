@@ -121,6 +121,8 @@ for name, file_id, build_id in files:
         generated.write_text(content, encoding='utf-8')
     elif name == 'HostBindings':
         content = generated.read_text(encoding='utf-8')
+        assert '@Property(' in content, 'HostBindings @Property markers changed upstream'
+        content = content.replace('@Property(', '@AppIntents.EntityProperty(')
         perform_anchor = '        let b=iTorahBridge.shared\n'
         assert content.count(perform_anchor) == 1, 'HostBindings perform() anchor changed'
         content = content.replace(perform_anchor, '        await ITorahBridgeRelay.drainInbox()\n' + perform_anchor)
