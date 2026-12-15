@@ -5,11 +5,12 @@ import iTorahShortcutsKit
 /// Host management sheet inside the Shortcuts tab for ChatGPT MCP pairing and Bridge diagnostics.
 struct ShortcutsHubBridgeView: View {
     @State private var deviceKeyPresent = false
-    @State private var mcpCode: String?
+    @State private var mcpCode: MCPPairingCode?
     @State private var mcpURL: String = ITorahPairingClient.endpoint + "/mcp"
-    @State private var mcpExpiresIn: Int?
     @State private var statusBanner: String?
     @State private var busy = false
+
+    private static let expiredCodeStatus = "תוקף קוד החיבור פג. אפשר ליצור קוד חדש."
 
     var body: some View {
         List {
@@ -39,24 +40,17 @@ struct ShortcutsHubBridgeView: View {
                 }
                 .disabled(!deviceKeyPresent || busy)
 
-                if let mcpCode {
-                    VStack(alignment: .leading, spacing: 6) {
-                        HStack {
-                            Text(mcpCode)
-                                .font(.title2.monospaced().bold())
-                                .textSelection(.enabled)
-                            Spacer()
-                            Button("העתק קוד") {
-                                UIPasteboard.general.string = mcpCode
-                                statusBanner = "קוד החיבור הועתק ללוח."
-                            }
-                            .buttonStyle(.borderedProminent)
+                if let code = mcpCode, code.isValid(at: .now) {
+                    HStack {
+                        Text(code.value)
+                            .font(.title2.monospaced().bold())
+                        Spacer()
+                        Button("העתק קוד") {
+                            guard mcpCode == code, code.isValid(at: .now) else { return }
+                            UIPasteboard.general.string = code.value
+                            statusBanner = "קוד החיבור הועתק ללוח."
                         }
-                        if let mcpExpiresIn {
-                            Text("תקף ל-\(mcpExpiresIn / 60) דקות במסך האישור של ChatGPT.")
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
-                        }
+                        .buttonStyle(.borderedProminent)
                     }
                     .padding(.vertical, 4)
                 }
@@ -93,20 +87,56 @@ struct ShortcutsHubBridgeView: View {
             deviceKeyPresent = await ITorahBridgeRelay.resolveDeviceKey() != nil
             await ITorahBridgeRelay.drainInbox()
         }
+        .task(id: mcpCode?.expiresAt) {
+            guard let deadline = mcpCode?.expiresAt else { return }
+            do {
+                try await ContinuousClock().sleep(until: deadline)
+            } catch {
+                return
+            }
+            guard !Task.isCancelled, mcpCode?.expiresAt == deadline else { return }
+            mcpCode = nil
+            statusBanner = Self.expiredCodeStatus
+        }
     }
 
     @MainActor
     private func requestMCPCode() async {
+        guard !busy else { return }
         busy = true
         defer { busy = false }
         do {
+            let requestedAt = ContinuousClock.now
             let response = try await ITorahBridgeRelay.shared.requestMCPCode()
-            mcpCode = response.code
             mcpURL = response.mcpURL
-            mcpExpiresIn = response.expiresIn
-            statusBanner = "הזן את הקוד במסך ה-OAuth של ChatGPT."
+            let code = MCPPairingCode(
+                value: response.code, requestedAt: requestedAt, validFor: response.expiresIn
+            )
+            if code.isValid(at: .now) {
+                mcpCode = code
+                statusBanner = "הזן את הקוד במסך ה-OAuth של ChatGPT."
+            } else {
+                mcpCode = nil
+                statusBanner = Self.expiredCodeStatus
+            }
         } catch {
             statusBanner = error.localizedDescription
         }
+    }
+}
+
+private struct MCPPairingCode: Equatable {
+    let value: String
+    let expiresAt: ContinuousClock.Instant
+
+    init(value: String, requestedAt: ContinuousClock.Instant, validFor seconds: Int) {
+        self.value = value
+        // The server creates the code during the request. Starting at send time
+        // keeps the local deadline conservative even when the response is delayed.
+        expiresAt = requestedAt.advanced(by: .seconds(seconds))
+    }
+
+    func isValid(at instant: ContinuousClock.Instant) -> Bool {
+        instant < expiresAt
     }
 }
