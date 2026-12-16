@@ -2,9 +2,15 @@ import ActivityKit
 import Foundation
 
 @available(iOS 17.0, *)
-struct HubActivityAttributes: ActivityAttributes {
-    struct ContentState: Codable, Hashable {
-        var shortcuts: [String]
+public struct HubActivityAttributes: ActivityAttributes {
+    public struct ContentState: Codable, Hashable {
+        public var shortcuts: [String]
+        public init(shortcuts: [String]) {
+            self.shortcuts = shortcuts
+        }
     }
-    var title: String
+    public var title: String
+    public init(title: String) {
+        self.title = title
+    }
 }

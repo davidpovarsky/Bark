@@ -2,40 +2,46 @@ import AppIntents
 import UserNotifications
 
 @available(iOS 17.0, *)
-struct StartHubActivityIntent: AppIntent {
-    static let title: LocalizedStringResource = "Start Shortcuts Hub Live Activity"
-    static var openAppWhenRun: Bool = false
-    @Parameter(title: "Shortcut Names (comma separated)") var names: String
-    func perform() async throws -> some IntentResult {
+public struct StartHubActivityIntent: AppIntent {
+    public static let title: LocalizedStringResource = "Start Shortcuts Hub Live Activity"
+    public static var openAppWhenRun: Bool = false
+    @Parameter(title: "Shortcut Names (comma separated)") public var names: String
+
+    public init() {}
+
+    public func perform() async throws -> some IntentResult {
         try await HubActivityManager.shared.start(shortcuts: names.split(separator: ",").map(String.init))
         return .result()
     }
 }
 
 @available(iOS 17.0, *)
-struct StopHubActivityIntent: AppIntent {
-    static let title: LocalizedStringResource = "Stop Shortcuts Hub Live Activity"
-    static var openAppWhenRun: Bool = false
-    func perform() async throws -> some IntentResult {
+public struct StopHubActivityIntent: AppIntent {
+    public static let title: LocalizedStringResource = "Stop Shortcuts Hub Live Activity"
+    public static var openAppWhenRun: Bool = false
+
+    public init() {}
+
+    public func perform() async throws -> some IntentResult {
         await HubActivityManager.shared.stop()
         return .result()
     }
 }
 
 @available(iOS 17.0, *)
-struct HubAutomationAcknowledgedIntent: AppIntent {
-    static let title: LocalizedStringResource = "Acknowledge Shortcuts Hub Automation"
-    static var openAppWhenRun: Bool = false
+public struct HubAutomationAcknowledgedIntent: AppIntent {
+    public static let title: LocalizedStringResource = "Acknowledge Shortcuts Hub Automation"
+    public static var openAppWhenRun: Bool = false
 
     @Parameter(title: "Notification Identifier")
-    var notificationIdentifier: String?
+    public var notificationIdentifier: String?
 
-    init() {}
-    init(notificationIdentifier: String?) {
+    public init() {}
+    public init(notificationIdentifier: String?) {
         self.notificationIdentifier = notificationIdentifier
     }
 
-    func perform() async throws -> some IntentResult {
+    public func perform() async throws -> some IntentResult {
         await HubNotificationCleanup.removeDeflection(identifier: notificationIdentifier)
         return .result()
     }

@@ -4,20 +4,33 @@ import CryptoKit
 import DeviceCheck
 import Foundation
 
-enum ITorahPairingClient {
-    static let endpoint = "https://torah-social.tail0a6c7d.ts.net:10000/itorah-push"
-    static let updateNotification = Notification.Name("iTorahPairingUpdate")
+public enum ITorahPairingClient {
+    public static var endpoint: String {
+        if let configured = Bundle.main.infoDictionary?["iTorahPushEndpoint"] as? String {
+            let trimmed = configured.trimmingCharacters(in: CharacterSet(charactersIn: "/ "))
+            if !trimmed.isEmpty { return trimmed }
+        }
+        return "https://torah-social.tail0a6c7d.ts.net:10000/itorah-push"
+    }
+    public static var bundleIdentifier: String {
+        if let configured = Bundle.main.infoDictionary?["iTorahPushBundleID"] as? String {
+            let trimmed = configured.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !trimmed.isEmpty { return trimmed }
+        }
+        return "com.itorah.shortcuts.hub"
+    }
+    public static let updateNotification = Notification.Name("iTorahPairingUpdate")
     // Accessed from the main queue only.
-    private(set) static var statusMessage: String?
+    public private(set) static var statusMessage: String?
 
-    static func manages(_ address: String) -> Bool {
+    public static func manages(_ address: String) -> Bool {
         address.trimmingCharacters(in: CharacterSet(charactersIn: "/")) == endpoint
     }
 
     private static func installationSecret() -> String? {
         let identity: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: "com.itorah.shortcuts.hub.pairing",
+            kSecAttrService as String: service,
             kSecAttrAccount as String: "installation-v1"
         ]
         func read() -> String? {
@@ -49,10 +62,10 @@ enum ITorahPairingClient {
         return nil
     }
 
-    static func cachedDeviceKey() -> String? {
+    public static func cachedDeviceKey() -> String? {
         var query: [String: Any] = [
             kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: "com.itorah.shortcuts.hub.pairing",
+            kSecAttrService as String: service,
             kSecAttrAccount as String: "device-key-v1",
             kSecReturnData as String: true,
             kSecMatchLimit as String: kSecMatchLimitOne
@@ -67,7 +80,13 @@ enum ITorahPairingClient {
         return value
     }
 
-    private static let service = "com.itorah.shortcuts.hub.pairing"
+    private static var service: String {
+        if let configured = Bundle.main.infoDictionary?["iTorahPairingKeychainService"] as? String {
+            let trimmed = configured.trimmingCharacters(in: .whitespacesAndNewlines)
+            if !trimmed.isEmpty { return trimmed }
+        }
+        return "com.itorah.shortcuts.hub.pairing"
+    }
 
     private static func readKeychain(_ account: String) -> String? {
         let query: [String: Any] = [
@@ -113,7 +132,7 @@ enum ITorahPairingClient {
         }
     }
 
-    private enum RegistrationError: Error {
+    public enum RegistrationError: Error {
         case unsupported, keychain, invalidResponse, server(Int)
     }
 
@@ -122,7 +141,7 @@ enum ITorahPairingClient {
 
     // Keep the network task independent of Rx subscriptions. A repeated
     // foreground/APNs callback must not create a second App Attest key.
-    @MainActor private static func registeredKey(token: String) async throws -> String {
+    @MainActor public static func registeredKey(token: String) async throws -> String {
         if let active {
             if activeToken == token { return try await active.value }
             _ = try? await active.value
@@ -166,6 +185,45 @@ enum ITorahPairingClient {
         let challenge: String?
         let mode: String?
         let key: String?
+        let state: String?
+        let pairing_code: String?
+        let expires_in: Int?
+    }
+
+    public enum PairingCodeResult: Sendable, Equatable {
+        case paired(deviceKey: String)
+        case pending(code: String, expiresIn: Int)
+    }
+
+    /// Manual pairing-code registration against /register (works on development builds or when App Attest is not enabled for a bundle).
+    public static func registerWithPairingCode(token: String) async throws -> PairingCodeResult {
+        guard let secret = installationSecret() else { throw RegistrationError.keychain }
+        let normalizedToken = token.lowercased()
+        var fields = ["installation_secret": secret, "devicetoken": normalizedToken]
+        if bundleIdentifier != "com.itorah.shortcuts.hub" {
+            fields["bundle_id"] = bundleIdentifier
+        }
+        guard let url = URL(string: endpoint + "/register") else { throw RegistrationError.invalidResponse }
+        var req = URLRequest(url: url)
+        req.httpMethod = "POST"
+        req.timeoutInterval = 30
+        req.cachePolicy = .reloadIgnoringLocalCacheData
+        req.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        req.httpBody = try JSONEncoder().encode(fields)
+        let (data, response) = try await URLSession.shared.data(for: req)
+        guard let http = response as? HTTPURLResponse else { throw RegistrationError.invalidResponse }
+        guard http.statusCode == 200 || http.statusCode == 202 else { throw RegistrationError.server(http.statusCode) }
+        let decoded = try JSONDecoder().decode(Response.self, from: data)
+        guard let payload = decoded.data else { throw RegistrationError.invalidResponse }
+        if http.statusCode == 200, let key = payload.key,
+           key.range(of: "^[a-f0-9]{64}$", options: .regularExpression) != nil {
+            try writeKeychain(key, account: "device-key-v1")
+            return .paired(deviceKey: key)
+        }
+        if let code = payload.pairing_code {
+            return .pending(code: code, expiresIn: payload.expires_in ?? 900)
+        }
+        throw RegistrationError.invalidResponse
     }
 
     private static func request(_ path: String, _ fields: [String: String]) async throws -> Payload {
@@ -218,6 +276,9 @@ enum ITorahPairingClient {
             try writeKeychain(kid, account: keyAccount)
         }
         var fields = ["installation_secret": secret, "devicetoken": normalizedToken, "key_id": kid]
+        if bundleIdentifier != "com.itorah.shortcuts.hub" {
+            fields["bundle_id"] = bundleIdentifier
+        }
         // A lost HTTP response must not cause a second attestation of the same
         // hardware key. Retry the original one-time evidence before asking
         // for a new challenge; if it was already consumed, use an assertion.
@@ -291,6 +352,7 @@ enum ITorahPairingClient {
         }
     }
 
+#if !SWIFT_PACKAGE
     static func register(_ server: Server, token: String) -> Observable<(Server, String?)> {
         Observable.create { observer in
             let task = Task { @MainActor in
@@ -312,4 +374,5 @@ enum ITorahPairingClient {
             return Disposables.create { task.cancel() }
         }
     }
+#endif
 }

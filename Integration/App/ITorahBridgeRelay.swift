@@ -5,14 +5,20 @@ import iTorahShortcutsKit
 
 /// Relays incoming Oracle APNs bridge requests into iTorahShortcutsKit and posts
 /// completed Shortcut results (including extracted .shortcut files/JSON) back to Oracle.
-actor ITorahBridgeRelay {
-    static let shared = ITorahBridgeRelay()
-    static let darwinIncomingName = "com.itorah.shortcuts.hub.bridgeIncoming"
-    static let appGroupFallback = "group.com.itorah.shortcuts.hub"
-    static let endpoint = ITorahPairingClient.endpoint
+public actor ITorahBridgeRelay {
+    public static let shared = ITorahBridgeRelay()
+    public static let darwinIncomingName = "com.itorah.shortcuts.hub.bridgeIncoming"
+    public static let appGroupFallback = "group.com.itorah.shortcuts.hub"
+    public static var endpoint: String { ITorahPairingClient.endpoint }
     private static let maxTotalUploadBytes = 12 * 1024 * 1024
+    public typealias SubmissionHandler = @Sendable (BridgeSubmission) async throws -> BridgeRequest
+    private var hostSubmitHandler: SubmissionHandler?
 
-    struct IncomingEnvelope: Codable, Sendable {
+    public func configureHostSubmitHandler(_ handler: @escaping SubmissionHandler) {
+        self.hostSubmitHandler = handler
+    }
+
+    public struct IncomingEnvelope: Codable, Sendable {
         var id: String
         var action: String
         var shortcut_name: String?
@@ -51,10 +57,10 @@ actor ITorahBridgeRelay {
         let files: [UploadedFilePayload]
     }
 
-    struct MCPCodeResponse {
-        let code: String
-        let expiresIn: Int
-        let mcpURL: String
+    public struct MCPCodeResponse: Sendable {
+        public let code: String
+        public let expiresIn: Int
+        public let mcpURL: String
     }
 
     private static func groupContainerURL() -> URL? {
@@ -89,7 +95,8 @@ actor ITorahBridgeRelay {
         try? data.write(to: url, options: .atomic)
     }
 
-    static func persistIncoming(from userInfo: [AnyHashable: Any]) -> IncomingEnvelope? {
+    @discardableResult
+    public static func persistIncoming(from userInfo: [AnyHashable: Any]) -> IncomingEnvelope? {
         let rawObject: Any?
         if let jsonString = userInfo["itorah_bridge"] as? String,
            let data = jsonString.data(using: .utf8) {
@@ -116,16 +123,16 @@ actor ITorahBridgeRelay {
         return envelope
     }
 
-    static func ingestIfPresent(userInfo: [AnyHashable: Any]) async {
+    public static func ingestIfPresent(userInfo: [AnyHashable: Any]) async {
         guard persistIncoming(from: userInfo) != nil else { return }
         await shared.drainInbox()
     }
 
-    static func drainInbox() async {
+    public static func drainInbox() async {
         await shared.drainInbox()
     }
 
-    func drainInbox() async {
+    public func drainInbox() async {
         guard let inbox = inboxDirectory(),
               let items = try? FileManager.default.contentsOfDirectory(
                   at: inbox,
@@ -182,7 +189,16 @@ actor ITorahBridgeRelay {
             )
 
             do {
-                let row = try await iTorahHostBridge.submit(draft)
+                let row: BridgeRequest
+                if let hostSubmitHandler {
+                    row = try await hostSubmitHandler(draft)
+                } else {
+                    #if !SWIFT_PACKAGE
+                    row = try await iTorahHostBridge.submit(draft)
+                    #else
+                    throw BridgeFailure.notification("Host bridge submit handler not configured")
+                    #endif
+                }
                 ledger.serverToBridge[envelope.id] = row.id
                 ledger.bridgeToServer[row.id] = envelope.id
                 saveLedger(ledger)
@@ -195,23 +211,27 @@ actor ITorahBridgeRelay {
         }
     }
 
-    static func resolveDeviceKey() async -> String? {
+    public static func resolveDeviceKey() async -> String? {
         if let cached = ITorahPairingClient.cachedDeviceKey() {
             return cached
         }
+        #if !SWIFT_PACKAGE
         return await MainActor.run {
             ServerManager.shared.servers.first {
                 ITorahPairingClient.manages($0.address) &&
                 $0.key.range(of: "^[a-f0-9]{64}$", options: .regularExpression) != nil
             }?.key
         }
+        #else
+        return nil
+        #endif
     }
 
-    static func reportOutcome(_ row: BridgeRequest) async {
+    public static func reportOutcome(_ row: BridgeRequest) async {
         await shared.reportOutcome(row)
     }
 
-    func reportOutcome(_ row: BridgeRequest) async {
+    public func reportOutcome(_ row: BridgeRequest) async {
         guard let deviceKey = await Self.resolveDeviceKey() else {
             await iTorahBridge.shared.recordDiagnostic("Relay skipped upload: device not paired")
             return
@@ -245,7 +265,7 @@ actor ITorahBridgeRelay {
         }
     }
 
-    func submitDirectResult(
+    public func submitDirectResult(
         requestID: String?,
         shortcutName: String?,
         text: String?,
@@ -285,7 +305,7 @@ actor ITorahBridgeRelay {
         return encodedFiles.count
     }
 
-    func requestMCPCode() async throws -> MCPCodeResponse {
+    public func requestMCPCode() async throws -> MCPCodeResponse {
         guard let deviceKey = await Self.resolveDeviceKey(),
               let url = URL(string: Self.endpoint + "/bridge/mcp-code") else {
             throw BridgeFailure.invalidInput
@@ -346,29 +366,29 @@ actor ITorahBridgeRelay {
 
 /// Optional direct Shortcut action for uploading Get My Shortcuts output (files/JSON/text)
 /// straight to the Oracle MCP cache, matching either the latest pending server request or manual sync.
-struct UploadShortcutsSnapshotIntent: AppIntent {
-    static let title: LocalizedStringResource = "Upload Shortcuts to iTorah Hub"
-    static let description = IntentDescription("Uploads Shortcut files, JSON, or text directly to your paired iTorah Oracle server for ChatGPT MCP inspection.")
-    static let supportedModes: IntentModes = [.background]
+public struct UploadShortcutsSnapshotIntent: AppIntent {
+    public static let title: LocalizedStringResource = "Upload Shortcuts to iTorah Hub"
+    public static let description = IntentDescription("Uploads Shortcut files, JSON, or text directly to your paired iTorah Oracle server for ChatGPT MCP inspection.")
+    public static let supportedModes: IntentModes = [.background]
 
     @Parameter(title: "Shortcut Files")
-    var files: [IntentFile]?
+    public var files: [IntentFile]?
 
     @Parameter(title: "JSON")
-    var json: String?
+    public var json: String?
 
     @Parameter(title: "Text")
-    var text: String?
+    public var text: String?
 
     @Parameter(title: "Shortcut Name")
-    var shortcutName: String?
+    public var shortcutName: String?
 
     @Parameter(title: "Server Request ID (optional)")
-    var requestID: String?
+    public var requestID: String?
 
-    init() {}
+    public init() {}
 
-    func perform() async throws -> some IntentResult & ReturnsValue<String> {
+    public func perform() async throws -> some IntentResult & ReturnsValue<String> {
         let count = try await ITorahBridgeRelay.shared.submitDirectResult(
             requestID: requestID,
             shortcutName: shortcutName,
