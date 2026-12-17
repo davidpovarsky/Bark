@@ -61,6 +61,9 @@ let package = Package(
                 "BadgeProcessor.swift",
                 "AutoCopyProcessor.swift",
                 "BarkNotificationEngineSPM.swift",
+            ],
+            resources: [
+                .copy("BarkSoundsResources"),
             ]
         ),
     ],
