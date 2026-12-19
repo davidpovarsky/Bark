@@ -18,7 +18,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/davidpovarsky/iTorahShortcutsKit.git",
-            revision: "68f1dfdcdd30c7556a794319dc5496a8624e6b13"
+            revision: "b5e7a7dec3502f27666d425d9706170c98021cb4"
         ),
     ],
     targets: [
