@@ -1,0 +1,571 @@
+path	size	category
+.github/FUNDING.yml	62	בנייה וכלים
+.github/workflows/deploy-docs.yaml	600	בנייה וכלים
+.github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
+.github/workflows/layered-integration-build.yml	2640	בנייה וכלים
+.github/workflows/personal-apple-signed-ipa.yml	8915	בנייה וכלים
+.github/workflows/testflight.yaml	1663	בנייה וכלים
+.github/workflows/tests.yaml	857	בנייה וכלים
+.gitignore	695	משאבים ונכסים
+AGENTS.md	9493	תיעוד
+Bark.xcodeproj/project.pbxproj	147381	בנייה וכלים
+Bark.xcodeproj/project.xcworkspace/contents.xcworkspacedata	149	משאבים ונכסים
+Bark.xcodeproj/xcshareddata/xcschemes/Bark.xcscheme	3234	בנייה וכלים
+Bark.xcodeproj/xcshareddata/xcschemes/NotificationContentExtension.xcscheme	3993	בנייה וכלים
+Bark.xcodeproj/xcshareddata/xcschemes/NotificationServiceExtension.xcscheme	3993	בנייה וכלים
+Bark.xcworkspace/contents.xcworkspacedata	222	משאבים ונכסים
+Bark.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist	238	בנייה וכלים
+Bark.xcworkspace/xcshareddata/swiftpm/Package.resolved	666	משאבים ונכסים
+Bark/AppDelegate+Realm.swift	6899	מימוש
+Bark/AppDelegate.swift	8769	מימוש
+Bark/Assets.xcassets/AppIcon.appiconset/Contents.json	208	משאבים ונכסים
+Bark/Assets.xcassets/AppIcon.appiconset/bark.png	17404	משאבים ונכסים
+Bark/Assets.xcassets/Colors/Contents.json	63	משאבים ונכסים
+Bark/Assets.xcassets/Colors/background.colorset/Contents.json	677	משאבים ונכסים
+Bark/Assets.xcassets/Colors/background_seconday.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/black.colorset/Contents.json	695	משאבים ונכסים
+Bark/Assets.xcassets/Colors/blue_base.colorset/Contents.json	681	משאבים ונכסים
+Bark/Assets.xcassets/Colors/blue_darken1.colorset/Contents.json	681	משאבים ונכסים
+Bark/Assets.xcassets/Colors/blue_darken5.colorset/Contents.json	679	משאבים ונכסים
+Bark/Assets.xcassets/Colors/command_color.colorset/Contents.json	682	משאבים ונכסים
+Bark/Assets.xcassets/Colors/darkText_primary.colorset/Contents.json	677	משאבים ונכסים
+Bark/Assets.xcassets/Colors/darkText_secondary.colorset/Contents.json	677	משאבים ונכסים
+Bark/Assets.xcassets/Colors/flag_color.colorset/Contents.json	681	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_base.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_darken1.colorset/Contents.json	683	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_darken2.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_darken3.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_darken4.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_lighten1.colorset/Contents.json	683	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_lighten2.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_lighten3.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_lighten4.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/grey_lighten5.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/home_accent_blue.colorset/Contents.json	679	משאבים ונכסים
+Bark/Assets.xcassets/Colors/home_accent_orange.colorset/Contents.json	679	משאבים ונכסים
+Bark/Assets.xcassets/Colors/home_accent_teal.colorset/Contents.json	679	משאבים ונכסים
+Bark/Assets.xcassets/Colors/home_code_panel.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/home_divider.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/home_legacy_border.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/home_legacy_button.colorset/Contents.json	680	משאבים ונכסים
+Bark/Assets.xcassets/Colors/lightBlue_darken3.colorset/Contents.json	681	משאבים ונכסים
+Bark/Assets.xcassets/Colors/notification_copy_color.colorset/Contents.json	1905	משאבים ונכסים
+Bark/Assets.xcassets/Colors/string_color.colorset/Contents.json	681	משאבים ונכסים
+Bark/Assets.xcassets/Colors/white.colorset/Contents.json	695	משאבים ונכסים
+Bark/Assets.xcassets/Contents.json	63	משאבים ונכסים
+Bark/Assets.xcassets/back.imageset/Contents.json	338	משאבים ונכסים
+Bark/Assets.xcassets/back.imageset/back@2x.png	1665	משאבים ונכסים
+Bark/Assets.xcassets/back.imageset/back@3x.png	1810	משאבים ונכסים
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/Contents.json	550	משאבים ונכסים
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/baseline_check_circle_outline_black_24pt_1x.png	280	משאבים ונכסים
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/baseline_check_circle_outline_black_24pt_2x.png	541	משאבים ונכסים
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/baseline_check_circle_outline_black_24pt_3x.png	801	משאבים ונכסים
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/Contents.json	505	משאבים ונכסים
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/baseline_close_white_48pt_1x.png	209	משאבים ונכסים
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/baseline_close_white_48pt_2x.png	328	משאבים ונכסים
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/baseline_close_white_48pt_3x.png	442	משאבים ונכסים
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/Contents.json	532	משאבים ונכסים
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/baseline_delete_outline_black_24pt_1x.png	117	משאבים ונכסים
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/baseline_delete_outline_black_24pt_2x.png	155	משאבים ונכסים
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/baseline_delete_outline_black_24pt_3x.png	199	משאבים ונכסים
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/Contents.json	516	משאבים ונכסים
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/baseline_file_copy_white_24pt_1x.png	169	משאבים ונכסים
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/baseline_file_copy_white_24pt_2x.png	240	משאבים ונכסים
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/baseline_file_copy_white_24pt_3x.png	321	משאבים ונכסים
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/Contents.json	526	משאבים ונכסים
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/baseline_filter_drama_black_24pt_1x.png	312	משאבים ונכסים
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/baseline_filter_drama_black_24pt_2x.png	606	משאבים ונכסים
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/baseline_filter_drama_black_24pt_3x.png	907	משאבים ונכסים
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/Contents.json	523	משאבים ונכסים
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/baseline_folder_open_black_24pt_1x.png	122	משאבים ונכסים
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/baseline_folder_open_black_24pt_2x.png	194	משאבים ונכסים
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/baseline_folder_open_black_24pt_3x.png	259	משאבים ונכסים
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/Contents.json	502	משאבים ונכסים
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/baseline_gite_black_24pt_1x.png	124	משאבים ונכסים
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/baseline_gite_black_24pt_2x.png	161	משאבים ונכסים
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/baseline_gite_black_24pt_3x.png	200	משאבים ונכסים
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/Contents.json	501	משאבים ונכסים
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/baseline_http_black_24pt_1x.png	149	משאבים ונכסים
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/baseline_http_black_24pt_2x.png	154	משאבים ונכסים
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/baseline_http_black_24pt_3x.png	218	משאבים ונכסים
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/Contents.json	504	משאבים ונכסים
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/baseline_https_black_24pt_1x.png	204	משאבים ונכסים
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/baseline_https_black_24pt_2x.png	355	משאבים ונכסים
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/baseline_https_black_24pt_3x.png	483	משאבים ונכסים
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/Contents.json	547	משאבים ונכסים
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/baseline_keyboard_arrow_down_black_24pt_1x.png	126	משאבים ונכסים
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/baseline_keyboard_arrow_down_black_24pt_2x.png	186	משאבים ונכסים
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/baseline_keyboard_arrow_down_black_24pt_3x.png	243	משאבים ונכסים
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/Contents.json	535	משאבים ונכסים
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/baseline_manage_accounts_black_24pt_1x.png	238	משאבים ונכסים
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/baseline_manage_accounts_black_24pt_2x.png	441	משאבים ונכסים
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/baseline_manage_accounts_black_24pt_3x.png	631	משאבים ונכסים
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/Contents.json	535	משאבים ונכסים
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/baseline_qr_code_scanner_black_24pt_1x.png	160	משאבים ונכסים
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/baseline_qr_code_scanner_black_24pt_2x.png	162	משאבים ונכסים
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/baseline_qr_code_scanner_black_24pt_3x.png	217	משאבים ונכסים
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/Contents.json	556	משאבים ונכסים
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/baseline_radio_button_unchecked_black_24pt_1x.png	237	משאבים ונכסים
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/baseline_radio_button_unchecked_black_24pt_2x.png	437	משאבים ונכסים
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/baseline_radio_button_unchecked_black_24pt_3x.png	634	משאבים ונכסים
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/Contents.json	508	משאבים ונכסים
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/baseline_remove_black_20pt_1x.png	83	משאבים ונכסים
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/baseline_remove_black_20pt_2x.png	107	משאבים ונכסים
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/baseline_remove_black_20pt_3x.png	111	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/Contents.json	502	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/baseline_wifi_black_20pt_1x.png	263	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/baseline_wifi_black_20pt_2x.png	455	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/baseline_wifi_black_20pt_3x.png	636	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/Contents.json	514	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/baseline_wifi_off_black_20pt_1x.png	304	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/baseline_wifi_off_black_20pt_2x.png	523	משאבים ונכסים
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/baseline_wifi_off_black_20pt_3x.png	726	משאבים ונכסים
+Bark/Assets.xcassets/copyTest.imageset/Contents.json	906	משאבים ונכסים
+Bark/Assets.xcassets/copyTest.imageset/preview_copy@3x.png	63366	מסכים וממשק
+Bark/Assets.xcassets/copyTest.imageset/preview_copy_dark@3x.png	45526	מסכים וממשק
+Bark/Assets.xcassets/criticalAlert.imageset/Contents.json	887	משאבים ונכסים
+Bark/Assets.xcassets/criticalAlert.imageset/IMG_8023.jpg	48320	משאבים ונכסים
+Bark/Assets.xcassets/criticalAlert.imageset/IMG_8024.jpg	44092	משאבים ונכסים
+Bark/Assets.xcassets/group.imageset/Contents.json	916	משאבים ונכסים
+Bark/Assets.xcassets/group.imageset/preview_group_dark@3x.png	119815	מסכים וממשק
+Bark/Assets.xcassets/group.imageset/preview_group_default@3x.png	161804	מסכים וממשק
+Bark/Assets.xcassets/group_collapse.imageset/Contents.json	435	משאבים ונכסים
+Bark/Assets.xcassets/group_collapse.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz242 (2).png	4070	משאבים ונכסים
+Bark/Assets.xcassets/group_collapse.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz242 (3).png	3696	משאבים ונכסים
+Bark/Assets.xcassets/group_expand.imageset/Contents.json	427	משאבים ונכסים
+Bark/Assets.xcassets/group_expand.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz24 1.png	3603	משאבים ונכסים
+Bark/Assets.xcassets/group_expand.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.png	4000	משאבים ונכסים
+Bark/Assets.xcassets/icon.imageset/Contents.json	914	משאבים ונכסים
+Bark/Assets.xcassets/icon.imageset/preview_icon_dark@3x.png	48896	מסכים וממשק
+Bark/Assets.xcassets/icon.imageset/preview_icon_default@3x.png	88049	מסכים וממשק
+Bark/Assets.xcassets/keyboard_arrow_right_symbol.symbolset/Contents.json	199	משאבים ונכסים
+Bark/Assets.xcassets/keyboard_arrow_right_symbol.symbolset/keyboard_arrow_right_keyboard_arrow_right_symbol.svg	7284	משאבים ונכסים
+Bark/Assets.xcassets/music_note-music_note_symbol.symbolset/Contents.json	179	משאבים ונכסים
+Bark/Assets.xcassets/music_note-music_note_symbol.symbolset/music_note-music_note_symbol.svg	11199	משאבים ונכסים
+Bark/Assets.xcassets/offline.imageset/Contents.json	308	משאבים ונכסים
+Bark/Assets.xcassets/offline.imageset/offline@3x.png	6029	משאבים ונכסים
+Bark/Assets.xcassets/online.imageset/Contents.json	307	משאבים ונכסים
+Bark/Assets.xcassets/online.imageset/online@3X.png	6817	משאבים ונכסים
+Bark/Assets.xcassets/warning.imageset/Contents.json	308	משאבים ונכסים
+Bark/Assets.xcassets/warning.imageset/warning@3x.png	21263	משאבים ונכסים
+Bark/Bark.entitlements	567	בנייה וכלים
+Bark/Base.lproj/LaunchScreen.storyboard	1997	מסכים וממשק
+Bark/Info.plist	2673	בנייה וכלים
+Bark/Intents/OptionsProvider.swift	2355	שירותים וליבה
+Bark/Intents/PushResponse.swift	206	מימוש
+Bark/Intents/PushToCurrentIntent.swift	2555	מימוש
+Bark/Intents/PushToOtherIntent.swift	2520	מימוש
+Bark/Localizable.xcstrings	108314	משאבים ונכסים
+Bark/SceneDelegate.swift	3143	מימוש
+BarkTests/BarkTests.swift	899	בדיקות
+BarkTests/Info.plist	727	בדיקות
+BarkTests/MessageDeleteTimeRangeTest.swift	3056	בדיקות
+CLAUDE.md	2895	תיעוד
+Common/ArchiveSettingManager.swift	567	שירותים וליבה
+Common/ArchiveSettingRelay.swift	592	מימוש
+Common/BKColor.swift	2070	מימוש
+Common/BarkSettings.swift	2017	מימוש
+Common/Client.swift	2751	שירותים וליבה
+Common/CodeHighlighter.swift	1914	מימוש
+Common/CryptoSettingManager.swift	1093	שירותים וליבה
+Common/CryptoSettingRelay.swift	594	מימוש
+Common/Date+Extension.swift	3306	מימוש
+Common/Defines.swift	875	מימוש
+Common/Error+Extension.swift	686	מימוש
+Common/GroupMuteSettingManager.swift	1002	שירותים וליבה
+Common/MJRefresh+Rx.swift	2376	מימוש
+Common/MarkdownParser.swift	12664	מימוש
+Common/MessageDeletionCoordinator.swift	1213	מימוש
+Common/MessageImageCleaner.swift	3175	מימוש
+Common/Moya/BarkApi.swift	1192	שירותים וליבה
+Common/Moya/BarkTargetType.swift	3460	מימוש
+Common/Moya/Observable+Extension.swift	4440	מימוש
+Common/Operators.swift	3306	מימוש
+Common/QRCodeGenerator.swift	1149	מימוש
+Common/RealmConfiguration.swift	1306	מימוש
+Common/Reusable.swift	1275	מימוש
+Common/ServerManager.swift	6159	שירותים וליבה
+Common/SharedDefines.swift	190	מימוש
+Common/String+Extension.swift	1871	מימוש
+Common/UIColor+Extension.swift	914	מימוש
+Common/UIFont+Extension.swift	830	מימוש
+Common/ViewModelType.swift	317	מסכים וממשק
+Common/WidgetHistoryModels.swift	2135	מודלים וחוזים
+Common/WidgetHistorySnapshotStore.swift	3252	שירותים וליבה
+Common/WidgetHistorySnapshotSupport.swift	1805	מימוש
+Controller/BarkNavigationController.swift	2549	מימוש
+Controller/BarkSFSafariViewController.swift	513	מסכים וממשק
+Controller/BarkSplitViewController.swift	2048	מסכים וממשק
+Controller/BarkTabBarController.swift	1278	מימוש
+Controller/BaseViewController.swift	1273	מסכים וממשק
+Controller/CryptoSettingController.swift	7962	מימוש
+Controller/CryptoSettingViewModel.swift	9041	מסכים וממשק
+Controller/HomeViewController.swift	11850	מסכים וממשק
+Controller/HomeViewModel.swift	6528	מסכים וממשק
+Controller/MessageListViewController.swift	22103	מסכים וממשק
+Controller/MessageListViewModel.swift	17279	מסכים וממשק
+Controller/MessageSettingsViewController.swift	15207	מסכים וממשק
+Controller/MessageSettingsViewModel.swift	8331	מסכים וממשק
+Controller/NewServerViewController.swift	5404	מסכים וממשק
+Controller/NewServerViewModel.swift	3353	מסכים וממשק
+Controller/PushQRCodeViewController.swift	4338	מסכים וממשק
+Controller/QRScannerViewController.swift	2013	מסכים וממשק
+Controller/SectionViewController-iPad.swift	3253	מסכים וממשק
+Controller/SectionViewModel-iPad.swift	1278	מסכים וממשק
+Controller/ServerListViewController.swift	8980	מסכים וממשק
+Controller/ServerListViewModel.swift	7133	מסכים וממשק
+Controller/SoundsViewController.swift	10910	מסכים וממשק
+Controller/SoundsViewModel.swift	7680	מסכים וממשק
+EVIDENCE_ARCHIVE.md	1246	תיעוד
+Gemfile	62	משאבים ונכסים
+Integration/App/HubActivityManager.swift	1230	שירותים וליבה
+Integration/App/HubControlIntents.swift	1600	מימוש
+Integration/App/HubNotificationCleanup.swift	2020	מימוש
+Integration/App/HubSharedActivity.swift	406	מימוש
+Integration/App/ITorahBridgeRelay.swift	16102	שירותים וליבה
+Integration/App/ShortcutsHubBridgeView.swift	5749	מסכים וממשק
+Integration/App/ShortcutsHubNavigation.swift	1444	מימוש
+Integration/App/iTorahPairingClient.swift	17617	שירותים וליבה
+Integration/AppleSigning/README.md	3017	תיעוד
+Integration/OraclePush/AppleRootCA-G3.pem	847	משאבים ונכסים
+Integration/OraclePush/Apple_App_Attestation_Root_CA.pem	798	משאבים ונכסים
+Integration/OraclePush/README.md	7826	תיעוד
+Integration/OraclePush/app_attest.py	8203	מימוש
+Integration/OraclePush/apply_native_server.py	4422	מימוש
+Integration/OraclePush/public_gateway.py	69023	מימוש
+Integration/OraclePush/requirements-attest.txt	70	תיעוד
+Integration/OraclePush/test_attest_registration.py	13205	מימוש
+Integration/OraclePush/test_gateway.py	12858	מימוש
+Integration/Packages/iTorahShortcutsKit/.gitattributes	153	משאבים ונכסים
+Integration/Packages/iTorahShortcutsKit/.gitignore	128	משאבים ונכסים
+Integration/Packages/iTorahShortcutsKit/HostIntegration/HostBindings.swift.template	28561	משאבים ונכסים
+Integration/Packages/iTorahShortcutsKit/HostIntegration/install.py	604	מימוש
+Integration/Packages/iTorahShortcutsKit/Package.swift	420	בנייה וכלים
+Integration/Packages/iTorahShortcutsKit/README.md	10039	תיעוד
+Integration/Packages/iTorahShortcutsKit/Sources/iTorahShortcutsKit/Bridge.swift	16187	שירותים וליבה
+Integration/Packages/iTorahShortcutsKit/Sources/iTorahShortcutsKit/DiagnosticsView.swift	3733	מסכים וממשק
+Integration/Packages/iTorahShortcutsKit/Sources/iTorahShortcutsKit/Models.swift	14332	מודלים וחוזים
+Integration/Packages/iTorahShortcutsKit/Sources/iTorahShortcutsKit/Resources/en.lproj/Localizable.strings	8276	משאבים ונכסים
+Integration/Packages/iTorahShortcutsKit/Sources/iTorahShortcutsKit/Resources/he.lproj/Localizable.strings	9629	משאבים ונכסים
+Integration/Packages/iTorahShortcutsKit/Sources/iTorahShortcutsKit/Storage.swift	9580	מימוש
+Integration/Packages/iTorahShortcutsKit/VERSION	11	משאבים ונכסים
+Integration/README.md	1499	תיעוד
+Integration/Scripts/apply_automatic_signing.py	900	מימוש
+Integration/Scripts/apply_overlay.py	15441	מימוש
+Integration/Scripts/apply_pairing_overlay.py	6789	מימוש
+Integration/Scripts/apply_signed_identity.py	3709	מודלים וחוזים
+Integration/Scripts/apply_ui_overlay.py	5061	מימוש
+Integration/Scripts/verify_cleanup_overlay.py	1366	מימוש
+Integration/Scripts/verify_ui_overlay.py	1797	מימוש
+Integration/Widget/ShortcutsHubWidgets.swift	3108	מימוש
+LICENSE	1061	משאבים ונכסים
+Model/Algorithm.swift	4371	מודלים וחוזים
+Model/Message.swift	3039	מודלים וחוזים
+Model/MessageDeleteTimeRange.swift	2242	מודלים וחוזים
+Model/MessageItemModel.swift	3625	מודלים וחוזים
+Model/MessageSection.swift	2287	מודלים וחוזים
+Model/Object+Dictionary.swift	1103	מודלים וחוזים
+NotificationContentExtension/Base.lproj/MainInterface.storyboard	2149	משאבים ונכסים
+NotificationContentExtension/Info.plist	1315	בנייה וכלים
+NotificationContentExtension/NotificationContentExtension.entitlements	287	בנייה וכלים
+NotificationContentExtension/NotificationViewController.swift	5611	מסכים וממשק
+NotificationContentExtension/UNNotificationContent+Extension.swift	507	מימוש
+NotificationServiceExtension/Info.plist	1208	בנייה וכלים
+NotificationServiceExtension/NotificationService.swift	2909	שירותים וליבה
+NotificationServiceExtension/NotificationServiceExtension.entitlements	287	בנייה וכלים
+NotificationServiceExtension/Processor/ArchiveProcessor.swift	4472	שירותים וליבה
+NotificationServiceExtension/Processor/AutoCopyProcessor.swift	817	שירותים וליבה
+NotificationServiceExtension/Processor/BadgeProcessor.swift	603	שירותים וליבה
+NotificationServiceExtension/Processor/BarkNotificationEngineSPM.swift	29183	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/alarm.caf	37664	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/anticipate.caf	41672	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/bell.caf	23284	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/birdsong.caf	13941	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/bloom.caf	29435	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/calypso.caf	18988	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/chime.caf	77533	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/choo.caf	40239	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/descent.caf	18948	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/electronic.caf	22738	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/fanfare.caf	28278	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/glass.caf	28032	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/gotosleep.caf	27265	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/healthnotification.caf	31320	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/horn.caf	27685	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/ladder.caf	25906	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/mailsent.caf	31175	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/minuet.caf	59832	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/multiwayinvitation.caf	32912	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/newmail.caf	30573	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/newsflash.caf	54783	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/noir.caf	32582	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/paymentsuccess.caf	13718	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/shake.caf	12524	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/sherwoodforest.caf	41562	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/silence.caf	6615	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/spell.caf	51046	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/suspense.caf	36704	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/telegraph.caf	22211	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/tiptoes.caf	27424	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/typewriters.caf	25901	שירותים וליבה
+NotificationServiceExtension/Processor/BarkSoundsResources/update.caf	40618	שירותים וליבה
+NotificationServiceExtension/Processor/CallProcessor.swift	6578	שירותים וליבה
+NotificationServiceExtension/Processor/CiphertextProcessor.swift	4401	שירותים וליבה
+NotificationServiceExtension/Processor/IconProcessor.swift	3366	שירותים וליבה
+NotificationServiceExtension/Processor/ImageDownloader.swift	2292	שירותים וליבה
+NotificationServiceExtension/Processor/ImageProcessor.swift	1347	שירותים וליבה
+NotificationServiceExtension/Processor/LevelProcessor.swift	2644	שירותים וליבה
+NotificationServiceExtension/Processor/MarkdownProcessor.swift	1255	שירותים וליבה
+NotificationServiceExtension/Processor/MuteProcessor.swift	754	שירותים וליבה
+NotificationServiceExtension/Processor/NotificationContentProcessor.swift	1818	שירותים וליבה
+Package.swift	2225	בנייה וכלים
+Podfile	1420	משאבים ונכסים
+Podfile.lock	5185	משאבים ונכסים
+README.md	3905	תיעוד
+README.zh.md	3591	תיעוד
+Sounds/alarm.caf	37664	משאבים ונכסים
+Sounds/anticipate.caf	41672	משאבים ונכסים
+Sounds/bell.caf	23284	משאבים ונכסים
+Sounds/birdsong.caf	13941	משאבים ונכסים
+Sounds/bloom.caf	29435	משאבים ונכסים
+Sounds/calypso.caf	18988	משאבים ונכסים
+Sounds/chime.caf	77533	משאבים ונכסים
+Sounds/choo.caf	40239	משאבים ונכסים
+Sounds/descent.caf	18948	משאבים ונכסים
+Sounds/electronic.caf	22738	משאבים ונכסים
+Sounds/fanfare.caf	28278	משאבים ונכסים
+Sounds/glass.caf	28032	משאבים ונכסים
+Sounds/gotosleep.caf	27265	משאבים ונכסים
+Sounds/healthnotification.caf	31320	משאבים ונכסים
+Sounds/horn.caf	27685	משאבים ונכסים
+Sounds/ladder.caf	25906	משאבים ונכסים
+Sounds/mailsent.caf	31175	משאבים ונכסים
+Sounds/minuet.caf	59832	משאבים ונכסים
+Sounds/multiwayinvitation.caf	32912	משאבים ונכסים
+Sounds/newmail.caf	30573	משאבים ונכסים
+Sounds/newsflash.caf	54783	משאבים ונכסים
+Sounds/noir.caf	32582	משאבים ונכסים
+Sounds/paymentsuccess.caf	13718	משאבים ונכסים
+Sounds/shake.caf	12524	משאבים ונכסים
+Sounds/sherwoodforest.caf	41562	משאבים ונכסים
+Sounds/silence.caf	6615	משאבים ונכסים
+Sounds/spell.caf	51046	משאבים ונכסים
+Sounds/suspense.caf	36704	משאבים ונכסים
+Sounds/telegraph.caf	22211	משאבים ונכסים
+Sounds/tiptoes.caf	27424	משאבים ונכסים
+Sounds/typewriters.caf	25901	משאבים ונכסים
+Sounds/update.caf	40618	משאבים ונכסים
+Vendor/Deflector/.gitignore	491	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector.xcodeproj/project.pbxproj	38232	בנייה וכלים
+Vendor/Deflector/Deflector/Deflector.xcodeproj/project.xcworkspace/contents.xcworkspacedata	135	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector.xcodeproj/xcshareddata/xcschemes/Deflector Watch.xcscheme	3378	בנייה וכלים
+Vendor/Deflector/Deflector/Deflector.xcodeproj/xcshareddata/xcschemes/Deflector.xcscheme	3440	בנייה וכלים
+Vendor/Deflector/Deflector/Deflector/AppIcons/AppIcon.icon/Assets/deflector.png	6058	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIcons/AppIcon.icon/icon.json	1017	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIcons/Pride.icon/Assets/deflector-frame.png	4149	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIcons/Pride.icon/Assets/pride-dark.png	4318	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIcons/Pride.icon/Assets/pride-light.png	4318	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIcons/Pride.icon/icon.json	1796	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIcons/Unity.icon/Assets/unity.png	16611	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIcons/Unity.icon/icon.json	1016	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/AppIntents/LiveActivity/AddLiveActivityShortcutIntent.swift	1623	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/LiveActivity/ExportLiveActivityShortcutsJSONIntent.swift	1063	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/LiveActivity/GetAllLiveActivityShortcutsIntent.swift	1021	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/LiveActivity/ImportLiveActivityShortcutsJSONIntent.swift	1883	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/LiveActivity/RemoveLiveActivityShortcutIntent.swift	1179	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/LiveActivity/SetUseDifferentOnIslandIntent.swift	1780	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/SideButton/GetSideButtonShortcutIntent.swift	663	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/SideButton/SetSideButtonShortcutIntent.swift	859	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/SystemIntents/AssistantActivateIntent.swift	1203	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/SystemIntents/SystemAutomationDetectIntent.swift	1044	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/SystemIntents/SystemCallIntent.swift	657	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/SystemIntents/SystemDeviceShortcutsIntent.swift	788	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/Watch/AddWatchFavoriteShortcutIntent.swift	1814	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/Watch/GetAllWatchFavoriteShortcutsIntent.swift	782	מימוש
+Vendor/Deflector/Deflector/Deflector/AppIntents/Watch/RemoveWatchFavoriteShortcutIntent.swift	802	מימוש
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/AccentColor.colorset/Contents.json	1498	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/Contents.json	63	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/IconPreviews/AppIcon-pre.imageset/AppIcon-pre.png	43854	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/IconPreviews/AppIcon-pre.imageset/Contents.json	309	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/IconPreviews/Contents.json	63	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/IconPreviews/Pride-pre.imageset/Contents.json	307	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/IconPreviews/Pride-pre.imageset/Pride-pre.png	49186	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/IconPreviews/Unity-pre.imageset/Contents.json	307	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/IconPreviews/Unity-pre.imageset/Unity-pre.png	107714	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Assets.xcassets/dropblue.colorset/Contents.json	326	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/Deflector.entitlements	369	בנייה וכלים
+Vendor/Deflector/Deflector/Deflector/Info.plist	558	בנייה וכלים
+Vendor/Deflector/Deflector/Deflector/Localizable.xcstrings	51971	משאבים ונכסים
+Vendor/Deflector/Deflector/Deflector/Models/Services/WatchConnectivityService.swift	3391	מודלים וחוזים
+Vendor/Deflector/Deflector/Deflector/Models/Supports/DeflectorActivitySupport.swift	4105	מודלים וחוזים
+Vendor/Deflector/Deflector/Deflector/Models/Supports/DeviceShortcutsSupport.swift	1344	מודלים וחוזים
+Vendor/Deflector/Deflector/Deflector/Models/Supports/DummyActivitySupport.swift	935	מודלים וחוזים
+Vendor/Deflector/Deflector/Deflector/Models/Supports/SystemCallSupport.swift	2077	מודלים וחוזים
+Vendor/Deflector/Deflector/Deflector/Models/UserSettings.swift	6198	מודלים וחוזים
+Vendor/Deflector/Deflector/Deflector/ViewModels/FirstSetupViewModel.swift	4630	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/ViewModels/ShortcutSettings/LiveActivitySettingsViewModel.swift	2921	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/AboutView.swift	3262	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/ChangeIconView.swift	1303	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/FirstSetupView.swift	5732	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/KnownIssuesView.swift	1622	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/MainView.swift	5629	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/ShortcutSettings/LiveActivityIslandIconSettingsView.swift	3508	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/ShortcutSettings/LiveActivitySettingsView.swift	10709	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/ShortcutSettings/SideButtonSettingsView.swift	2671	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/ShortcutSettings/WatchSettingsView.swift	6283	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/Supports/CustomSymbols.swift	4304	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/Supports/DynamicIslandPreview.swift	5972	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/Supports/ShortcutPicker.swift	7011	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/Supports/SymbolPicker.swift	17927	מסכים וממשק
+Vendor/Deflector/Deflector/Deflector/Views/Supports/UInt32ColorPicker.swift	937	מסכים וממשק
+Vendor/Deflector/Deflector/Shared/AppIntents/ControlDeflectorActivityIntent.swift	1998	מימוש
+Vendor/Deflector/Deflector/Shared/AppIntents/IntentUserSettingsError.swift	369	מימוש
+Vendor/Deflector/Deflector/Shared/AppIntents/SendDeflectionNotificationIntent.swift	885	מימוש
+Vendor/Deflector/Deflector/Shared/Constants.swift	243	מימוש
+Vendor/Deflector/Deflector/Shared/Models/DeflectorActivity.swift	1591	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/Helpers/ColorHelper.swift	1484	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/Helpers/DeviceInfo.swift	1792	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/Helpers/SymbolHelper.swift	4250	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/Services/DeflectionService.swift	1565	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/Supports/UserNotificationSupport.swift	2248	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/WatchConnectivity/WCAppContext+Store.swift	731	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/WatchConnectivity/WCAppContext.swift	1131	מודלים וחוזים
+Vendor/Deflector/Deflector/Shared/Models/WatchConnectivity/WCMessage.swift	932	מודלים וחוזים
+Vendor/Deflector/Deflector/WatchApp/AppIcon.icon/Assets/deflector.png	6058	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchApp/AppIcon.icon/icon.json	1017	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchApp/Assets.xcassets/AccentColor.colorset/Contents.json	1498	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchApp/Assets.xcassets/AppIcon.appiconset/Contents.json	181	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchApp/Assets.xcassets/Contents.json	63	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchApp/Deflector Watch.entitlements	303	בנייה וכלים
+Vendor/Deflector/Deflector/WatchApp/Localizable.xcstrings	4758	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchApp/Models/CenteredLabelStyle.swift	489	מודלים וחוזים
+Vendor/Deflector/Deflector/WatchApp/Models/SendDeflectionSupport.swift	1512	מודלים וחוזים
+Vendor/Deflector/Deflector/WatchApp/Models/WatchConnectivityService.swift	6411	מודלים וחוזים
+Vendor/Deflector/Deflector/WatchApp/ViewModels/MainViewModel.swift	790	מסכים וממשק
+Vendor/Deflector/Deflector/WatchApp/Views/MainView.swift	4077	מסכים וממשק
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Assets.xcassets/AccentColor.colorset/Contents.json	1498	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Assets.xcassets/AppIcon.appiconset/Contents.json	181	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Assets.xcassets/Contents.json	63	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Assets.xcassets/WidgetBackground.colorset/Contents.json	123	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Assets.xcassets/dropblue.colorset/Contents.json	326	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/DeflectionWidget.swift	4973	מימוש
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Deflector Watch Widget Extension.entitlements	303	בנייה וכלים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Info.plist	318	בנייה וכלים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/Localizable.xcstrings	1370	משאבים ונכסים
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/OpenDeflectorWidget.swift	2626	מימוש
+Vendor/Deflector/Deflector/WatchAppWidgetExtension/WidgetExtensionBundle.swift	293	מימוש
+Vendor/Deflector/Deflector/WidgetExtension/Assets.xcassets/AccentColor.colorset/Contents.json	1498	משאבים ונכסים
+Vendor/Deflector/Deflector/WidgetExtension/Assets.xcassets/AppIcon.appiconset/Contents.json	607	משאבים ונכסים
+Vendor/Deflector/Deflector/WidgetExtension/Assets.xcassets/Contents.json	63	משאבים ונכסים
+Vendor/Deflector/Deflector/WidgetExtension/Assets.xcassets/WidgetBackground.colorset/Contents.json	123	משאבים ונכסים
+Vendor/Deflector/Deflector/WidgetExtension/Assets.xcassets/dropblue.colorset/Contents.json	326	משאבים ונכסים
+Vendor/Deflector/Deflector/WidgetExtension/Deflector Widget Extension.entitlements	303	בנייה וכלים
+Vendor/Deflector/Deflector/WidgetExtension/DeflectorActivityWidget.swift	8064	מימוש
+Vendor/Deflector/Deflector/WidgetExtension/Info.plist	318	בנייה וכלים
+Vendor/Deflector/Deflector/WidgetExtension/Localizable.xcstrings	2653	משאבים ונכסים
+Vendor/Deflector/Deflector/WidgetExtension/ToggleActivityControl.swift	717	מימוש
+Vendor/Deflector/Deflector/WidgetExtension/WidgetExtensionBundle.swift	296	מימוש
+Vendor/Deflector/Deflector/deflector.svg	282	משאבים ונכסים
+Vendor/Deflector/LICENSE	1063	משאבים ונכסים
+Vendor/Deflector/README.md	616	תיעוד
+Vendor/Deflector/ScreenShots/ipad-1.png	186068	מסכים וממשק
+Vendor/Deflector/ScreenShots/iphone-duo-1.png	1045164	מסכים וממשק
+Vendor/Deflector/ScreenShots/iphone-duo-2.png	292546	מסכים וממשק
+Vendor/Deflector/ScreenShots/iphone-island-1.png	1549826	מסכים וממשק
+Vendor/Deflector/ScreenShots/iphone-island-2.png	123481	מסכים וממשק
+Vendor/Deflector/ScreenShots/iphone-island-3.png	148836	מסכים וממשק
+Vendor/Deflector/ScreenShots/watch-1.png	15913	מסכים וממשק
+Vendor/Deflector/ScreenShots/watch-2.png	7413	מסכים וממשק
+View/AddSoundCell.swift	1300	מסכים וממשק
+View/ArchiveSettingCell.swift	1189	מסכים וממשק
+View/ArchiveSettingCellViewModel.swift	343	מסכים וממשק
+View/BKButton.swift	941	מסכים וממשק
+View/BKDropDownCell.swift	1346	מסכים וממשק
+View/BKDropDownCell.xib	4757	מסכים וממשק
+View/BKLabel.swift	501	מסכים וממשק
+View/BaseTableViewCell.swift	310	מסכים וממשק
+View/BorderTextField.swift	3206	מסכים וממשק
+View/DonateCell.swift	1604	מסכים וממשק
+View/DropBoxView.swift	3682	מסכים וממשק
+View/GesturePassTextView.swift	1246	מסכים וממשק
+View/GlassView.swift	3075	מסכים וממשק
+View/GradientButton.swift	1620	מסכים וממשק
+View/HUD.swift	1496	מסכים וממשק
+View/Home/HomeDocumentsCard.swift	2363	מסכים וממשק
+View/Home/HomeExampleCard.swift	3922	מסכים וממשק
+View/Home/HomeExampleSegmentedControl.swift	2912	מסכים וממשק
+View/Home/HomeFlatButton.swift	2882	מסכים וממשק
+View/Home/HomeGlassButton.swift	4084	מסכים וממשק
+View/Home/HomePermissionCard.swift	4375	מסכים וממשק
+View/Home/HomeSettingRow.swift	3087	מסכים וממשק
+View/Home/HomeSettingsCard.swift	1654	מסכים וממשק
+View/Home/HomeSplitButton.swift	3820	מסכים וממשק
+View/InsetView.swift	533	מסכים וממשק
+View/LabelCell.swift	722	מסכים וממשק
+View/MessageList/CustomTapTextView.swift	2824	מסכים וממשק
+View/MessageList/MessageGroupHeaderView.swift	1702	מסכים וממשק
+View/MessageList/MessageGroupMoreView.swift	1637	מסכים וממשק
+View/MessageList/MessageItemView.swift	10176	מסכים וממשק
+View/MessageList/MessageListSkeletonView.swift	7281	מסכים וממשק
+View/MessageList/MessageTableViewCell.swift	8349	מסכים וממשק
+View/MessageList/ShowLessAndClearView.swift	5746	מסכים וממשק
+View/MessageSettingFooter.swift	2164	מסכים וממשק
+View/MutableTextCell.swift	1016	מסכים וממשק
+View/MutableTextCellViewModel.swift	393	מסכים וממשק
+View/ServerListTableViewCell.swift	4184	מסכים וממשק
+View/ServerListTableViewCellViewModel.swift	991	מסכים וממשק
+View/SettingSectionHeader.swift	1535	מסכים וממשק
+View/SoundCell.swift	2438	מסכים וממשק
+View/SoundCellViewModel.swift	636	מסכים וממשק
+View/SpacerCell.swift	740	מסכים וממשק
+View/TextCell.swift	626	מסכים וממשק
+View/UINavigationItem+Extension.swift	2715	מסכים וממשק
+Widget/Assets.xcassets/AccentColor.colorset/Contents.json	123	משאבים ונכסים
+Widget/Assets.xcassets/AppIcon.appiconset/Contents.json	181	משאבים ונכסים
+Widget/Assets.xcassets/Contents.json	63	משאבים ונכסים
+Widget/Assets.xcassets/WidgetBackground.colorset/Contents.json	123	משאבים ונכסים
+Widget/Info.plist	318	בנייה וכלים
+Widget/SimpleEntry.swift	1385	מימוש
+Widget/Widget.entitlements	287	בנייה וכלים
+Widget/Widget.swift	9108	מימוש
+Widget/WidgetBundle.swift	275	מימוש
+Widget/WidgetConfigurationIntent.swift	1667	מימוש
+check_unused_translations.py	9233	מימוש
+docs/.nojekyll	0	משאבים ונכסים
+docs/CNAME	12	משאבים ונכסים
+docs/README.md	1595	תיעוד
+docs/_coverpage.md	223	תיעוד
+docs/_media/Icon.png	7260	משאבים ונכסים
+docs/_media/critical-alert.jpg	52040	משאבים ונכסים
+docs/_media/example.jpg	55692	משאבים ונכסים
+docs/_media/group-history.jpg	48009	משאבים ונכסים
+docs/_media/group-notification-center.jpg	111281	משאבים ונכסים
+docs/_media/icon-example.jpg	50255	משאבים ונכסים
+docs/_navbar.md	69	תיעוד
+docs/_sidebar.md	292	תיעוד
+docs/batch.md	1374	תיעוד
+docs/build.md	828	תיעוד
+docs/cert.md	332	תיעוד
+docs/deploy.md	3662	תיעוד
+docs/en-us/README.md	1776	תיעוד
+docs/en-us/_coverpage.md	229	תיעוד
+docs/en-us/_navbar.md	69	תיעוד
+docs/en-us/_sidebar.md	312	תיעוד
+docs/en-us/batch.md	1683	תיעוד
+docs/en-us/build.md	884	תיעוד
+docs/en-us/cert.md	360	תיעוד
+docs/en-us/deploy.md	3134	תיעוד
+docs/en-us/encryption.md	1438	תיעוד
+docs/en-us/faq.md	3422	תיעוד
+docs/en-us/params.md	7973	תיעוד
+docs/en-us/privacy.md	2410	תיעוד
+docs/en-us/tutorial.md	3338	תיעוד
+docs/encryption.md	1566	תיעוד
+docs/faq.md	4182	תיעוד
+docs/index.html	1347	משאבים ונכסים
+docs/params.md	7201	תיעוד
+docs/privacy.md	1948	תיעוד
+docs/tutorial.md	3354	תיעוד
+fastlane/Appfile	326	משאבים ונכסים
+fastlane/Fastfile	1800	בנייה וכלים
+fastlane/Matchfile	562	משאבים ונכסים
