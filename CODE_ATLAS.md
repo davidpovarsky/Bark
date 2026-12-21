@@ -3,8 +3,8 @@
 <!-- code-atlas-live-sync-20261221 -->
 ## קטלוג חי לענף הנוכחי (`integration/hq-account-7b89`)
 
-- **מאגר:** `davidpovarsky/Bark` · **ענף:** `integration/hq-account-7b89` · **בסיס מסונכרן:** `8db865a8e6df` · **תאריך סנכרון:** `2026-12-21`
-- **סה״כ נתיבים במעקב (אחרי ניקיון):** `550` · **תיקיות קוד:** `46`
+- **מאגר:** `davidpovarsky/Bark` · **ענף:** `integration/hq-account-7b89` · **בסיס מסונכרן:** `214892c3f15e` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `551` · **תיקיות קוד:** `46`
 - **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
 - **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
 
@@ -19,6 +19,7 @@
   Bark.xcworkspace/  (3)
   BarkTests/  (3)
   CLAUDE.md
+  CODE_ATLAS.md
   Common/  (32)
   Controller/  (23)
   EVIDENCE_ARCHIVE.md
@@ -52,7 +53,7 @@
 | שירותים וליבה | 58 | `Bark/Intents/OptionsProvider.swift` · `Common/ArchiveSettingManager.swift` |
 | בנייה וכלים | 33 | `.github/FUNDING.yml` · `.github/workflows/deploy-docs.yaml` |
 | מודלים וחוזים | 27 | `Common/WidgetHistoryModels.swift` · `Integration/Packages/iTorahShortcutsKit/Sources/iTorahShortcutsKit/Models.swift` |
-| תיעוד | 24 | `AGENTS.md` · `CLAUDE.md` |
+| תיעוד | 25 | `AGENTS.md` · `CLAUDE.md` |
 | בדיקות | 3 | `BarkTests/BarkTests.swift` · `BarkTests/Info.plist` |
 <!-- /code-atlas-live-sync-20261221 -->
 

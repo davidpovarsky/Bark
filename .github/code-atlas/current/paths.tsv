@@ -161,6 +161,7 @@ BarkTests/BarkTests.swift	899	בדיקות
 BarkTests/Info.plist	727	בדיקות
 BarkTests/MessageDeleteTimeRangeTest.swift	3056	בדיקות
 CLAUDE.md	2895	תיעוד
+CODE_ATLAS.md	3126	תיעוד
 Common/ArchiveSettingManager.swift	567	שירותים וליבה
 Common/ArchiveSettingRelay.swift	592	מימוש
 Common/BKColor.swift	2070	מימוש
@@ -216,7 +217,7 @@ Controller/ServerListViewController.swift	8980	מסכים וממשק
 Controller/ServerListViewModel.swift	7133	מסכים וממשק
 Controller/SoundsViewController.swift	10910	מסכים וממשק
 Controller/SoundsViewModel.swift	7680	מסכים וממשק
-EVIDENCE_ARCHIVE.md	1546	תיעוד
+EVIDENCE_ARCHIVE.md	1807	תיעוד
 Gemfile	62	משאבים ונכסים
 Integration/App/HubActivityManager.swift	1230	שירותים וליבה
 Integration/App/HubControlIntents.swift	1600	מימוש

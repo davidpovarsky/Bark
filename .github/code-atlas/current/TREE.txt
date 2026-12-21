@@ -1,4 +1,4 @@
-# Bark · integration/hq-account-7b89 · 8db865a8e6 · 550 tracked paths (synced 2026-12-21)
+# Bark · integration/hq-account-7b89 · 214892c3f1 · 551 tracked paths (synced 2026-12-21)
 
 .github/  (7)
   .github/workflows/  (6)
@@ -47,6 +47,7 @@ Bark/  (141)
   Bark/Intents/  (4)
 BarkTests/  (3)
 CLAUDE.md
+CODE_ATLAS.md
 Common/  (32)
   Common/Moya/  (3)
 Controller/  (23)

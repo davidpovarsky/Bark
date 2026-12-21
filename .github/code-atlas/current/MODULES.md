@@ -1,6 +1,6 @@
 # Bark · מפת תיקיות מימוש חיה (integration/hq-account-7b89)
 
-[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `integration/hq-account-7b89` · גרסה `8db865a8e6` · סונכרן `2026-12-21`
+[חזרה ל־CODE_ATLAS](../../../CODE_ATLAS.md) · ענף `integration/hq-account-7b89` · גרסה `214892c3f1` · סונכרן `2026-12-21`
 
 | תיקייה | קובצי קוד | תחומים | דוגמה |
 |---|---:|---|---|
