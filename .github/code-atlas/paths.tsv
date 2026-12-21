@@ -1,0 +1,372 @@
+path	category	comparison	object	mode	bytes
+.github/FUNDING.yml	בנייה וכלים	זהה למקור	f06ca54d79328942595f86e225db86cc594ded5c	100644	62
+.github/workflows/deploy-docs.yaml	בנייה וכלים	זהה למקור	2bcc367fd19a385cbc785425eb72ac4073ce4cf0	100644	600
+.github/workflows/testflight.yaml	בנייה וכלים	נתיב משותף שהשתנה	f1a3e13ac72861b13f59b9285d7a833d7e37e6ae	100644	1663
+.github/workflows/tests.yaml	בדיקות	זהה למקור	79864b404cb31c5be84bb95150e17cc9713bd7a8	100644	857
+.gitignore	אחר	נתיב משותף שהשתנה	e8f44b6499ac9a26e9bc0fb33d9b908e65c3a34c	100644	148
+AGENTS.md	תיעוד וראיות	נתיב משותף שהשתנה	9ffc2ffa654a5005b60f9105dcc7c6f0cf9c1fe8	100644	6608
+Bark.xcodeproj/project.pbxproj	בנייה וכלים	נתיב משותף שהשתנה	e35856008c534951951bc1ce1788daf2a4b901db	100644	147381
+Bark.xcodeproj/project.xcworkspace/contents.xcworkspacedata	אחר	זהה למקור	fd15f1c45a4bc6555b0d61b161477bc87129949a	100644	149
+Bark.xcodeproj/xcshareddata/xcschemes/Bark.xcscheme	בנייה וכלים	זהה למקור	71bcd12427b032063d7d24e932c05cf2cf41b6e6	100644	3234
+Bark.xcodeproj/xcshareddata/xcschemes/NotificationContentExtension.xcscheme	בנייה וכלים	זהה למקור	fe1313c4e25fda6fcaef3b3575ff3df92a344727	100644	3993
+Bark.xcodeproj/xcshareddata/xcschemes/NotificationServiceExtension.xcscheme	בנייה וכלים	זהה למקור	f956e2bf7b55bcf94d2596ba3fa3e4ba75f3f76f	100644	3993
+Bark.xcworkspace/contents.xcworkspacedata	אחר	זהה למקור	b8103c35f9663998f27d3dc778181f818268a5a3	100644	222
+Bark.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist	בנייה וכלים	זהה למקור	18d981003d68d0546c4804ac2ff47dd97c6e7921	100644	238
+Bark.xcworkspace/xcshareddata/swiftpm/Package.resolved	בנייה וכלים	זהה למקור	6bd7bbc8f4584fc1bcdedac759d8318cebc20a16	100644	666
+Bark/AppDelegate+Realm.swift	מימוש נוסף	זהה למקור	a341847981c5e9cf1a3fb3839b28039b4e073ce3	100644	6899
+Bark/AppDelegate.swift	מימוש נוסף	נתיב משותף שהשתנה	611c5b9eb887695edc6956ab879fd8e8da449404	100644	8769
+Bark/Assets.xcassets/AppIcon.appiconset/Contents.json	משאבים ותרגום	זהה למקור	8476f6ed59db41deef0d4267259660036541b096	100644	208
+Bark/Assets.xcassets/AppIcon.appiconset/bark.png	משאבים ותרגום	זהה למקור	d7f5201f193efd3e69e217ed5e2acf2703a951da	100644	17404
+Bark/Assets.xcassets/Colors/Contents.json	משאבים ותרגום	זהה למקור	73c00596a7fca3f3d4bdd64053b69d86745f9e10	100644	63
+Bark/Assets.xcassets/Colors/background.colorset/Contents.json	משאבים ותרגום	זהה למקור	65c0a1cf70f215f4ec2c7aa33856d144ff723913	100644	677
+Bark/Assets.xcassets/Colors/background_seconday.colorset/Contents.json	משאבים ותרגום	זהה למקור	4c2e26a8ac4ea863a76b5797934499d888fee262	100644	680
+Bark/Assets.xcassets/Colors/black.colorset/Contents.json	משאבים ותרגום	זהה למקור	d890719186eae476c05367a7d1dd97cb4ed57474	100644	695
+Bark/Assets.xcassets/Colors/blue_base.colorset/Contents.json	משאבים ותרגום	זהה למקור	c53c4072296ca1886938eca04e34ee06e4e14fda	100644	681
+Bark/Assets.xcassets/Colors/blue_darken1.colorset/Contents.json	משאבים ותרגום	זהה למקור	b69ad6c68e747e3d021240b7c5955c8ccaaba59b	100644	681
+Bark/Assets.xcassets/Colors/blue_darken5.colorset/Contents.json	משאבים ותרגום	זהה למקור	6ba2a4b9594a9b0b8eb002668a0f2fd4b7c77c37	100644	679
+Bark/Assets.xcassets/Colors/command_color.colorset/Contents.json	משאבים ותרגום	זהה למקור	a1ef29e2e093a6ae5ebf097c184c357442e4863f	100644	682
+Bark/Assets.xcassets/Colors/darkText_primary.colorset/Contents.json	משאבים ותרגום	זהה למקור	5c9ae7538def0df992e021a246f52aab7ed1933c	100644	677
+Bark/Assets.xcassets/Colors/darkText_secondary.colorset/Contents.json	משאבים ותרגום	זהה למקור	00a16a13c9adbc3197660a5f4494d8d2f515b374	100644	677
+Bark/Assets.xcassets/Colors/flag_color.colorset/Contents.json	משאבים ותרגום	זהה למקור	4eda483d14c3dfa3ecaccfa394ccbf61ec42199a	100644	681
+Bark/Assets.xcassets/Colors/grey_base.colorset/Contents.json	משאבים ותרגום	זהה למקור	3f8a150be7b1839d38966105f9587d9a3dd0b5d6	100644	680
+Bark/Assets.xcassets/Colors/grey_darken1.colorset/Contents.json	משאבים ותרגום	זהה למקור	5351a714b22595a33df9841c76d063698dd3e77b	100644	683
+Bark/Assets.xcassets/Colors/grey_darken2.colorset/Contents.json	משאבים ותרגום	זהה למקור	c2559b32c2307a44437870512fbc7feb78e223ca	100644	680
+Bark/Assets.xcassets/Colors/grey_darken3.colorset/Contents.json	משאבים ותרגום	זהה למקור	25350b89343e47e31fd9cbd92cff6b511a4209ef	100644	680
+Bark/Assets.xcassets/Colors/grey_darken4.colorset/Contents.json	משאבים ותרגום	זהה למקור	89bb0fdf3db49bbe531edf6c5213fbbdfc5b8a24	100644	680
+Bark/Assets.xcassets/Colors/grey_lighten1.colorset/Contents.json	משאבים ותרגום	זהה למקור	43fb21e42c5ec4b31f265f341d1b4bda8181ed40	100644	683
+Bark/Assets.xcassets/Colors/grey_lighten2.colorset/Contents.json	משאבים ותרגום	זהה למקור	97165af9bfbd3a526c9ebdc01d6aa9d0d7f62c2d	100644	680
+Bark/Assets.xcassets/Colors/grey_lighten3.colorset/Contents.json	משאבים ותרגום	זהה למקור	f2e48de993e9906e8f13d95da9147b9f39752e12	100644	680
+Bark/Assets.xcassets/Colors/grey_lighten4.colorset/Contents.json	משאבים ותרגום	זהה למקור	6d0d25b29797178d7b798e86a1d3f6638500c8dc	100644	680
+Bark/Assets.xcassets/Colors/grey_lighten5.colorset/Contents.json	משאבים ותרגום	זהה למקור	c2b466b3070221530937cbe12abc9c32b7d2ac32	100644	680
+Bark/Assets.xcassets/Colors/home_accent_blue.colorset/Contents.json	משאבים ותרגום	זהה למקור	8781fca355cb0083784aaebb9572d3dc20e931a9	100644	679
+Bark/Assets.xcassets/Colors/home_accent_orange.colorset/Contents.json	משאבים ותרגום	זהה למקור	f8f47ec132b65e527286ca5c3211a0110ec16118	100644	679
+Bark/Assets.xcassets/Colors/home_accent_teal.colorset/Contents.json	משאבים ותרגום	זהה למקור	d3cc21ce70442969d707a32d0eae6a68b0e4e694	100644	679
+Bark/Assets.xcassets/Colors/home_code_panel.colorset/Contents.json	משאבים ותרגום	זהה למקור	4f0c1052343b634f5c41e6d0ed3e928edde780b0	100644	680
+Bark/Assets.xcassets/Colors/home_divider.colorset/Contents.json	משאבים ותרגום	זהה למקור	38b1c9ba4da919812c5b434a009af361d5567946	100644	680
+Bark/Assets.xcassets/Colors/home_legacy_border.colorset/Contents.json	משאבים ותרגום	זהה למקור	1a48c2687eab9fe69e34c2be376317863dc3273f	100644	680
+Bark/Assets.xcassets/Colors/home_legacy_button.colorset/Contents.json	משאבים ותרגום	זהה למקור	4824a913c241c849a8c4f8c9db6e13b709bb802e	100644	680
+Bark/Assets.xcassets/Colors/lightBlue_darken3.colorset/Contents.json	משאבים ותרגום	זהה למקור	3d12f1a2bebea881ea696f61f7cee0c5101b0673	100644	681
+Bark/Assets.xcassets/Colors/notification_copy_color.colorset/Contents.json	משאבים ותרגום	זהה למקור	ba1073cf30b6e1830c22f0e17a3f741a97f9d49d	100644	1905
+Bark/Assets.xcassets/Colors/string_color.colorset/Contents.json	משאבים ותרגום	זהה למקור	2e18242580893b5d0a9fa07f9dabeef1a58f13ec	100644	681
+Bark/Assets.xcassets/Colors/white.colorset/Contents.json	משאבים ותרגום	זהה למקור	04256378ab02ef63e4c6a8e5c62eeeb57c2a74d8	100644	695
+Bark/Assets.xcassets/Contents.json	משאבים ותרגום	זהה למקור	73c00596a7fca3f3d4bdd64053b69d86745f9e10	100644	63
+Bark/Assets.xcassets/back.imageset/Contents.json	משאבים ותרגום	זהה למקור	31a1dc9b7b6ac44567ba6c618132102200275cd6	100644	338
+Bark/Assets.xcassets/back.imageset/back@2x.png	משאבים ותרגום	זהה למקור	2d756de07805ea606343aa8c689eb9427acbca66	100644	1665
+Bark/Assets.xcassets/back.imageset/back@3x.png	משאבים ותרגום	זהה למקור	253c23e5977ba29c615e6a9ac40c6fc8ca37fdaa	100644	1810
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	04c41358f89161dba47c69909df7f499a3d8f8ce	100644	550
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/baseline_check_circle_outline_black_24pt_1x.png	משאבים ותרגום	זהה למקור	dc306880f0fc7bae1977876c387821a838172cc6	100644	280
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/baseline_check_circle_outline_black_24pt_2x.png	משאבים ותרגום	זהה למקור	06f0c747cf58e8126edd8765c20b59e6168dd0c4	100644	541
+Bark/Assets.xcassets/baseline_check_circle_outline_black_24pt.imageset/baseline_check_circle_outline_black_24pt_3x.png	משאבים ותרגום	זהה למקור	2e7a0bed04c44b1438f3d4ab8d72a8c6b4e4b88c	100644	801
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	6bf74e64b49cf15825a6e57d39e5d500e6f145a1	100644	505
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/baseline_close_white_48pt_1x.png	משאבים ותרגום	זהה למקור	37d136d82dc3543ad3228f69d619c017cc170aa9	100644	209
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/baseline_close_white_48pt_2x.png	משאבים ותרגום	זהה למקור	2190ce7a228f5d7e834148567e19ddfcc1ad6b70	100644	328
+Bark/Assets.xcassets/baseline_close_white_48pt.imageset/baseline_close_white_48pt_3x.png	משאבים ותרגום	זהה למקור	2c0e0eed750aae7647b5354d3b9407282d5592eb	100644	442
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	914b0b25ad1ad3ff162c64bda2cccb465e65c55a	100644	532
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/baseline_delete_outline_black_24pt_1x.png	משאבים ותרגום	זהה למקור	e280683d3520c700b0904459acf412570f65a487	100644	117
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/baseline_delete_outline_black_24pt_2x.png	משאבים ותרגום	זהה למקור	ab5b4a42e4ba87279cae5ba774c666b86fc57c4f	100644	155
+Bark/Assets.xcassets/baseline_delete_outline_black_24pt.imageset/baseline_delete_outline_black_24pt_3x.png	משאבים ותרגום	זהה למקור	d48c30070cd2282b6318a394634eccd9a3952ade	100644	199
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	ab2e1fca5b0f31e5f9b38be0380e30fed2986987	100644	516
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/baseline_file_copy_white_24pt_1x.png	משאבים ותרגום	זהה למקור	6f0a533c4b6e33241632b34a19954a3d17767ee8	100644	169
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/baseline_file_copy_white_24pt_2x.png	משאבים ותרגום	זהה למקור	c0137818fb72c6b2ae57adc3d468fb133b4fb43d	100644	240
+Bark/Assets.xcassets/baseline_file_copy_white_24pt.imageset/baseline_file_copy_white_24pt_3x.png	משאבים ותרגום	זהה למקור	a215ad0773707b368f748e1ba49f7b046c644373	100644	321
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	483a36daa201a822455b9dc3fc4cee2747250547	100644	526
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/baseline_filter_drama_black_24pt_1x.png	משאבים ותרגום	זהה למקור	76723ddb2078225aa8ca7e4a0218bd592609089f	100644	312
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/baseline_filter_drama_black_24pt_2x.png	משאבים ותרגום	זהה למקור	6be4e7cf80a8325df55556083780f3b28399382b	100644	606
+Bark/Assets.xcassets/baseline_filter_drama_black_24pt.imageset/baseline_filter_drama_black_24pt_3x.png	משאבים ותרגום	זהה למקור	9ee4aea1d30accac7c096bcac56dba66966fa228	100644	907
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	81abef300386c23b58397d292040bb3df19fe8ef	100644	523
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/baseline_folder_open_black_24pt_1x.png	משאבים ותרגום	זהה למקור	19d757e9202de068f7389f07d1a774fc67e18d67	100644	122
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/baseline_folder_open_black_24pt_2x.png	משאבים ותרגום	זהה למקור	1e51152b9b97fac52cf234585951a9f376407b4d	100644	194
+Bark/Assets.xcassets/baseline_folder_open_black_24pt.imageset/baseline_folder_open_black_24pt_3x.png	משאבים ותרגום	זהה למקור	d353ec53869c93c01315eddc875bf274d07c6831	100644	259
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	2ee5e491e59aa34ac84c4818bf822554392aa108	100644	502
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/baseline_gite_black_24pt_1x.png	משאבים ותרגום	זהה למקור	c76ecbc3a0e22559fe4085cd8ab2b49a8e703f3d	100644	124
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/baseline_gite_black_24pt_2x.png	משאבים ותרגום	זהה למקור	5ff799dd80f6f3585cea0d2260062ad1d75fd6ad	100644	161
+Bark/Assets.xcassets/baseline_gite_black_24pt.imageset/baseline_gite_black_24pt_3x.png	משאבים ותרגום	זהה למקור	122ec4e5e65260a7a2174bbe0fea9b92a49c0e09	100644	200
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	3093dce0807cf29b0699128b6929c27f7339975e	100644	501
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/baseline_http_black_24pt_1x.png	משאבים ותרגום	זהה למקור	461a8a48889cc3f9909c0ee1fafa909b1f48a200	100644	149
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/baseline_http_black_24pt_2x.png	משאבים ותרגום	זהה למקור	bf569b7c8c6949e434d1f2ef413299ec2a71d1f6	100644	154
+Bark/Assets.xcassets/baseline_http_black_24pt.imageset/baseline_http_black_24pt_3x.png	משאבים ותרגום	זהה למקור	126664c9f27988bed1c30f43cbe3f63fa5995ee6	100644	218
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	012399621712508044c9e5c4150e2669630454f0	100644	504
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/baseline_https_black_24pt_1x.png	משאבים ותרגום	זהה למקור	743eee29f607ed9701f2cecb0ac846529d6a9fc6	100644	204
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/baseline_https_black_24pt_2x.png	משאבים ותרגום	זהה למקור	9ca5abb539c5f45f2dfd8b951a876705a41ad9f7	100644	355
+Bark/Assets.xcassets/baseline_https_black_24pt.imageset/baseline_https_black_24pt_3x.png	משאבים ותרגום	זהה למקור	df1ba91abf6ce8141101bbf82ca564bb8e86fad6	100644	483
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	0eb75c9a4b479f5d48ceef8e1ac5c15c7b49b4a0	100644	547
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/baseline_keyboard_arrow_down_black_24pt_1x.png	משאבים ותרגום	זהה למקור	717af46fc1a0255b4fdf270ca67c0b34a70789b1	100644	126
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/baseline_keyboard_arrow_down_black_24pt_2x.png	משאבים ותרגום	זהה למקור	a8f5b43962c41a83991d17d3aca72a0f68529212	100644	186
+Bark/Assets.xcassets/baseline_keyboard_arrow_down_black_24pt.imageset/baseline_keyboard_arrow_down_black_24pt_3x.png	משאבים ותרגום	זהה למקור	a9ba6e6b5f019b3fb2c9777c074fe99087dd4212	100644	243
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	6b8e3ab7f248abe0b06a85e6990f9c9c5ffba0c5	100644	535
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/baseline_manage_accounts_black_24pt_1x.png	משאבים ותרגום	זהה למקור	62ca60c79418d4b106ec5911e9dc583e43d9d59f	100644	238
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/baseline_manage_accounts_black_24pt_2x.png	משאבים ותרגום	זהה למקור	d51ac1041b8efdad95f9b78ae59918f11968eda4	100644	441
+Bark/Assets.xcassets/baseline_manage_accounts_black_24pt.imageset/baseline_manage_accounts_black_24pt_3x.png	משאבים ותרגום	זהה למקור	700a95fb7cd986fdd7ededb67b8fc4cdf8f6bef4	100644	631
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	f1bbb14735ea1af2f0939c2d050e7278e25cf501	100644	535
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/baseline_qr_code_scanner_black_24pt_1x.png	משאבים ותרגום	זהה למקור	390fb988ed975887a23516e328a5a4e0610cbf44	100644	160
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/baseline_qr_code_scanner_black_24pt_2x.png	משאבים ותרגום	זהה למקור	853d2de88121421750e6925e02d225b69ad144dd	100644	162
+Bark/Assets.xcassets/baseline_qr_code_scanner_black_24pt.imageset/baseline_qr_code_scanner_black_24pt_3x.png	משאבים ותרגום	זהה למקור	d6c2ffdf56385a052dd96b6f207ff067d6b07cf9	100644	217
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	5a76109d04719931af8098a6e7a36788f1b26987	100644	556
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/baseline_radio_button_unchecked_black_24pt_1x.png	משאבים ותרגום	זהה למקור	1e66d4726d05461796373a15cc13707d95a1682d	100644	237
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/baseline_radio_button_unchecked_black_24pt_2x.png	משאבים ותרגום	זהה למקור	619dc8e427113468cf42b555697cc5ab3a08ff42	100644	437
+Bark/Assets.xcassets/baseline_radio_button_unchecked_black_24pt.imageset/baseline_radio_button_unchecked_black_24pt_3x.png	משאבים ותרגום	זהה למקור	8739ceebfefaea0aeec783020c353b4654fda12e	100644	634
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	845e9cc8baba6f15d93de4d73aae5908f81ae6a8	100644	508
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/baseline_remove_black_20pt_1x.png	משאבים ותרגום	זהה למקור	6f197d94bbc009a471131e380575b0d795ec7b47	100644	83
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/baseline_remove_black_20pt_2x.png	משאבים ותרגום	זהה למקור	0b20c37af85f46f3fc775d8d7e13036b86fd20b8	100644	107
+Bark/Assets.xcassets/baseline_remove_black_20pt.imageset/baseline_remove_black_20pt_3x.png	משאבים ותרגום	זהה למקור	b6f5f5a0a96c15e61be1056b04e7f977669c7376	100644	111
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	0d84e604521fcdd2779b218828f7bf356dca8ec3	100644	502
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/baseline_wifi_black_20pt_1x.png	משאבים ותרגום	זהה למקור	5ecd0c0ba39c452a55db8ceb18206a7fe84fdbd0	100644	263
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/baseline_wifi_black_20pt_2x.png	משאבים ותרגום	זהה למקור	953d29be63150d8f2e3602e012c81c40d2e4d78f	100644	455
+Bark/Assets.xcassets/baseline_wifi_black_20pt.imageset/baseline_wifi_black_20pt_3x.png	משאבים ותרגום	זהה למקור	76e5c5a6a9a772cdd772ff9ca51e46837271446d	100644	636
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/Contents.json	משאבים ותרגום	זהה למקור	6ad2f09cb10d04de84efc83e24a38a39551bb982	100644	514
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/baseline_wifi_off_black_20pt_1x.png	משאבים ותרגום	זהה למקור	73ed8d9749d639782c863a8133008c9eca577e31	100644	304
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/baseline_wifi_off_black_20pt_2x.png	משאבים ותרגום	זהה למקור	8889ec41ce0ae705b569ae9041344e18ded55080	100644	523
+Bark/Assets.xcassets/baseline_wifi_off_black_20pt.imageset/baseline_wifi_off_black_20pt_3x.png	משאבים ותרגום	זהה למקור	a5346446521fb7191626482a563aae092b2f37d5	100644	726
+Bark/Assets.xcassets/copyTest.imageset/Contents.json	משאבים ותרגום	זהה למקור	abfc9d04371d12c660ce27b52e7a02d10ef8a9c4	100644	906
+Bark/Assets.xcassets/copyTest.imageset/preview_copy@3x.png	משאבים ותרגום	זהה למקור	ff3a79d38251fa114e081cfca62f09b0d710a493	100644	63366
+Bark/Assets.xcassets/copyTest.imageset/preview_copy_dark@3x.png	משאבים ותרגום	זהה למקור	87562cee473c257f08d0dedda0b6936a2ee94b61	100644	45526
+Bark/Assets.xcassets/criticalAlert.imageset/Contents.json	משאבים ותרגום	זהה למקור	95a66273f48c8f3d276540893091cd5c18bd5806	100644	887
+Bark/Assets.xcassets/criticalAlert.imageset/IMG_8023.jpg	משאבים ותרגום	זהה למקור	08541cd223b19b6e9309f8eaa1841f4380909ab2	100644	48320
+Bark/Assets.xcassets/criticalAlert.imageset/IMG_8024.jpg	משאבים ותרגום	זהה למקור	ec5e9b4f1725f24d3e468998f0bdd0df2a990981	100644	44092
+Bark/Assets.xcassets/group.imageset/Contents.json	משאבים ותרגום	זהה למקור	41f54dd3cf03be6e2672e740a40a7f425a9f02b6	100644	916
+Bark/Assets.xcassets/group.imageset/preview_group_dark@3x.png	משאבים ותרגום	זהה למקור	2fce5e03123b7aaea2ab4689643be7b8debea393	100644	119815
+Bark/Assets.xcassets/group.imageset/preview_group_default@3x.png	משאבים ותרגום	זהה למקור	102833b691ee2516b803af74fae7fa58f38ef3d0	100644	161804
+Bark/Assets.xcassets/group_collapse.imageset/Contents.json	משאבים ותרגום	זהה למקור	428c10f1f143f47e39796c13f0a342ebdb7bba55	100644	435
+Bark/Assets.xcassets/group_collapse.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz242 (2).png	משאבים ותרגום	זהה למקור	e266f8f2d0afe05ef8f6da36bf472c7f1bc26964	100644	4070
+Bark/Assets.xcassets/group_collapse.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz242 (3).png	משאבים ותרגום	זהה למקור	d8d768e18f09a555d506c38c64e6dcd7b9a923c5	100644	3696
+Bark/Assets.xcassets/group_expand.imageset/Contents.json	משאבים ותרגום	זהה למקור	9b7b7f827d181414233bec2ca0fb9d4091216c92	100644	427
+Bark/Assets.xcassets/group_expand.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz24 1.png	משאבים ותרגום	זהה למקור	2b4e58d4921e9b40d2d982cc044cd96bc6cccaa8	100644	3603
+Bark/Assets.xcassets/group_expand.imageset/folder_code_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.png	משאבים ותרגום	זהה למקור	07aced275d1c4d6f88389d1fb7a5349e1a1ce90b	100644	4000
+Bark/Assets.xcassets/icon.imageset/Contents.json	משאבים ותרגום	זהה למקור	a167a8ad5f11fc8dd3b075a12cd6d29375d2d145	100644	914
+Bark/Assets.xcassets/icon.imageset/preview_icon_dark@3x.png	משאבים ותרגום	זהה למקור	f4ade15c351369a0a93801e3b6365e52d8219321	100644	48896
+Bark/Assets.xcassets/icon.imageset/preview_icon_default@3x.png	משאבים ותרגום	זהה למקור	0a19d3036ed819a0d6e29b8d4ead65831dc6734c	100644	88049
+Bark/Assets.xcassets/keyboard_arrow_right_symbol.symbolset/Contents.json	משאבים ותרגום	זהה למקור	ffaba90390279c933e876c2007de4d0e5b0befd4	100644	199
+Bark/Assets.xcassets/keyboard_arrow_right_symbol.symbolset/keyboard_arrow_right_keyboard_arrow_right_symbol.svg	משאבים ותרגום	זהה למקור	07b26b6bea98dc1380ed32bf829be8c248cb5a46	100644	7284
+Bark/Assets.xcassets/music_note-music_note_symbol.symbolset/Contents.json	משאבים ותרגום	זהה למקור	29dbd1c2b26fbe4cf5a161a7b4378baa7c754484	100644	179
+Bark/Assets.xcassets/music_note-music_note_symbol.symbolset/music_note-music_note_symbol.svg	משאבים ותרגום	זהה למקור	afce25cf072ec37f5f8e692ceb665c4c3356cece	100644	11199
+Bark/Assets.xcassets/offline.imageset/Contents.json	משאבים ותרגום	זהה למקור	7704014ab0c2732ac4c0faa9c312537dd4804489	100644	308
+Bark/Assets.xcassets/offline.imageset/offline@3x.png	משאבים ותרגום	זהה למקור	e3cac7d74c901a28f4adf88d55ee9e1508daaa9b	100644	6029
+Bark/Assets.xcassets/online.imageset/Contents.json	משאבים ותרגום	זהה למקור	80a28f8419b85f21326304eccbb2950c6c816ff8	100644	307
+Bark/Assets.xcassets/online.imageset/online@3X.png	משאבים ותרגום	זהה למקור	56d18099eb3f9d51922fa145b5e53178f5a92e13	100644	6817
+Bark/Assets.xcassets/warning.imageset/Contents.json	משאבים ותרגום	זהה למקור	082ad87016bbd4094a787a55047b1904ca48e20f	100644	308
+Bark/Assets.xcassets/warning.imageset/warning@3x.png	משאבים ותרגום	זהה למקור	3a619e0c1337401273412991001477f55611aae9	100644	21263
+Bark/Bark.entitlements	בנייה וכלים	זהה למקור	adfc7501e859cf3496386cab811cb72acc63f78e	100644	567
+Bark/Base.lproj/LaunchScreen.storyboard	משאבים ותרגום	זהה למקור	89119dbac56f1466e57e65695cc27ab89567b7a6	100644	1997
+Bark/Info.plist	בנייה וכלים	זהה למקור	8dc53f31140765b71cbe1593ae48c8eda8b03805	100644	2673
+Bark/Intents/OptionsProvider.swift	מצב ובקרים	נתיב משותף שהשתנה	33ef1c9a6ce02019530bda974db1c1d6730afcec	100644	2355
+Bark/Intents/PushResponse.swift	ניווט ופעולות	זהה למקור	b53619ce66aa886cce63c2eb60e6ffb1167706ed	100644	206
+Bark/Intents/PushToCurrentIntent.swift	ניווט ופעולות	זהה למקור	1bfa829b608e3d03718fd0470b6218cd646b1f06	100644	2555
+Bark/Intents/PushToOtherIntent.swift	ניווט ופעולות	זהה למקור	28954f8f3d51a0741739250d70eb4bd0c27663f7	100644	2520
+Bark/Localizable.xcstrings	משאבים ותרגום	נתיב משותף שהשתנה	5cd846fc497a92f200f7aacdc9925c47f12699ed	100644	108314
+Bark/SceneDelegate.swift	מימוש נוסף	נתיב משותף שהשתנה	a04d2bed1a0ab69d26ae890ab89af9ede403a0e7	100644	3143
+BarkTests/BarkTests.swift	בדיקות	זהה למקור	b37fb29f2a205bcce273e16f2d931d7551097681	100644	899
+BarkTests/Info.plist	בדיקות	זהה למקור	64d65ca495770bdc9600e58687865b73a36bed3a	100644	727
+BarkTests/MessageDeleteTimeRangeTest.swift	בדיקות	זהה למקור	c531d3f21156177af32c4341e4855a400ff8d3ca	100644	3056
+CLAUDE.md	קישור סמלי	זהה למקור	47dc3e3d863cfb5727b87d785d09abf9743c0a72	120000	9
+Common/ArchiveSettingManager.swift	מימוש נוסף	זהה למקור	32f9468f13f3a177a4023aba6b4f6378f719dca3	100644	567
+Common/ArchiveSettingRelay.swift	מימוש נוסף	זהה למקור	1897d3b1c38a789453d0d427d4267f55c60c5358	100644	592
+Common/BKColor.swift	מימוש נוסף	זהה למקור	5d3107882b4e3abf787cdee49945eddac32491ef	100644	2070
+Common/BarkSettings.swift	מימוש נוסף	נתיב משותף שהשתנה	26ad1450a9e6a6fcd7c6ccc071d17b5c6edbb9a5	100644	2017
+Common/Client.swift	שירותים וגישור	זהה למקור	4f384ccf901234e67d9154eb4f0fa86d90c58d73	100644	2751
+Common/CodeHighlighter.swift	מימוש נוסף	זהה למקור	55636929320a9921ec0b6704c1da6d48d78b31e4	100644	1914
+Common/CryptoSettingManager.swift	מימוש נוסף	נתיב משותף שהשתנה	93604f0609a56891b564c9a727b55e5aa2b718fc	100644	1093
+Common/CryptoSettingRelay.swift	מימוש נוסף	זהה למקור	1eceb436176942ac60f07c8255566c8374e1fef6	100644	594
+Common/Date+Extension.swift	מימוש נוסף	נתיב משותף שהשתנה	a20f705abf96cf50b70780ed8330c2d74476e4dc	100644	3306
+Common/Defines.swift	מימוש נוסף	זהה למקור	9add9aa09f654bb9ef35a4d6018736d31fd323b1	100644	875
+Common/Error+Extension.swift	מימוש נוסף	זהה למקור	c96c36d24164d324f2cbe181c108fdceb8278b39	100644	686
+Common/GroupMuteSettingManager.swift	מימוש נוסף	זהה למקור	a52cfb38f3068e051e722b9088892c1d09add174	100644	1002
+Common/MJRefresh+Rx.swift	מימוש נוסף	זהה למקור	fafb435fc3e10470dde9570a7135a0dcc1112097	100644	2376
+Common/MarkdownParser.swift	מימוש נוסף	נתיב משותף שהשתנה	383754865ddcd70578d946184a100176d0ef9c49	100644	12664
+Common/MessageDeletionCoordinator.swift	ניווט ופעולות	זהה למקור	92cf1e9b33b9d7294546f52f083a52a834b7d8ec	100644	1213
+Common/MessageImageCleaner.swift	מימוש נוסף	זהה למקור	4733e41303676557f61ceac9b7d97a42b7dbd1f2	100644	3175
+Common/Moya/BarkApi.swift	שירותים וגישור	נתיב משותף שהשתנה	871e5f5a832f4bec5b7e6044dd1e0a2f27d80423	100644	1192
+Common/Moya/BarkTargetType.swift	מודלים וחוזים	נתיב משותף שהשתנה	51785c8f89f12acb6ab8fa241dafffe7da140cec	100644	3460
+Common/Moya/Observable+Extension.swift	מימוש נוסף	נתיב משותף שהשתנה	6bb95da8555025aaf9e427300257ca2e737fe658	100644	4440
+Common/Operators.swift	מימוש נוסף	זהה למקור	0af0e0c04e78f0c88b25f0b6e63d15760a131082	100644	3306
+Common/QRCodeGenerator.swift	מימוש נוסף	זהה למקור	7373ee9a6bbeaac488afc20109509ac7aca479d9	100644	1149
+Common/RealmConfiguration.swift	מימוש נוסף	זהה למקור	8fa17a207bdf4e32de24753d2b185973d9c99570	100644	1306
+Common/Reusable.swift	מימוש נוסף	זהה למקור	207a1bbf6ec44229f5b6ae9894f5ff4f54783c56	100644	1275
+Common/ServerManager.swift	מימוש נוסף	נתיב משותף שהשתנה	0a242dcb744e37ca02d0c6653de75c6e6ee2abc1	100644	6159
+Common/SharedDefines.swift	מימוש נוסף	נתיב משותף שהשתנה	a4d066956ad2413cf5a81069e921c781dfb73d01	100644	190
+Common/String+Extension.swift	מימוש נוסף	זהה למקור	96385022403ede369adf3c4f8cdd2635347d9f2d	100644	1871
+Common/UIColor+Extension.swift	מימוש נוסף	זהה למקור	f41e9ce3dcaad3a388440abb0fe7e72447efc162	100644	914
+Common/UIFont+Extension.swift	מימוש נוסף	זהה למקור	992949318e42856b351e272aa5e33d9a0cefe461	100644	830
+Common/ViewModelType.swift	מודלים וחוזים	זהה למקור	e9c2e5d22d53f149f22b0f249487b12a7732ad73	100644	317
+Common/WidgetHistoryModels.swift	מודלים וחוזים	זהה למקור	e775b6d70353b156fa1df4cac0ff4e44f02bcfda	100644	2135
+Common/WidgetHistorySnapshotStore.swift	מצב ובקרים	נתיב משותף שהשתנה	b251b8c46d6f773c5e16f318bb816378cdc10bb9	100644	3252
+Common/WidgetHistorySnapshotSupport.swift	מימוש נוסף	נתיב משותף שהשתנה	1f8451a35979f32c7ec5902189f0716695a55a78	100644	1805
+Controller/BarkNavigationController.swift	מצב ובקרים	זהה למקור	daf2aefcc29688797efe06cfc12d15ffdf2bb039	100644	2549
+Controller/BarkSFSafariViewController.swift	מצב ובקרים	זהה למקור	b7241e91a8a0095271a639d207f65bebe56e97bf	100644	513
+Controller/BarkSplitViewController.swift	מצב ובקרים	זהה למקור	3f78d5b7fbb1b4517d0a47a25cddf090b7fbdc6e	100644	2048
+Controller/BarkTabBarController.swift	מצב ובקרים	זהה למקור	cb0aa4daaf03cfc040751797bca8b7db4b40303a	100644	1278
+Controller/BaseViewController.swift	מצב ובקרים	זהה למקור	c007d6d8b4a941c99df453842706b5067d284acb	100644	1273
+Controller/CryptoSettingController.swift	מצב ובקרים	נתיב משותף שהשתנה	498bd85fe82862a3a9f43871e6455bfb5fd052aa	100644	7962
+Controller/CryptoSettingViewModel.swift	מצב ובקרים	זהה למקור	42806a390ba894401109c6ba7c9b6baa717fd914	100644	9041
+Controller/HomeViewController.swift	מצב ובקרים	זהה למקור	eca2750bdbab888d966bc8802db1b9f9f94c0f5e	100644	11850
+Controller/HomeViewModel.swift	מצב ובקרים	זהה למקור	22f69afcdb76765a98547fa2e54553de6b3da890	100644	6528
+Controller/MessageListViewController.swift	מצב ובקרים	זהה למקור	bf6e95fc06db295d009de5c98028293d964ec9ad	100644	22103
+Controller/MessageListViewModel.swift	מצב ובקרים	נתיב משותף שהשתנה	811a29fbbf8b74b0ed3f5bb85ec94b4cf7348c42	100644	17279
+Controller/MessageSettingsViewController.swift	מצב ובקרים	זהה למקור	0409ca0ae58fb9f6d649b1f5690a37e3d32a83f1	100644	15207
+Controller/MessageSettingsViewModel.swift	מצב ובקרים	זהה למקור	16ad83313cc6bf690ce9dbadb2e28a608908b460	100644	8331
+Controller/NewServerViewController.swift	מצב ובקרים	זהה למקור	d3ba4575508fa20ad7bc3251f4e470a1dfe186b8	100644	5404
+Controller/NewServerViewModel.swift	מצב ובקרים	זהה למקור	23bc43de96b0e2f4fee1bf37a22264c71ba828d4	100644	3353
+Controller/PushQRCodeViewController.swift	מצב ובקרים	זהה למקור	5dd482eb1323ef4e4815c4f4c5b8ce2f6dc51d06	100644	4338
+Controller/QRScannerViewController.swift	מצב ובקרים	זהה למקור	2a2d529c45913a5b33731324b71513e4348a23aa	100644	2013
+Controller/SectionViewController-iPad.swift	מצב ובקרים	זהה למקור	2889c938ce76c0a44cde6989b88c7bcd2039ed47	100644	3253
+Controller/SectionViewModel-iPad.swift	מצב ובקרים	זהה למקור	651c93939bfff049683edfa70f8fd30cfacabaa4	100644	1278
+Controller/ServerListViewController.swift	מצב ובקרים	זהה למקור	172e40eb12f06fd51203fbb95cf810e3920c0e07	100644	8980
+Controller/ServerListViewModel.swift	מצב ובקרים	זהה למקור	191d0b176ca2cd4152624b3159d6f1c9d9601c4d	100644	7133
+Controller/SoundsViewController.swift	מצב ובקרים	נתיב משותף שהשתנה	cd838c2860f9ddefa6b041b6e85a9a120e971dfc	100644	10910
+Controller/SoundsViewModel.swift	מצב ובקרים	נתיב משותף שהשתנה	7d4d0ba95ffb10fe31918bb23419a6dad78e1fe4	100644	7680
+Gemfile	אחר	זהה למקור	7e7493d50e7de7e47ff10dfecd469ff60b02dd2a	100644	62
+LICENSE	אחר	זהה למקור	67b60e7b56d78e88894b136114d1ab1fc996ebe1	100644	1061
+Model/Algorithm.swift	מודלים וחוזים	נתיב משותף שהשתנה	47b368d8c60d621f6734ff5fcb8aabbc4a1fbc6d	100644	4371
+Model/Message.swift	מודלים וחוזים	זהה למקור	1fcae25026f9e4c058e59225d4c05c68148f1402	100644	3039
+Model/MessageDeleteTimeRange.swift	מודלים וחוזים	נתיב משותף שהשתנה	48262dccd9abdc7e2d714a3cf79265c5d6a0a65e	100644	2242
+Model/MessageItemModel.swift	מודלים וחוזים	זהה למקור	732280746d2e33ab5618d08faf44cfdfbbfb3f01	100644	3625
+Model/MessageSection.swift	רכיבי ממשק	זהה למקור	5cdb0ab38fa21fd10252bea74a1cdbd77d23f5db	100644	2287
+Model/Object+Dictionary.swift	מודלים וחוזים	זהה למקור	79adc865614ce560a6c32bf9245701d1d18318d1	100644	1103
+NotificationContentExtension/Base.lproj/MainInterface.storyboard	משאבים ותרגום	זהה למקור	64763a566f80a1b81056c8bceb1fc364fbd4a407	100644	2149
+NotificationContentExtension/Info.plist	בנייה וכלים	זהה למקור	59ebd07e086da85074988d193c15e74efc7b730d	100644	1315
+NotificationContentExtension/NotificationContentExtension.entitlements	בנייה וכלים	זהה למקור	59eb47c0899f2a05327f25825b9bb023b9698087	100644	287
+NotificationContentExtension/NotificationViewController.swift	מצב ובקרים	נתיב משותף שהשתנה	fa2ea00c515d101c41cd3f9561ef604ecc921bfb	100644	5611
+NotificationContentExtension/UNNotificationContent+Extension.swift	מימוש נוסף	זהה למקור	95432f1954be6744631045f0ba02fc1257329597	100644	507
+NotificationServiceExtension/Info.plist	בנייה וכלים	נתיב משותף שהשתנה	d8fc4ad88dfed7f6a7170a90c459c863b1348347	100644	1208
+NotificationServiceExtension/NotificationService.swift	שירותים וגישור	נתיב משותף שהשתנה	582081641a5fadcc47934642ab161ae1866c4fc5	100644	2909
+NotificationServiceExtension/NotificationServiceExtension.entitlements	בנייה וכלים	זהה למקור	59eb47c0899f2a05327f25825b9bb023b9698087	100644	287
+NotificationServiceExtension/Processor/ArchiveProcessor.swift	מימוש נוסף	זהה למקור	0ef801c19e4c6f60e3cf589b6357d46160dfe265	100644	4472
+NotificationServiceExtension/Processor/AutoCopyProcessor.swift	מימוש נוסף	נתיב משותף שהשתנה	478a78fce749681bfc67b2a6129b3f2f8868f7e9	100644	817
+NotificationServiceExtension/Processor/BadgeProcessor.swift	מימוש נוסף	זהה למקור	7043b09bbc8aee329536abc940b6210741b7f8dd	100644	603
+NotificationServiceExtension/Processor/CallProcessor.swift	מימוש נוסף	זהה למקור	69b63f177b64cde9a8a224bb9a3258f3d34023b4	100644	6578
+NotificationServiceExtension/Processor/CiphertextProcessor.swift	מימוש נוסף	זהה למקור	0914e3890742610028a8f730ca568e379eedee6f	100644	4401
+NotificationServiceExtension/Processor/IconProcessor.swift	מימוש נוסף	זהה למקור	476427d177683b94a7e8ec078590ef4aed96e7b6	100644	3366
+NotificationServiceExtension/Processor/ImageDownloader.swift	מימוש נוסף	זהה למקור	df644a54e2ac06859f64007eceb0606f14186b93	100644	2292
+NotificationServiceExtension/Processor/ImageProcessor.swift	מימוש נוסף	זהה למקור	9a424601ea39864bc3d39c9ffae046fe9c23d552	100644	1347
+NotificationServiceExtension/Processor/LevelProcessor.swift	מימוש נוסף	זהה למקור	913f89a0af7325027b335bd1c5fe8ca1df251f2c	100644	2644
+NotificationServiceExtension/Processor/MarkdownProcessor.swift	מימוש נוסף	זהה למקור	cae5116cf9e7d577d647743230690262a638ad1d	100644	1255
+NotificationServiceExtension/Processor/MuteProcessor.swift	מימוש נוסף	זהה למקור	ca1032eba54b3a9a14510c07e9997e87fae7bb07	100644	754
+NotificationServiceExtension/Processor/NotificationContentProcessor.swift	מימוש נוסף	נתיב משותף שהשתנה	3de6823411aead833513af3ed49e26bf396c3ab4	100644	1818
+Podfile	אחר	נתיב משותף שהשתנה	e732289ac3a1abc1c7706e51537c0838c7a9f6d0	100644	1420
+Podfile.lock	בנייה וכלים	נתיב משותף שהשתנה	bd35a40c7bfd66d4c194f54836672e586149263c	100644	5185
+README.md	תיעוד וראיות	נתיב משותף שהשתנה	1a243d50c5fdacf8dd1d02a44a38263044fe4b21	100644	3905
+README.zh.md	תיעוד וראיות	נתיב משותף שהשתנה	23a476c610a21d11bf6ff26e20b3b8216a088d94	100644	3591
+Sounds/alarm.caf	אחר	זהה למקור	b681484d2cc8b0e2edef5a9e5d0c296c62889cb4	100644	37664
+Sounds/anticipate.caf	אחר	זהה למקור	13f989e11a22cb1aa20a114cacb2ba4c92b90e1c	100644	41672
+Sounds/bell.caf	אחר	זהה למקור	be1d93cf58b9c4072cbfb2ec2efd838a18581404	100644	23284
+Sounds/birdsong.caf	אחר	זהה למקור	dd201a2da78b69bc81783bc6d5eecd5334694f38	100644	13941
+Sounds/bloom.caf	אחר	זהה למקור	a16845db3c7d4462cdc7b05f74b9cfdd225e84c0	100644	29435
+Sounds/calypso.caf	אחר	זהה למקור	487c7a31918d5cb1633502339dc47c80302bb6d5	100644	18988
+Sounds/chime.caf	אחר	זהה למקור	1ccba82fb0592a2fb7e6173d53070df731adbab7	100644	77533
+Sounds/choo.caf	אחר	זהה למקור	3e75708eecbfd9d1bf78ba43e2f1a33aa9b73fe1	100644	40239
+Sounds/descent.caf	אחר	זהה למקור	4a7e78a381199394367c664a7cac1235b997dd15	100644	18948
+Sounds/electronic.caf	אחר	זהה למקור	1b87c230ffc82fb1bf8093790cbad3b07a1ffff2	100644	22738
+Sounds/fanfare.caf	אחר	זהה למקור	497de63d2c0933a2ca9b904ff519b319794dbb09	100644	28278
+Sounds/glass.caf	אחר	זהה למקור	7359fab933a8f28f94586ddb006e412afca305ec	100644	28032
+Sounds/gotosleep.caf	אחר	זהה למקור	55dd60b4996aa8324ed2cc4360d529f442cbb838	100644	27265
+Sounds/healthnotification.caf	אחר	זהה למקור	226e3d54316ec9b674dc9e1a737e4b0e21a204b3	100644	31320
+Sounds/horn.caf	אחר	זהה למקור	bb7fd998e15dd17123f2f197f270630fdbde9de5	100644	27685
+Sounds/ladder.caf	אחר	זהה למקור	8d20b18c7cd3e4092b52f88cc6e4709183d6f004	100644	25906
+Sounds/mailsent.caf	אחר	זהה למקור	dedba37607fc5b9f5f091b6e2b20793dd02bf2bd	100644	31175
+Sounds/minuet.caf	אחר	זהה למקור	0f658c18f8df4251c9e077864959ebdf57f4c103	100644	59832
+Sounds/multiwayinvitation.caf	אחר	זהה למקור	d94d34d16250628603b7068ecfd725f501f6ab08	100644	32912
+Sounds/newmail.caf	אחר	זהה למקור	6d18e5f39400c791db72d2700bab92b56ac49443	100644	30573
+Sounds/newsflash.caf	אחר	זהה למקור	3e27b4ac68539f1c5fe2fb86b1a8701f30139b4e	100644	54783
+Sounds/noir.caf	אחר	זהה למקור	7f1d156fbaf94de0ee40ea9bd6e3d4d49225bd1b	100644	32582
+Sounds/paymentsuccess.caf	אחר	זהה למקור	fb1eb25689d5983d06f1417f52a06810010aede1	100644	13718
+Sounds/shake.caf	אחר	זהה למקור	bc15a30042dfd9c7dc1de6ad2e9227f0901de0cd	100644	12524
+Sounds/sherwoodforest.caf	אחר	זהה למקור	23c857b4ecffce5a870aac1a15e294d6a01eab50	100644	41562
+Sounds/silence.caf	אחר	זהה למקור	0143c326a58e28485e11e45ffaf41768e6ca82e5	100644	6615
+Sounds/spell.caf	אחר	זהה למקור	a71903f0a9337c85d680cacc722a6bab68f02308	100644	51046
+Sounds/suspense.caf	אחר	זהה למקור	cd94ac45f330549e509c44dbb95099e6a101adcb	100644	36704
+Sounds/telegraph.caf	אחר	זהה למקור	b982998ff9fdf1bc8edc28c0b5163f1e6ff2212f	100644	22211
+Sounds/tiptoes.caf	אחר	זהה למקור	2d90b0fe2a53af82b5acfcba8f6c7bc54660e560	100644	27424
+Sounds/typewriters.caf	אחר	זהה למקור	1569848c28543e2007214d337752446dc4b5fafb	100644	25901
+Sounds/update.caf	אחר	זהה למקור	2fa80a1609a4133bb247f7e51baf1dff5ccc8e4c	100644	40618
+View/AddSoundCell.swift	רכיבי ממשק	זהה למקור	9462c5bea5f47423d7d57581cf0232691b435058	100644	1300
+View/ArchiveSettingCell.swift	רכיבי ממשק	זהה למקור	ae580ab0916821a37208b28ecd7278923ba66ec4	100644	1189
+View/ArchiveSettingCellViewModel.swift	מצב ובקרים	זהה למקור	b1149299d662f5609dd2e2be9bc769bd85fe806a	100644	343
+View/BKButton.swift	רכיבי ממשק	זהה למקור	c48cdaed16a0c997ab080ca41cb397ba528409c1	100644	941
+View/BKDropDownCell.swift	רכיבי ממשק	זהה למקור	c2410c750ecefe9bde69d8b95dab62977a6c6866	100644	1346
+View/BKDropDownCell.xib	רכיבי ממשק	זהה למקור	166a264d2b2f8b1203d9551d6117d51dde328ccc	100644	4757
+View/BKLabel.swift	מסכים ותצוגה	זהה למקור	70a8d5745d391a70803caa05be436cf352291ef1	100644	501
+View/BaseTableViewCell.swift	רכיבי ממשק	זהה למקור	228d3712cc48368a6b6926a02071f2b0ac9e5501	100644	310
+View/BorderTextField.swift	מסכים ותצוגה	זהה למקור	5509b6f596f626d2e6713835b7f87d11902ca889	100644	3206
+View/DonateCell.swift	רכיבי ממשק	זהה למקור	ebfb91effa7c703b71d9e0235a679c0cc5ccf720	100644	1604
+View/DropBoxView.swift	מסכים ותצוגה	זהה למקור	de3ffaf36623c0860a886a05b97fff8e2444c7c6	100644	3682
+View/GesturePassTextView.swift	מסכים ותצוגה	זהה למקור	23d3865a6e0a087336ebeb775a2bbfe93d38816d	100644	1246
+View/GlassView.swift	מסכים ותצוגה	זהה למקור	8447798ac7f3e20713c2dfc8d16fb08f5b7d69ff	100644	3075
+View/GradientButton.swift	רכיבי ממשק	זהה למקור	1ab5862f9d02fee3638c8a06f79d6bb4e70aece8	100644	1620
+View/HUD.swift	מסכים ותצוגה	זהה למקור	16aec4cfb9a1a5ab09bcf7a61992dff728e17312	100644	1496
+View/Home/HomeDocumentsCard.swift	רכיבי ממשק	זהה למקור	c3b77d3d87a8ddb13bfad4c366c53d45b87bcc16	100644	2363
+View/Home/HomeExampleCard.swift	רכיבי ממשק	זהה למקור	ea0fe0e2d6478e2a20a80ab63d2caed76c2bba74	100644	3922
+View/Home/HomeExampleSegmentedControl.swift	רכיבי ממשק	זהה למקור	0a55f1267223de781d0a2ea08bf6ac50ce4d7f1c	100644	2912
+View/Home/HomeFlatButton.swift	רכיבי ממשק	זהה למקור	2a3797ab31768b8a2c9e4386f11e14487f770ac0	100644	2882
+View/Home/HomeGlassButton.swift	רכיבי ממשק	זהה למקור	6e6b204c06383d7de8cc5d076541cb30e212c7da	100644	4084
+View/Home/HomePermissionCard.swift	רכיבי ממשק	זהה למקור	eb005b50bdf64dc2898f9d371b69006ad2902622	100644	4375
+View/Home/HomeSettingRow.swift	רכיבי ממשק	זהה למקור	00bf948231e3d0f3f6bead8cfb619ad9e24f10e3	100644	3087
+View/Home/HomeSettingsCard.swift	רכיבי ממשק	זהה למקור	4953537d895509b331a0e06205447e295b0a2a39	100644	1654
+View/Home/HomeSplitButton.swift	רכיבי ממשק	זהה למקור	3420011bb58665532a363ce3d2c085ed6be21f62	100644	3820
+View/InsetView.swift	מסכים ותצוגה	זהה למקור	a73c14d911f3fa0009735bf5a8709beb8f34f36e	100644	533
+View/LabelCell.swift	רכיבי ממשק	זהה למקור	4c3f0af00572ad77f99773a5fc1b183b2c72b359	100644	722
+View/MessageList/CustomTapTextView.swift	מסכים ותצוגה	זהה למקור	c87f164745dba698e2ac98aed7df2d74a075e396	100644	2824
+View/MessageList/MessageGroupHeaderView.swift	מסכים ותצוגה	זהה למקור	2220108c0af96d11d446451f1748c08ba72852ba	100644	1702
+View/MessageList/MessageGroupMoreView.swift	מסכים ותצוגה	זהה למקור	1395c24785aa32ab42da38f53a96c3989d8d4fcb	100644	1637
+View/MessageList/MessageItemView.swift	מסכים ותצוגה	זהה למקור	a2390202d58dbb2d15dbfd46cf7700777a24defc	100644	10176
+View/MessageList/MessageListSkeletonView.swift	מסכים ותצוגה	זהה למקור	be7eb71337143ad257b5a275c0adb54e77b48953	100644	7281
+View/MessageList/MessageTableViewCell.swift	רכיבי ממשק	נתיב משותף שהשתנה	aaec06cec94f8a709a7807f196d4e0bedec702a5	100644	8349
+View/MessageList/ShowLessAndClearView.swift	מסכים ותצוגה	זהה למקור	566444147ddadef08d10c7909c01aa2876c0cbac	100644	5746
+View/MessageSettingFooter.swift	מסכים ותצוגה	זהה למקור	e1888ae87a317bcbe6a17b9383619e8e96833de9	100644	2164
+View/MutableTextCell.swift	רכיבי ממשק	זהה למקור	d594d63f6c16d8be30eaff1ca6e42d57e9e9e512	100644	1016
+View/MutableTextCellViewModel.swift	מצב ובקרים	זהה למקור	790c093ba5b2bd2344f037c3fcc972703a77a0eb	100644	393
+View/ServerListTableViewCell.swift	רכיבי ממשק	נתיב משותף שהשתנה	e992a07080d80ae1cfe394e695f6986af5420cfd	100644	4184
+View/ServerListTableViewCellViewModel.swift	מצב ובקרים	זהה למקור	687308cceecf9ff17ce6c886f8f2e5d8c1f0c24a	100644	991
+View/SettingSectionHeader.swift	מסכים ותצוגה	זהה למקור	a4a615c227fc1caf7b3dc5690626b3fb55d06c20	100644	1535
+View/SoundCell.swift	רכיבי ממשק	זהה למקור	2aee0c4c89a65cf7593bbbbcb4cd7da7b1512bdf	100644	2438
+View/SoundCellViewModel.swift	מצב ובקרים	זהה למקור	91febd59def78e5b27699b18b99d73322b2a729f	100644	636
+View/SpacerCell.swift	רכיבי ממשק	זהה למקור	c7edafe9a4ba69bf27e1cb094c4617316060bc0d	100644	740
+View/TextCell.swift	רכיבי ממשק	זהה למקור	1057e5a3742765ce26a36672c5ab82e93ba8bf71	100644	626
+View/UINavigationItem+Extension.swift	מסכים ותצוגה	זהה למקור	13d02f64e7305ff033fc7edcebbcf84c7ebd7274	100644	2715
+Widget/Assets.xcassets/AccentColor.colorset/Contents.json	משאבים ותרגום	זהה למקור	eb8789700816459c1e1480e0b34781d9fb78a1ca	100644	123
+Widget/Assets.xcassets/AppIcon.appiconset/Contents.json	משאבים ותרגום	זהה למקור	49c81cd8c4c5edf1660fda4123dfb04ce9cc5426	100644	181
+Widget/Assets.xcassets/Contents.json	משאבים ותרגום	זהה למקור	73c00596a7fca3f3d4bdd64053b69d86745f9e10	100644	63
+Widget/Assets.xcassets/WidgetBackground.colorset/Contents.json	משאבים ותרגום	זהה למקור	eb8789700816459c1e1480e0b34781d9fb78a1ca	100644	123
+Widget/Info.plist	בנייה וכלים	זהה למקור	0f118fb75e45dec47229aabe33fb05eb7eb4f31a	100644	318
+Widget/SimpleEntry.swift	רכיבי ממשק	זהה למקור	327a183e39a9e61f89ec4c1d64e67e9b49d8a077	100644	1385
+Widget/Widget.entitlements	בנייה וכלים	זהה למקור	59eb47c0899f2a05327f25825b9bb023b9698087	100644	287
+Widget/Widget.swift	רכיבי ממשק	זהה למקור	cb0e905ab0872dc192efe503f315994665d1ddf3	100644	9108
+Widget/WidgetBundle.swift	רכיבי ממשק	זהה למקור	12a1120fbdc1178c1f9d8f8510cf77cf269670ef	100644	275
+Widget/WidgetConfigurationIntent.swift	ניווט ופעולות	זהה למקור	0c9cddf5c423d955577eb6644fb4faf5d66bedf7	100644	1667
+check_unused_translations.py	מימוש נוסף	זהה למקור	a3d3d1f589668800115806e3846c2269d0551a39	100644	9233
+docs/.nojekyll	תיעוד וראיות	זהה למקור	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	100644	0
+docs/CNAME	תיעוד וראיות	זהה למקור	38ee978e16ae6932905fb45a5f3de903210af0c8	100644	12
+docs/README.md	תיעוד וראיות	זהה למקור	5a1064ddb108ba8bf534a6af6dac031920443584	100644	1595
+docs/_coverpage.md	תיעוד וראיות	זהה למקור	cf760c7f2e47544315a90f66b7a5c1494d9ea925	100755	223
+docs/_media/Icon.png	תיעוד וראיות	זהה למקור	eba752a83d60091f600d90812fb4801b88620149	100644	7260
+docs/_media/critical-alert.jpg	תיעוד וראיות	זהה למקור	986fb896b2dea7a6904513c2e41ddba830ce4a6c	100644	52040
+docs/_media/example.jpg	תיעוד וראיות	זהה למקור	381614f1ee3a79390649e807099886dd47cea01f	100644	55692
+docs/_media/group-history.jpg	תיעוד וראיות	זהה למקור	900c9ee3e5d1cc9c888ece71f3979e125beb7bd0	100644	48009
+docs/_media/group-notification-center.jpg	תיעוד וראיות	זהה למקור	d73a59f0506c69a498bce66184defcec077680d0	100644	111281
+docs/_media/icon-example.jpg	תיעוד וראיות	זהה למקור	26f10a6ffb1b7dd1ee40986b803c74241be125e9	100644	50255
+docs/_navbar.md	תיעוד וראיות	זהה למקור	f08d03684a0ca8725f7b9e39be457bb77c774029	100644	69
+docs/_sidebar.md	תיעוד וראיות	זהה למקור	9eaecd063ef3c8bb37676c606ab96f91c2edacac	100644	292
+docs/batch.md	תיעוד וראיות	זהה למקור	fc7d7d5d0604e77f4e3b8c6367a5219d63901f0d	100644	1374
+docs/build.md	תיעוד וראיות	זהה למקור	5dd0ed03a7ffad7a20a0682e3cb3e03323dbc06f	100644	828
+docs/cert.md	תיעוד וראיות	זהה למקור	d493a44d8f90a6ffbed26152b88b42a66d08d22d	100644	332
+docs/deploy.md	תיעוד וראיות	זהה למקור	7d7b5a3967e421475cdac36e4117a4efa5131209	100644	3662
+docs/en-us/README.md	תיעוד וראיות	זהה למקור	70ddc434067e87eb200a4fe953dffa9b6eb3ff9a	100644	1776
+docs/en-us/_coverpage.md	תיעוד וראיות	זהה למקור	08d563c3336616f6e0f64b362f53d9f1a951afe0	100755	229
+docs/en-us/_navbar.md	תיעוד וראיות	זהה למקור	3abb029b5cd71d46e347955db03d485caca4792c	100644	69
+docs/en-us/_sidebar.md	תיעוד וראיות	זהה למקור	3983ba2446eac40c1a630e98eed5c22ebbebb080	100644	312
+docs/en-us/batch.md	תיעוד וראיות	זהה למקור	79483d078b30826e0063e9166b6430f5432ed977	100644	1683
+docs/en-us/build.md	תיעוד וראיות	זהה למקור	65b9c9a6cc60ff0888aac6093d2d7c59c4681185	100644	884
+docs/en-us/cert.md	תיעוד וראיות	זהה למקור	3661d97b106a0d8169480fce82bbaa68a7ea5677	100644	360
+docs/en-us/deploy.md	תיעוד וראיות	זהה למקור	2374e379a543ca864fdabdbca6f56cc75a670b24	100644	3134
+docs/en-us/encryption.md	תיעוד וראיות	זהה למקור	b3cd06e5458cc08fd71fe382ae62921ad2ecd302	100644	1438
+docs/en-us/faq.md	תיעוד וראיות	זהה למקור	25944a6058921f5404f7a2806c616ff8b65ab99e	100644	3422
+docs/en-us/params.md	תיעוד וראיות	נתיב משותף שהשתנה	3a81dbbb15a06544a129fc653ad9882180e4d96d	100644	7973
+docs/en-us/privacy.md	תיעוד וראיות	זהה למקור	e36842dc1212c7d0ac07f194c3cdd33d61027488	100644	2410
+docs/en-us/tutorial.md	תיעוד וראיות	נתיב משותף שהשתנה	0cc54fefc28fb865fb3b3a2e682f9e7a72c94cc9	100644	3338
+docs/encryption.md	תיעוד וראיות	זהה למקור	786aa58396caffa85611f8bb81e5f26b61204f2f	100644	1566
+docs/faq.md	תיעוד וראיות	זהה למקור	7bcbeb22d8f7943534b9ae65b2125b81f64a6553	100644	4182
+docs/index.html	תיעוד וראיות	זהה למקור	2daa7add8f523298267fe9fbe69d08c2d2747b1d	100644	1347
+docs/params.md	תיעוד וראיות	נתיב משותף שהשתנה	35f95892eaaa4ca42fc04fb1f9d49406a77a0eaf	100644	7201
+docs/privacy.md	תיעוד וראיות	זהה למקור	d65662a0141d4333c1135602c8be41c50bbb8d9f	100644	1948
+docs/tutorial.md	תיעוד וראיות	נתיב משותף שהשתנה	4845873a1240dbc96ea0fa23927880a5899ebd77	100644	3354
+fastlane/Appfile	בנייה וכלים	זהה למקור	4334ee022cba512949a183b8df94dd9077eef36b	100644	326
+fastlane/Fastfile	בנייה וכלים	זהה למקור	99eed6688cb1360a50ff3679b5bc12cdd600b5f2	100644	1800
+fastlane/Matchfile	בנייה וכלים	נתיב משותף שהשתנה	841583fda6e9bd080b086545ee242efea6721b6b	100644	562
