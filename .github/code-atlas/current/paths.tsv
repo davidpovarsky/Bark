@@ -2,20 +2,23 @@ path	size	category
 .github/FUNDING.yml	62	בנייה וכלים
 .github/workflows/deploy-docs.yaml	600	בנייה וכלים
 .github/workflows/evidence-hygiene-guard.yml	3799	בנייה וכלים
-.github/workflows/testflight.yaml	1663	בנייה וכלים
+.github/workflows/testflight.yaml	1659	בנייה וכלים
 .github/workflows/tests.yaml	857	בנייה וכלים
-.gitignore	667	משאבים ונכסים
-AGENTS.md	9493	תיעוד
-Bark.xcodeproj/project.pbxproj	147381	בנייה וכלים
+.gitignore	672	משאבים ונכסים
+AGENTS.md	9751	תיעוד
+Bark.xcodeproj/project.pbxproj	185990	בנייה וכלים
 Bark.xcodeproj/project.xcworkspace/contents.xcworkspacedata	149	משאבים ונכסים
+Bark.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved	666	משאבים ונכסים
 Bark.xcodeproj/xcshareddata/xcschemes/Bark.xcscheme	3234	בנייה וכלים
+Bark.xcodeproj/xcshareddata/xcschemes/BarkWatch.xcscheme	3157	בנייה וכלים
+Bark.xcodeproj/xcshareddata/xcschemes/BarkWatchNotificationService.xcscheme	3886	בנייה וכלים
 Bark.xcodeproj/xcshareddata/xcschemes/NotificationContentExtension.xcscheme	3993	בנייה וכלים
 Bark.xcodeproj/xcshareddata/xcschemes/NotificationServiceExtension.xcscheme	3993	בנייה וכלים
 Bark.xcworkspace/contents.xcworkspacedata	222	משאבים ונכסים
 Bark.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist	238	בנייה וכלים
 Bark.xcworkspace/xcshareddata/swiftpm/Package.resolved	666	משאבים ונכסים
 Bark/AppDelegate+Realm.swift	6899	מימוש
-Bark/AppDelegate.swift	8769	מימוש
+Bark/AppDelegate.swift	8979	מימוש
 Bark/Assets.xcassets/AppIcon.appiconset/Contents.json	208	משאבים ונכסים
 Bark/Assets.xcassets/AppIcon.appiconset/bark.png	17404	משאבים ונכסים
 Bark/Assets.xcassets/Colors/Contents.json	63	משאבים ונכסים
@@ -149,60 +152,96 @@ Bark/Assets.xcassets/warning.imageset/warning@3x.png	21263	משאבים ונכס
 Bark/Bark.entitlements	567	בנייה וכלים
 Bark/Base.lproj/LaunchScreen.storyboard	1997	מסכים וממשק
 Bark/Info.plist	2673	בנייה וכלים
-Bark/Intents/OptionsProvider.swift	2355	שירותים וליבה
+Bark/Intents/OptionsProvider.swift	2396	שירותים וליבה
 Bark/Intents/PushResponse.swift	206	מימוש
 Bark/Intents/PushToCurrentIntent.swift	2555	מימוש
 Bark/Intents/PushToOtherIntent.swift	2520	מימוש
-Bark/Localizable.xcstrings	108314	משאבים ונכסים
-Bark/SceneDelegate.swift	3143	מימוש
+Bark/Localizable.xcstrings	138517	משאבים ונכסים
+Bark/SceneDelegate.swift	3198	מימוש
 BarkTests/BarkTests.swift	899	בדיקות
 BarkTests/Info.plist	727	בדיקות
 BarkTests/MessageDeleteTimeRangeTest.swift	3056	בדיקות
+BarkWatch/App/AppDelegate.swift	1262	מימוש
+BarkWatch/App/BarkWatchApp.swift	433	מימוש
+BarkWatch/App/PhoneSyncManager.swift	2170	שירותים וליבה
+BarkWatch/Assets.xcassets/AppIcon.appiconset/Contents.json	212	משאבים ונכסים
+BarkWatch/Assets.xcassets/AppIcon.appiconset/bark.png	17404	משאבים ונכסים
+BarkWatch/Assets.xcassets/Contents.json	63	משאבים ונכסים
+BarkWatch/BarkWatch.entitlements	567	בנייה וכלים
+BarkWatch/Common/Localized.swift	268	מימוש
+BarkWatch/Common/MarkdownSupport.swift	2592	מימוש
+BarkWatch/Common/MessageItem.swift	597	מימוש
+BarkWatch/Common/MessageStore.swift	6933	שירותים וליבה
+BarkWatch/Common/WatchGroup.swift	245	מימוש
+BarkWatch/Common/WatchImageCache.swift	7078	מימוש
+BarkWatch/Common/WatchMessage.swift	937	מימוש
+BarkWatch/Info.plist	412	בנייה וכלים
+BarkWatch/Model/AppModel.swift	1671	מודלים וחוזים
+BarkWatch/Model/MessageList.swift	1857	מודלים וחוזים
+BarkWatch/Model/ServerStore.swift	5458	מודלים וחוזים
+BarkWatch/NotificationService/Info.plist	577	בנייה וכלים
+BarkWatch/NotificationService/NotificationPipeline.swift	9076	שירותים וליבה
+BarkWatch/NotificationService/NotificationService.entitlements	287	בנייה וכלים
+BarkWatch/NotificationService/NotificationService.swift	1795	שירותים וליבה
+BarkWatch/Tests/BarkWatchTests.swift	169	בדיקות
+BarkWatch/View/CopyToIPhoneButton.swift	1017	מסכים וממשק
+BarkWatch/View/EncryptionView.swift	5105	מסכים וממשק
+BarkWatch/View/HistoryView.swift	8118	מסכים וממשק
+BarkWatch/View/NotificationView.swift	1901	מסכים וממשק
+BarkWatch/View/PermissionView.swift	2229	מסכים וממשק
+BarkWatch/View/RootTabView.swift	2022	מסכים וממשק
+BarkWatch/View/ServerListView.swift	5507	מסכים וממשק
+BarkWatch/View/ServerView.swift	3585	מסכים וממשק
+BarkWatch/View/WatchCachedImage.swift	943	מסכים וממשק
 CLAUDE.md	2895	תיעוד
-CODE_ATLAS.md	11301	תיעוד
+CODE_ATLAS.md	13592	תיעוד
 Common/ArchiveSettingManager.swift	567	שירותים וליבה
 Common/ArchiveSettingRelay.swift	592	מימוש
 Common/BKColor.swift	2070	מימוש
-Common/BarkSettings.swift	2017	מימוש
+Common/BarkSettings.swift	2122	מימוש
 Common/Client.swift	2751	שירותים וליבה
 Common/CodeHighlighter.swift	1914	מימוש
-Common/CryptoSettingManager.swift	1093	שירותים וליבה
+Common/CryptoSettingManager.swift	1113	שירותים וליבה
 Common/CryptoSettingRelay.swift	594	מימוש
-Common/Date+Extension.swift	3306	מימוש
+Common/Date+Extension.swift	2485	מימוש
+Common/Date+Shared.swift	873	מימוש
 Common/Defines.swift	875	מימוש
 Common/Error+Extension.swift	686	מימוש
 Common/GroupMuteSettingManager.swift	1002	שירותים וליבה
+Common/GroupPinSettingManager.swift	1395	שירותים וליבה
 Common/MJRefresh+Rx.swift	2376	מימוש
-Common/MarkdownParser.swift	12664	מימוש
+Common/MarkdownParser.swift	12881	מימוש
 Common/MessageDeletionCoordinator.swift	1213	מימוש
 Common/MessageImageCleaner.swift	3175	מימוש
-Common/Moya/BarkApi.swift	1192	שירותים וליבה
-Common/Moya/BarkTargetType.swift	3460	מימוש
-Common/Moya/Observable+Extension.swift	4440	מימוש
+Common/Moya/BarkApi.swift	1378	שירותים וליבה
+Common/Moya/BarkTargetType.swift	3716	מימוש
+Common/Moya/Observable+Extension.swift	4431	מימוש
 Common/Operators.swift	3306	מימוש
 Common/QRCodeGenerator.swift	1149	מימוש
 Common/RealmConfiguration.swift	1306	מימוש
 Common/Reusable.swift	1275	מימוש
-Common/ServerManager.swift	6159	שירותים וליבה
-Common/SharedDefines.swift	190	מימוש
+Common/ServerManager.swift	7001	שירותים וליבה
+Common/SharedDefines.swift	327	מימוש
 Common/String+Extension.swift	1871	מימוש
 Common/UIColor+Extension.swift	914	מימוש
 Common/UIFont+Extension.swift	830	מימוש
 Common/ViewModelType.swift	317	מסכים וממשק
+Common/WatchSyncManager.swift	2627	שירותים וליבה
+Common/WatchSyncProtocol.swift	157	מימוש
 Common/WidgetHistoryModels.swift	2135	מודלים וחוזים
-Common/WidgetHistorySnapshotStore.swift	3252	שירותים וליבה
-Common/WidgetHistorySnapshotSupport.swift	1805	מימוש
+Common/WidgetHistorySnapshotStore.swift	3318	שירותים וליבה
+Common/WidgetHistorySnapshotSupport.swift	1904	מימוש
 Controller/BarkNavigationController.swift	2549	מימוש
 Controller/BarkSFSafariViewController.swift	513	מסכים וממשק
 Controller/BarkSplitViewController.swift	2048	מסכים וממשק
 Controller/BarkTabBarController.swift	1278	מימוש
 Controller/BaseViewController.swift	1273	מסכים וממשק
-Controller/CryptoSettingController.swift	7962	מימוש
+Controller/CryptoSettingController.swift	8034	מימוש
 Controller/CryptoSettingViewModel.swift	9041	מסכים וממשק
 Controller/HomeViewController.swift	11850	מסכים וממשק
 Controller/HomeViewModel.swift	6528	מסכים וממשק
-Controller/MessageListViewController.swift	22103	מסכים וממשק
-Controller/MessageListViewModel.swift	17279	מסכים וממשק
+Controller/MessageListViewController.swift	25397	מסכים וממשק
+Controller/MessageListViewModel.swift	17789	מסכים וממשק
 Controller/MessageSettingsViewController.swift	15207	מסכים וממשק
 Controller/MessageSettingsViewModel.swift	8331	מסכים וממשק
 Controller/NewServerViewController.swift	5404	מסכים וממשק
@@ -213,27 +252,27 @@ Controller/SectionViewController-iPad.swift	3253	מסכים וממשק
 Controller/SectionViewModel-iPad.swift	1278	מסכים וממשק
 Controller/ServerListViewController.swift	8980	מסכים וממשק
 Controller/ServerListViewModel.swift	7133	מסכים וממשק
-Controller/SoundsViewController.swift	10910	מסכים וממשק
-Controller/SoundsViewModel.swift	7680	מסכים וממשק
-EVIDENCE_ARCHIVE.md	1229	תיעוד
+Controller/SoundsViewController.swift	9889	מסכים וממשק
+Controller/SoundsViewModel.swift	7771	מסכים וממשק
+EVIDENCE_ARCHIVE.md	1490	תיעוד
 Gemfile	62	משאבים ונכסים
 LICENSE	1061	משאבים ונכסים
-Model/Algorithm.swift	4371	מודלים וחוזים
+Model/Algorithm.swift	4375	מודלים וחוזים
 Model/Message.swift	3039	מודלים וחוזים
-Model/MessageDeleteTimeRange.swift	2242	מודלים וחוזים
+Model/MessageDeleteTimeRange.swift	2252	מודלים וחוזים
 Model/MessageItemModel.swift	3625	מודלים וחוזים
-Model/MessageSection.swift	2287	מודלים וחוזים
+Model/MessageSection.swift	2488	מודלים וחוזים
 Model/Object+Dictionary.swift	1103	מודלים וחוזים
 NotificationContentExtension/Base.lproj/MainInterface.storyboard	2149	משאבים ונכסים
 NotificationContentExtension/Info.plist	1315	בנייה וכלים
 NotificationContentExtension/NotificationContentExtension.entitlements	287	בנייה וכלים
-NotificationContentExtension/NotificationViewController.swift	5611	מסכים וממשק
+NotificationContentExtension/NotificationViewController.swift	5746	מסכים וממשק
 NotificationContentExtension/UNNotificationContent+Extension.swift	507	מימוש
-NotificationServiceExtension/Info.plist	1208	בנייה וכלים
-NotificationServiceExtension/NotificationService.swift	2909	שירותים וליבה
+NotificationServiceExtension/Info.plist	1306	בנייה וכלים
+NotificationServiceExtension/NotificationService.swift	2936	שירותים וליבה
 NotificationServiceExtension/NotificationServiceExtension.entitlements	287	בנייה וכלים
 NotificationServiceExtension/Processor/ArchiveProcessor.swift	4472	שירותים וליבה
-NotificationServiceExtension/Processor/AutoCopyProcessor.swift	817	שירותים וליבה
+NotificationServiceExtension/Processor/AutoCopyProcessor.swift	812	שירותים וליבה
 NotificationServiceExtension/Processor/BadgeProcessor.swift	603	שירותים וליבה
 NotificationServiceExtension/Processor/CallProcessor.swift	6578	שירותים וליבה
 NotificationServiceExtension/Processor/CiphertextProcessor.swift	4401	שירותים וליבה
@@ -243,11 +282,13 @@ NotificationServiceExtension/Processor/ImageProcessor.swift	1347	שירותים 
 NotificationServiceExtension/Processor/LevelProcessor.swift	2644	שירותים וליבה
 NotificationServiceExtension/Processor/MarkdownProcessor.swift	1255	שירותים וליבה
 NotificationServiceExtension/Processor/MuteProcessor.swift	754	שירותים וליבה
-NotificationServiceExtension/Processor/NotificationContentProcessor.swift	1818	שירותים וליבה
-Podfile	1420	משאבים ונכסים
-Podfile.lock	5185	משאבים ונכסים
-README.md	3962	תיעוד
-README.zh.md	3591	תיעוד
+NotificationServiceExtension/Processor/NotificationContentProcessor.swift	1899	שירותים וליבה
+NotificationServiceExtension/Processor/SoundUrlProcessor.swift	8368	שירותים וליבה
+Podfile	1956	משאבים ונכסים
+Podfile.lock	5034	משאבים ונכסים
+README.ja.md	4317	תיעוד
+README.md	3994	תיעוד
+README.zh.md	3622	תיעוד
 Sounds/alarm.caf	37664	משאבים ונכסים
 Sounds/anticipate.caf	41672	משאבים ונכסים
 Sounds/bell.caf	23284	משאבים ונכסים
@@ -280,6 +321,7 @@ Sounds/telegraph.caf	22211	משאבים ונכסים
 Sounds/tiptoes.caf	27424	משאבים ונכסים
 Sounds/typewriters.caf	25901	משאבים ונכסים
 Sounds/update.caf	40618	משאבים ונכסים
+UPSTREAM_FORK.md	1522	תיעוד
 View/AddSoundCell.swift	1300	מסכים וממשק
 View/ArchiveSettingCell.swift	1189	מסכים וממשק
 View/ArchiveSettingCellViewModel.swift	343	מסכים וממשק
@@ -309,14 +351,14 @@ View/LabelCell.swift	722	מסכים וממשק
 View/MessageList/CustomTapTextView.swift	2824	מסכים וממשק
 View/MessageList/MessageGroupHeaderView.swift	1702	מסכים וממשק
 View/MessageList/MessageGroupMoreView.swift	1637	מסכים וממשק
-View/MessageList/MessageItemView.swift	10176	מסכים וממשק
+View/MessageList/MessageItemView.swift	10361	מסכים וממשק
 View/MessageList/MessageListSkeletonView.swift	7281	מסכים וממשק
-View/MessageList/MessageTableViewCell.swift	8349	מסכים וממשק
+View/MessageList/MessageTableViewCell.swift	11739	מסכים וממשק
 View/MessageList/ShowLessAndClearView.swift	5746	מסכים וממשק
 View/MessageSettingFooter.swift	2164	מסכים וממשק
 View/MutableTextCell.swift	1016	מסכים וממשק
 View/MutableTextCellViewModel.swift	393	מסכים וממשק
-View/ServerListTableViewCell.swift	4184	מסכים וממשק
+View/ServerListTableViewCell.swift	4232	מסכים וממשק
 View/ServerListTableViewCellViewModel.swift	991	מסכים וממשק
 View/SettingSectionHeader.swift	1535	מסכים וממשק
 View/SoundCell.swift	2438	מסכים וממשק
@@ -339,6 +381,7 @@ docs/.nojekyll	0	משאבים ונכסים
 docs/CNAME	12	משאבים ונכסים
 docs/README.md	1595	תיעוד
 docs/_coverpage.md	223	תיעוד
+docs/_media/BarkWatch-LastMessageView.png	74603	מסכים וממשק
 docs/_media/Icon.png	7260	משאבים ונכסים
 docs/_media/critical-alert.jpg	52040	משאבים ונכסים
 docs/_media/example.jpg	55692	משאבים ונכסים
@@ -361,15 +404,15 @@ docs/en-us/cert.md	360	תיעוד
 docs/en-us/deploy.md	3134	תיעוד
 docs/en-us/encryption.md	1438	תיעוד
 docs/en-us/faq.md	3422	תיעוד
-docs/en-us/params.md	7973	תיעוד
+docs/en-us/params.md	9485	תיעוד
 docs/en-us/privacy.md	2410	תיעוד
-docs/en-us/tutorial.md	3338	תיעוד
+docs/en-us/tutorial.md	3834	תיעוד
 docs/encryption.md	1566	תיעוד
 docs/faq.md	4182	תיעוד
 docs/index.html	1347	משאבים ונכסים
-docs/params.md	7201	תיעוד
+docs/params.md	8593	תיעוד
 docs/privacy.md	1948	תיעוד
-docs/tutorial.md	3354	תיעוד
+docs/tutorial.md	3796	תיעוד
 fastlane/Appfile	326	משאבים ונכסים
 fastlane/Fastfile	1800	בנייה וכלים
-fastlane/Matchfile	562	משאבים ונכסים
+fastlane/Matchfile	638	משאבים ונכסים

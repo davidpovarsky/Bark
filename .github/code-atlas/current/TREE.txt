@@ -1,13 +1,14 @@
-# Bark · master · 8ba1479076 · 374 tracked paths (synced 2026-12-21)
+# Bark · upstream-sync/Bark-20261222 · e8c37d63cd · 417 tracked paths (synced 2026-12-21)
 
 .github/  (5)
   .github/workflows/  (4)
 .gitignore
 AGENTS.md
-Bark.xcodeproj/  (5)
-  Bark.xcodeproj/project.xcworkspace/  (1)
-  Bark.xcodeproj/xcshareddata/  (3)
-    Bark.xcodeproj/xcshareddata/xcschemes/  (3)
+Bark.xcodeproj/  (8)
+  Bark.xcodeproj/project.xcworkspace/  (2)
+    Bark.xcodeproj/project.xcworkspace/xcshareddata/  (1)
+  Bark.xcodeproj/xcshareddata/  (5)
+    Bark.xcodeproj/xcshareddata/xcschemes/  (5)
 Bark.xcworkspace/  (3)
   Bark.xcworkspace/xcshareddata/  (2)
     Bark.xcworkspace/xcshareddata/swiftpm/  (1)
@@ -46,9 +47,18 @@ Bark/  (141)
   Bark/Base.lproj/  (1)
   Bark/Intents/  (4)
 BarkTests/  (3)
+BarkWatch/  (32)
+  BarkWatch/App/  (3)
+  BarkWatch/Assets.xcassets/  (3)
+    BarkWatch/Assets.xcassets/AppIcon.appiconset/  (2)
+  BarkWatch/Common/  (7)
+  BarkWatch/Model/  (3)
+  BarkWatch/NotificationService/  (4)
+  BarkWatch/Tests/  (1)
+  BarkWatch/View/  (9)
 CLAUDE.md
 CODE_ATLAS.md
-Common/  (32)
+Common/  (36)
   Common/Moya/  (3)
 Controller/  (23)
 EVIDENCE_ARCHIVE.md
@@ -57,13 +67,15 @@ LICENSE
 Model/  (6)
 NotificationContentExtension/  (5)
   NotificationContentExtension/Base.lproj/  (1)
-NotificationServiceExtension/  (15)
-  NotificationServiceExtension/Processor/  (12)
+NotificationServiceExtension/  (16)
+  NotificationServiceExtension/Processor/  (13)
 Podfile
 Podfile.lock
+README.ja.md
 README.md
 README.zh.md
 Sounds/  (32)
+UPSTREAM_FORK.md
 View/  (44)
   View/Home/  (9)
   View/MessageList/  (7)
@@ -73,7 +85,7 @@ Widget/  (10)
     Widget/Assets.xcassets/AppIcon.appiconset/  (1)
     Widget/Assets.xcassets/WidgetBackground.colorset/  (1)
 check_unused_translations.py
-docs/  (35)
-  docs/_media/  (6)
+docs/  (36)
+  docs/_media/  (7)
   docs/en-us/  (13)
 fastlane/  (3)
