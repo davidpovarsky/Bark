@@ -11,6 +11,7 @@ Pods/
 ._.*
 xcuserdata
 buildServer.json
+*.p8
 
 # --- iTorah repository hygiene (2026-12-15) ---
 # Agent evidence, validation captures and run logs live OUTSIDE code repositories:

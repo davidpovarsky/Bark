@@ -10,6 +10,12 @@
             "value" : "Server added successfully."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server aggiunto con successo."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -37,6 +43,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Add a Server"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aggiungi un server"
           }
         },
         "ja" : {
@@ -68,6 +80,12 @@
             "value" : "Algorithm"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Algoritmo"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -95,6 +113,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "All"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutti"
           }
         },
         "ja" : {
@@ -126,6 +150,12 @@
             "value" : "All time"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Da sempre"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -153,6 +183,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Archive notifications by default if the 'isArchive' parameter is unset."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivia le notifiche di default se il parametro 'isArchive' non è impostato."
           }
         },
         "ja" : {
@@ -184,6 +220,12 @@
             "value" : "Badge Count"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conteggio badge"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -211,6 +253,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "If you get a 'Decryption Failed' prompt, try adding '-w 0' after the base64 command."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se ricevi l'errore 'Decrittografia fallita', prova ad aggiungere '-w 0' dopo il comando base64."
           }
         },
         "ja" : {
@@ -242,6 +290,12 @@
             "value" : "Before a month"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oltre un mese fa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -269,6 +323,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Before an hour"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oltre un'ora fa"
           }
         },
         "ja" : {
@@ -300,6 +360,12 @@
             "value" : "Before today"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prima di oggi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -327,6 +393,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Before yesterday"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prima di ieri"
           }
         },
         "ja" : {
@@ -358,6 +430,12 @@
             "value" : "Bark uses GitHub Actions to build and publish itself to the App Store. You can verify the ‘run_id’ in the URL to ensure Bark was built from its original open-source codebase."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bark usa GitHub Actions per compilarsi e pubblicarsi sull'App Store. Puoi verificare il 'run_id' nell'URL per assicurarti che Bark sia stato compilato dal codice sorgente open-source originale."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -385,6 +463,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cancel"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulla"
           }
         },
         "ja" : {
@@ -416,6 +500,12 @@
             "value" : "URL encoding the ciphertext, there may be special characters."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codifica il testo cifrato in URL encoding, potrebbe contenere caratteri speciali."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -443,6 +533,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Clear"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Svuota"
           }
         },
         "ja" : {
@@ -474,6 +570,12 @@
             "value" : "Clear from:"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancella da:"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -501,6 +603,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Close"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiudi"
           }
         },
         "ja" : {
@@ -532,6 +640,12 @@
             "value" : "Confirm"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conferma"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -559,6 +673,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Are you sure you want to delete this server?"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sei sicuro di voler eliminare questo server?"
           }
         },
         "ja" : {
@@ -590,6 +710,12 @@
             "value" : "The console will print"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La console stamperà"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -617,6 +743,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Continuous support"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supporto continuativo"
           }
         },
         "ja" : {
@@ -648,6 +780,12 @@
             "value" : "Copied!"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiato!"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -675,6 +813,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Copy"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia"
           }
         },
         "ja" : {
@@ -706,6 +850,12 @@
             "value" : "Copy Address and Key"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia indirizzo e chiave"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -733,6 +883,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Copy the Content"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia il contenuto"
           }
         },
         "ja" : {
@@ -764,6 +920,12 @@
             "value" : "Copy Send Script Example"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia lo script di esempio"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -793,6 +955,12 @@
             "value" : "Copy Key"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia chiave"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -813,6 +981,76 @@
         }
       }
     },
+    "copyToIPhone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy to iPhone"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copia su iPhone"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone にコピー"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone'a Kopyala"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "复制到 iPhone"
+          }
+        }
+      }
+    },
+    "copyToIPhoneSent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sent to iPhone. Open Bark on your iPhone to finish copying."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inviato all'iPhone. Apri Bark sul tuo iPhone per completare la copia."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone に送信しました。iPhone の Bark を開いてコピーを完了してください。"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone'a gönderildi. Kopyalamayı tamamlamak için iPhone'unuzdaki Bark'ı açın."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已发送到 iPhone，打开 iPhone 上的 Bark 完成复制"
+          }
+        }
+      }
+    },
     "criticalAlert" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -820,6 +1058,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Critical Alert"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avviso critico"
           }
         },
         "ja" : {
@@ -851,6 +1095,12 @@
             "value" : "Critical Alerts Disabled"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avvisi critici disabilitati"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -878,6 +1128,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Critical alerts will be delivered as normal notifications"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gli avvisi critici verranno consegnati come notifiche normali"
           }
         },
         "ja" : {
@@ -909,6 +1165,12 @@
             "value" : "Body Text"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Testo del messaggio"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -936,6 +1198,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Title"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Titolo"
           }
         },
         "ja" : {
@@ -967,6 +1235,12 @@
             "value" : "Custom Sounds"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suoni personalizzati"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -991,6 +1265,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Default"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Default"
@@ -1025,6 +1305,12 @@
             "value" : "Archive by Default"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Archivia di default"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1052,6 +1338,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Default Sounds"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suoni predefiniti"
           }
         },
         "ja" : {
@@ -1083,6 +1375,12 @@
             "value" : "Server has been deleted successfully."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server eliminato con successo."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1110,6 +1408,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "You must have at least one server configured."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devi avere almeno un server configurato."
           }
         },
         "ja" : {
@@ -1141,6 +1445,12 @@
             "value" : "Delete Server"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elimina server"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1170,6 +1480,12 @@
             "value" : "Deploy a self-hosted Bark server"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Installa un server Bark self-hosted"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1194,6 +1510,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://bark.day.app/#/en-us/deploy"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "https://bark.day.app/#/en-us/deploy"
@@ -1228,6 +1550,12 @@
             "value" : "Device not registered. Push service is unavailable."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dispositivo non registrato. Servizio push non disponibile."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1255,6 +1583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Documentation"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documentazione"
           }
         },
         "ja" : {
@@ -1286,6 +1620,12 @@
             "value" : "Docs & Examples"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Documenti ed esempi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1315,6 +1655,12 @@
             "value" : "View push parameters and FAQs"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vedi i parametri push e le FAQ"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1339,6 +1685,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://bark.day.app/#/en-us/?id=bark"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "https://bark.day.app/#/en-us/?id=bark"
@@ -1373,6 +1725,12 @@
             "value" : "Donate"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dona"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1397,6 +1755,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "🤝"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "🤝"
@@ -1431,6 +1795,12 @@
             "value" : "Done"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fatto"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1460,6 +1830,12 @@
             "value" : "Encryption Settings"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impostazioni crittografia"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1484,6 +1860,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://bark.day.app/#/en-us/encryption"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "https://bark.day.app/#/en-us/encryption"
@@ -1518,6 +1900,12 @@
             "value" : "Please enter %d-bytes Iv"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci l'IV da %d byte"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1547,6 +1935,12 @@
             "value" : "Please enter %d-bytes Key"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci la chiave da %d byte"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1567,6 +1961,251 @@
         }
       }
     },
+    "expired" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expired"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scaduto"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "期限切れ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suresi doldu"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已过期"
+          }
+        }
+      }
+    },
+    "expiryTimeDay" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expires in %1$d days"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scade tra %1$d giorni"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d日後に期限切れ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d gun icinde suresi dolacak"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d天后过期"
+          }
+        }
+      }
+    },
+    "expiryTimeHour" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expires in %1$d hours"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scade tra %1$d ore"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d時間後に期限切れ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d saat icinde suresi dolacak"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d小时后过期"
+          }
+        }
+      }
+    },
+    "expiryTimeMinute" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expires in %1$d minutes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scade tra %1$d minuti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d分後に期限切れ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d dakika icinde suresi dolacak"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d分钟后过期"
+          }
+        }
+      }
+    },
+    "expiryTimeMonth" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expires in %1$d months"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scade tra %1$d mesi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$dか月後に期限切れ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d ay icinde suresi dolacak"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d月后过期"
+          }
+        }
+      }
+    },
+    "expiryTimeSecond" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expires in %1$d seconds"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scade tra %1$d secondi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d秒後に期限切れ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d saniye icinde suresi dolacak"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d秒后过期"
+          }
+        }
+      }
+    },
+    "expiryTimeYear" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expires in %1$d years"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scade tra %1$d anni"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d年後に期限切れ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d yil icinde suresi dolacak"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d年后过期"
+          }
+        }
+      }
+    },
     "export" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1574,6 +2213,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Export"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esporta"
           }
         },
         "ja" : {
@@ -1605,6 +2250,12 @@
             "value" : "FAQs"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "FAQ"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1629,6 +2280,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://bark.day.app/#/en-us/faq"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "https://bark.day.app/#/en-us/faq"
@@ -1663,6 +2320,12 @@
             "value" : "Enable"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilita"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1689,6 +2352,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Group"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gruppo"
           }
         },
         "ja" : {
@@ -1720,6 +2389,12 @@
             "value" : "Group \"%@\" muted!"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gruppo \"%@\" silenziato!"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1747,6 +2422,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Message History"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cronologia messaggi"
           }
         },
         "ja" : {
@@ -1778,6 +2459,12 @@
             "value" : "Image"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Immagine"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1807,6 +2494,12 @@
             "value" : "Import"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1831,6 +2524,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Info"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Info"
@@ -1865,6 +2564,12 @@
             "value" : "Server address is invalid."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indirizzo del server non valido."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1892,6 +2597,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "URL is invalid."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL non valido."
           }
         },
         "ja" : {
@@ -1923,6 +2634,12 @@
             "value" : "messages"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "messaggi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1950,6 +2667,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Generate a random IV and send it via the iv parameter."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genera un IV casuale e invialo tramite il parametro iv."
           }
         },
         "ja" : {
@@ -1981,6 +2704,12 @@
             "value" : "Must be %d bit long"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deve essere lunga %d bit"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2008,6 +2737,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "The last hour"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultima ora"
           }
         },
         "ja" : {
@@ -2039,6 +2774,12 @@
             "value" : "The last month"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ultimo mese"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2066,6 +2807,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mode"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modalità"
           }
         },
         "ja" : {
@@ -2097,6 +2844,12 @@
             "value" : "More"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altro"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2126,6 +2879,12 @@
             "value" : "More Actions"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altre azioni"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2146,6 +2905,41 @@
         }
       }
     },
+    "muteGroup10Minutes" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mute this group for 10 Minutes"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Silenzia questo gruppo per 10 minuti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "このグループを10分間ミュート"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bu grubu 10 dakikalığına sessize alın"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10分钟内不再提醒此分组"
+          }
+        }
+      }
+    },
     "muteGroup1Hour" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2153,6 +2947,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mute this group for 1 Hour"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Silenzia questo gruppo per 1 ora"
           }
         },
         "ja" : {
@@ -2184,6 +2984,12 @@
             "value" : "No permission"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun permesso"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2211,6 +3017,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Icon"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Icona"
           }
         },
         "ja" : {
@@ -2242,6 +3054,12 @@
             "value" : "Enable notification permission before sending a test."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilita il permesso alle notifiche prima di inviare un test."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2269,6 +3087,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Notifications Disabled"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifiche disabilitate"
           }
         },
         "ja" : {
@@ -2300,6 +3124,12 @@
             "value" : "Enable it to receive push notifications"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abilitale per ricevere notifiche push"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2327,6 +3157,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Notifications Enabled"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifiche abilitate"
           }
         },
         "ja" : {
@@ -2358,6 +3194,12 @@
             "value" : "You can now receive push notifications"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ora puoi ricevere notifiche push"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2385,6 +3227,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alert Sound"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suono di notifica"
           }
         },
         "ja" : {
@@ -2416,6 +3264,12 @@
             "value" : "One-time donation"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Donazione una tantum"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2443,6 +3297,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "openssl requires Hex encoding of manual keys and IVs, not ASCII encoding."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "openssl richiede la codifica Hex per chiavi e IV manuali, non la codifica ASCII."
           }
         },
         "ja" : {
@@ -2474,6 +3334,12 @@
             "value" : "Other"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Altro"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2503,6 +3369,12 @@
             "value" : "https://bark.day.app/#/en-us/params"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "https://bark.day.app/#/en-us/params"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2523,6 +3395,76 @@
         }
       }
     },
+    "permissionGuide" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open the Watch app on your iPhone to enable notifications"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apri l’app Watch sul tuo iPhone per attivare le notifiche"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通知を有効にするには、iPhone の Watch アプリを開いてください"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildirimleri etkinleştirmek için iPhone'unuzdaki Watch uygulamasını açın"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "请在 iPhone 的 Watch App 中开启通知"
+          }
+        }
+      }
+    },
+    "pinGroup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pin"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fissa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピン留め"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sabitle"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "置顶"
+          }
+        }
+      }
+    },
     "privacyPolicy" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2530,6 +3472,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Privacy Policy"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Privacy"
           }
         },
         "ja" : {
@@ -2561,6 +3509,12 @@
             "value" : "Parameters"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Parametri"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2588,6 +3542,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Remove"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi"
           }
         },
         "ja" : {
@@ -2619,6 +3579,12 @@
             "value" : "This will be permanently removed and cannot be undone."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verrà eliminato definitivamente e non potrà essere recuperato."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2646,6 +3612,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reset Failed"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristino fallito"
           }
         },
         "ja" : {
@@ -2677,6 +3649,12 @@
             "value" : "Bark could not get a DeviceToken from the server."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bark non è riuscito a ottenere un DeviceToken dal server."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2704,6 +3682,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reset or Restore Key"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reimposta o ripristina la chiave"
           }
         },
         "ja" : {
@@ -2735,6 +3719,12 @@
             "value" : "Leave blank to reset. Enter an old key to restore."
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lascia vuoto per reimpostare. Inserisci una vecchia chiave per ripristinarla."
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2762,6 +3752,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Do not enter or enter the old Key"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non inserire nulla o inserisci la vecchia chiave"
           }
         },
         "ja" : {
@@ -2793,6 +3789,12 @@
             "value" : "Restore Subscription"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ripristina abbonamento"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2820,6 +3822,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ringtone"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suoneria"
           }
         },
         "ja" : {
@@ -2851,6 +3859,12 @@
             "value" : "Ringtone Volume for Critical Alerts"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume suoneria per avvisi critici"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2878,6 +3892,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Save"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salva"
           }
         },
         "ja" : {
@@ -2909,6 +3929,12 @@
             "value" : "Saved to your photos!"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Salvato nelle tue foto!"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2937,6 +3963,12 @@
             "value" : "Send notification to this device"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia notifica a questo dispositivo"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2963,6 +3995,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Send notification to other device"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia notifica a un altro dispositivo"
           }
         },
         "ja" : {
@@ -2994,6 +4032,12 @@
             "value" : "Send Test"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia test"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3021,6 +4065,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Server Address"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indirizzo del server"
           }
         },
         "ja" : {
@@ -3052,6 +4102,12 @@
             "value" : "Server Error"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Errore del server"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3079,6 +4135,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Enter the server address, e.g., https://api.day.app"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inserisci l'indirizzo del server, es. https://api.day.app"
           }
         },
         "ja" : {
@@ -3110,6 +4172,12 @@
             "value" : "Server List"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista server"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3137,6 +4205,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Service"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Servizio"
           }
         },
         "ja" : {
@@ -3168,6 +4242,12 @@
             "value" : "Set As Default Server"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imposta come server predefinito"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3195,6 +4275,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Set Server Name"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imposta nome server"
           }
         },
         "ja" : {
@@ -3226,6 +4312,12 @@
             "value" : "Successfully set"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impostato con successo"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3253,6 +4345,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Settings"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impostazioni"
           }
         },
         "ja" : {
@@ -3284,6 +4382,12 @@
             "value" : "Show less"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra meno"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3313,6 +4417,12 @@
             "value" : "Show QR Code"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mostra QR Code"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3333,6 +4443,41 @@
         }
       }
     },
+    "soundImportFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed to convert the sound file"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossibile convertire il file audio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "サウンドファイルを変換できませんでした"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ses dosyası dönüştürülemedi"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "铃声转换失败"
+          }
+        }
+      }
+    },
     "sourceCode" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3340,6 +4485,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Source Code"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codice sorgente"
           }
         },
         "ja" : {
@@ -3371,6 +4522,12 @@
             "value" : "Donation"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Donazione"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3391,6 +4548,76 @@
         }
       }
     },
+    "syncFromIPhone" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync from iPhone"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizza da iPhone"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone から同期"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone'dan Senkronize Et"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从 iPhone 同步"
+          }
+        }
+      }
+    },
+    "syncFromIPhoneFailed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sync failed. Open Bark on your iPhone and try again."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sincronizzazione non riuscita. Apri Bark sul tuo iPhone e riprova."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同期に失敗しました。iPhone で Bark を開いて再試行してください。"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senkronizasyon başarısız. iPhone'unuzda Bark'ı açıp tekrar deneyin."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同步失败，请打开 iPhone 上的 Bark 后重试。"
+          }
+        }
+      }
+    },
     "testPushFailed" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3398,6 +4625,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Failed to send test notification: %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invio notifica di test fallito: %@"
           }
         },
         "ja" : {
@@ -3429,6 +4662,12 @@
             "value" : "Test notification sent"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notifica di test inviata"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3458,6 +4697,12 @@
             "value" : "Thank you for your kind support"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grazie per il tuo supporto"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3478,209 +4723,6 @@
         }
       }
     },
-    "expired" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expired"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "期限切れ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Suresi doldu"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已过期"
-          }
-        }
-      }
-    },
-    "expiryTimeDay" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expires in %1$d days"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d日後に期限切れ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d gun icinde suresi dolacak"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d天后过期"
-          }
-        }
-      }
-    },
-    "expiryTimeHour" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expires in %1$d hours"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d時間後に期限切れ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d saat icinde suresi dolacak"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d小时后过期"
-          }
-        }
-      }
-    },
-    "expiryTimeMinute" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expires in %1$d minutes"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d分後に期限切れ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d dakika icinde suresi dolacak"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d分钟后过期"
-          }
-        }
-      }
-    },
-    "expiryTimeMonth" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expires in %1$d months"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$dか月後に期限切れ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d ay icinde suresi dolacak"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d月后过期"
-          }
-        }
-      }
-    },
-    "expiryTimeSecond" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expires in %1$d seconds"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d秒後に期限切れ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d saniye icinde suresi dolacak"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d秒后过期"
-          }
-        }
-      }
-    },
-    "expiryTimeYear" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Expires in %1$d years"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d年後に期限切れ"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d yil icinde suresi dolacak"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "%1$d年后过期"
-          }
-        }
-      }
-    },
     "timeHourAgo" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3688,6 +4730,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$d hour ago"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d ora fa"
           }
         },
         "ja" : {
@@ -3719,6 +4767,12 @@
             "value" : "Just now"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adesso"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3746,6 +4800,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$d minute ago"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d minuto fa"
           }
         },
         "ja" : {
@@ -3777,6 +4837,12 @@
             "value" : "%1$d hour %2$d minutes ago"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$d ore %2$d minuti fa"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3804,6 +4870,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Today"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggi"
           }
         },
         "ja" : {
@@ -3835,6 +4907,12 @@
             "value" : "Today and yesterday"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oggi e ieri"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3855,34 +4933,6 @@
         }
       }
     },
-    "ttl" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TTL (seconds)"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TTL（秒）"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "TTL (saniye)"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "有效期（秒）"
-          }
-        }
-      }
-    },
     "toggle" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3890,6 +4940,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Toggle"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attiva/disattiva"
           }
         },
         "ja" : {
@@ -3912,6 +4968,40 @@
         }
       }
     },
+    "ttl" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TTL (seconds)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TTL (secondi)"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TTL（秒）"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TTL (saniye)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "有效期（秒）"
+          }
+        }
+      }
+    },
     "unknown" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3919,6 +5009,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Unknown Status"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stato sconosciuto"
           }
         },
         "ja" : {
@@ -3941,31 +5037,72 @@
         }
       }
     },
+    "unpinGroup" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unpin"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rimuovi fissaggio"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ピン留めを解除"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sabitlemeyi kaldır"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消置顶"
+          }
+        }
+      }
+    },
     "uploadSound" : {
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Upload Sound"
+            "value" : "Import Sound"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importa suono"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "サウンドをアップロード"
+            "value" : "サウンドを読み込む"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ses yükle"
+            "value" : "Ses içe aktar"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "上传铃声"
+            "value" : "导入铃声"
           }
         }
       }
@@ -3976,54 +5113,31 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Please convert the sound file to caf format, and make sure it's no longer than 30 seconds."
+            "value" : "Imported sounds can't be longer than 30 seconds."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I suoni importati non possono durare più di 30 secondi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "サウンドファイルをcaf形式に変換し、30秒以内であることを確認してください。"
+            "value" : "読み込むサウンドは30秒以内にしてください。"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "lütfen ses dosyasını TOC AF formatına dönüştürün ve SU GYO'ları 30 saniyeden uzun olmayacak şekilde işaretleyin."
+            "value" : "İçe aktarılan sesler 30 saniyeden uzun olamaz."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请先将铃声转换成 caf 格式，时长不超过 30 秒。"
-          }
-        }
-      }
-    },
-    "uploadSoundNoticeHighlightText" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "convert the sound file to caf format"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "サウンドファイルをcaf形式に変換"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ses dosyasını TOC AF formatına dönüştürün"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "转换成 caf 格式"
+            "value" : "导入的铃声时长不能超过 30 秒"
           }
         }
       }
@@ -4035,6 +5149,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Usage Examples"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Esempi d'uso"
           }
         },
         "ja" : {
@@ -4066,6 +5186,12 @@
             "value" : "User Agreement"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Termini di servizio"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4093,6 +5219,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Version"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Versione"
           }
         },
         "ja" : {
@@ -4124,6 +5256,12 @@
             "value" : "View all %d messages"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vedi tutti i %d messaggi"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4150,6 +5288,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Choose which message group this widget should show."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scegli quale gruppo di messaggi mostrare in questo widget."
           }
         },
         "ja" : {
@@ -4181,6 +5325,12 @@
             "value" : "Recent Messages"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Messaggi recenti"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4208,6 +5358,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "See the latest items from Bark history at a glance."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vedi a colpo d'occhio gli ultimi elementi della cronologia di Bark."
           }
         },
         "ja" : {
@@ -4239,6 +5395,12 @@
             "value" : "New notifications will appear here when they arrive"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le nuove notifiche appariranno qui quando arriveranno"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4266,6 +5428,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "No New Messages"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nessun nuovo messaggio"
           }
         },
         "ja" : {
@@ -4297,6 +5465,12 @@
             "value" : "Deployment finished successfully"
           }
         },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Distribuzione completata con successo"
+          }
+        },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4321,6 +5495,12 @@
       "extractionState" : "manual",
       "localizations" : {
         "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Server"
+          }
+        },
+        "it" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Server"
@@ -4353,6 +5533,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Build completed"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Build completata"
           }
         },
         "ja" : {
