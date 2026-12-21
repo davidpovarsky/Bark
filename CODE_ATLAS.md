@@ -1,5 +1,61 @@
 # Bark · הודעות והתראות
 
+<!-- code-atlas-live-sync-20261221 -->
+## קטלוג חי לענף הנוכחי (`fix/push-support`)
+
+- **מאגר:** `davidpovarsky/Bark` · **ענף:** `fix/push-support` · **בסיס מסונכרן:** `b388d3ebf64f` · **תאריך סנכרון:** `2026-12-21`
+- **סה״כ נתיבים במעקב (אחרי ניקיון):** `510` · **תיקיות קוד:** `42`
+- **קבצי הקטלוג החי:** [תיקיות מימוש](.github/code-atlas/current/MODULES.md) · [עץ מלא](.github/code-atlas/current/TREE.txt) · [מפתח נתיבים](.github/code-atlas/current/paths.tsv) · [הצהרות קוד](.github/code-atlas/current/symbols.tsv)
+- **כללי נקיות וראיות:** [`EVIDENCE_ARCHIVE.md`](EVIDENCE_ARCHIVE.md) · [`.github/workflows/evidence-hygiene-guard.yml`](.github/workflows/evidence-hygiene-guard.yml)
+
+### עץ ברמה העליונה (fix/push-support)
+
+```text
+  .github/  (7)
+  .gitignore
+  AGENTS.md
+  Bark/  (141)
+  Bark.xcodeproj/  (5)
+  Bark.xcworkspace/  (3)
+  BarkTests/  (3)
+  CLAUDE.md
+  CODE_ATLAS.md
+  Common/  (32)
+  Controller/  (23)
+  EVIDENCE_ARCHIVE.md
+  Gemfile
+  Integration/  (13)
+  LICENSE
+  Model/  (6)
+  NotificationContentExtension/  (5)
+  NotificationServiceExtension/  (15)
+  Podfile
+  Podfile.lock
+  README.md
+  README.zh.md
+  Sounds/  (32)
+  Vendor/  (121)
+  View/  (44)
+  Widget/  (10)
+  check_unused_translations.py
+  docs/  (35)
+  fastlane/  (3)
+```
+
+### התפלגות נתיבים (fix/push-support)
+
+| סוג משוער | כמות | דוגמאות |
+|---|---:|---|
+| משאבים ונכסים | 215 | `.gitignore` · `Bark.xcodeproj/project.xcworkspace/contents.xcworkspacedata` |
+| מסכים וממשק | 106 | `Bark/Assets.xcassets/copyTest.imageset/preview_copy@3x.png` · `Bark/Assets.xcassets/copyTest.imageset/preview_copy_dark@3x.png` |
+| מימוש | 72 | `Bark/AppDelegate+Realm.swift` · `Bark/AppDelegate.swift` |
+| תיעוד | 35 | `AGENTS.md` · `CLAUDE.md` |
+| בנייה וכלים | 31 | `.github/FUNDING.yml` · `.github/workflows/deploy-docs.yaml` |
+| מודלים וחוזים | 26 | `Common/WidgetHistoryModels.swift` · `Integration/Scripts/apply_signed_identity.py` |
+| שירותים וליבה | 22 | `Bark/Intents/OptionsProvider.swift` · `Common/ArchiveSettingManager.swift` |
+| בדיקות | 3 | `BarkTests/BarkTests.swift` · `BarkTests/Info.plist` |
+<!-- /code-atlas-live-sync-20261221 -->
+
 [תיקיות מימוש](.github/code-atlas/MODULES.md) · [עץ מלא](.github/code-atlas/TREE.txt) · [מפתח נתיבים](.github/code-atlas/paths.tsv) · [הצהרות נבחרות](.github/code-atlas/symbols.tsv)
 
 **בחירת גרסה** · המדריך להלן מתייחס לענף ברירת המחדל `master`. לפני עריכה השוו את ענף העבודה ואת מזהה הגרסה. המפה מתעדת את מבנה הפרויקט ואינה מעניקה הרשאות כתיבה.
